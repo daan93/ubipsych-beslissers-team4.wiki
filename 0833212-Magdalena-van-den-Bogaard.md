@@ -1,4 +1,4 @@
-# **Overgangen:**
+**Overgangen:**
 
 1. op tijd zijn - te laat komen 
 2. gezond zijn - ziek zijn
