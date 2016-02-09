@@ -90,40 +90,48 @@ Welcome op de ubipsych beslissers team 4 wiki! Op deze pagina vind je de resulta
 ## verken testen met Q Edison
 
 **Q-EDISON**
+
 ontdek de Q Edison als prototyping platform
+
 **Wat kan hij zoal?**
+
 Hij reageert op geluid, reageert op obstakels, volgt het licht van een zaklamp en volgt lijnen.
+
 **Welke zintuigen heeft een Q Edison** 
+
 Zicht, geluid
 
 **Welke actuatoren?** (efferent, outputs)
--Drive
--Infrared data comms  2 infrared leds
--Sound piezo buzzer
--Lights 2 red leds
+
+- Rijden (Drive)
+- Infrarood lezer (Infrared data comms  2 infrared leds)
+  * weerkaatsende oppervlakken
+  * niet weerkaatsende oppervlakken
+- Sound piezo buzzer
+  * pieptonen
+- Lights 2 red leds
 
 **Hoe kan ik programmeren?**
-Met behulp van barcodes die je kunt uitprinten en software.
+
+Met behulp van barcodes die je kunt uitprinten en door het in elkaar slepen van een programma in de software.
 
 
 **Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?** (Elke student ten minste 5)
+
 1. Afleiding
 2. Vermaken
 3. Irriteren
 4. Klappen
 5. Weerstand
-6.
-7.
-8.
-9.
-10.
+6. Enthousiasme
+7. Negeren
+8. Woede
+9. Nieuwsgierigheid
+10. Blijdschap
 
 **welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?**
 Zintuigen
 - Zien
 - Voelen
 - Horen
-
-lijst van inputs en outputs van de Q Edison
-lijst van bouwstenen voor flows met parameters
-lijst van voorbeeld cases in volgorde van informativiteit
+- Indirect ruiken en proeven als er een geurverspreider aan vastmaakt of als je de edison gebruikt om eten van de keuken naar een persoon te brengen. 
