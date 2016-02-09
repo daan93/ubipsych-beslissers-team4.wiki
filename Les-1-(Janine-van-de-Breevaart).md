@@ -2,8 +2,8 @@ Mogelijke en onmogelijke problematische overgangen in het leven van een student 
 1. Geconcentreerd -> Niet geconcentreerd
 2. Wifi -> Geen wifi
 3. Geïnteresseerd -> Verveeld
-4. 
-5.
+4. Verliefd -> Niet verliefd
+5. 
 6.
 7.
 8.
