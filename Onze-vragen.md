@@ -1,3 +1,6 @@
+
+https://docs.google.com/document/d/1sOcF7R1xP97nGYT8_sF_Ghenqc90rGBcZaMNENeO1js/edit?ts=56b9ceb9
+
 Must (moeten we hebben)
 Wat merk je / ervaar je met je RSI?
 Hoeveel werk je achter een laptop of computer?
@@ -75,7 +78,6 @@ Hoeveel geld wil je uitgeven aan een muis of toetsenbord?
 Ken je anderen met RSI en hoe gaan die ermee om?
 Hoeveel geld wil je uitgeven aan het voorkomen van RSI?
 Welke leeftijden hebben het meest last van RSI?
-
 
 
 
