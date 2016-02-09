@@ -40,13 +40,14 @@
 11. Stond je voor je RSI kreeg weleens stil bij het feit dat je het kon krijgen?
 12. Praat je weleens over RSI?
 13. Heb je dromen om van de RSI af te komen? Hoe zie je dat voor je?
+14. Kan RSI doortrekken naar andere lichaamsdelen? Dat het niet beperkt blijft tot één lichaamsdeel.
 
 **------heeft nog geen RSI-------**
 
-14. Wat denk je dat RSI is? 
-15. Ben je bang voor RSI?
-16. Sta je wel eens stil bij RSI?
-17. Hoe denk je dat je aan RSI komt?
-18. Wat zou jij denken dat je kunt doen om RSI te voorkomen?
-19. Wanneer zou jij denken dat je geen muisarm maar een RSI hebt?
-20. Zou je naar een dokter gaan met een muisarm?
+15. Wat denk je dat RSI is? 
+16. Ben je bang voor RSI?
+17. Sta je wel eens stil bij RSI?
+18. Hoe denk je dat je aan RSI komt?
+19. Wat zou jij denken dat je kunt doen om RSI te voorkomen?
+20. Wanneer zou jij denken dat je geen muisarm maar een RSI hebt?
+21. Zou je naar een dokter gaan met een muisarm?
