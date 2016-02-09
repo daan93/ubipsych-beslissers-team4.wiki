@@ -38,6 +38,7 @@ Voor studenten die RSI hebben en/of hebben gehad
 10. Denk je dat er iets bedacht kan worden waardoor RSI helemaal voorkomen kan worden, heb jij misschien al een idee?
 
 Voor studenten die (nog) geen RSI hebben
+
 1. Weet je wat de symptomen zijn van RSI?
 2. Wat is volgens jou RSI?
 3. Houd jij rekening met de tijd die je achter de computer zit en de ergonomie op je werkplek?
