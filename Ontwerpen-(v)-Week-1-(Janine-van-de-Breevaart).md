@@ -1,4 +1,9 @@
 Mogelijke en onmogelijke problematische overgangen in het leven van een student (Janine)
+
+1. item
+2. item
+3. item 
+
 1. Geconcentreerd, Niet geconcentreerd
 2. Wifi > Geen wifi
 3. Geïnteresseerd > Verveeld
