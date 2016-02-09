@@ -1,10 +1,10 @@
 Mogelijke en onmogelijke problematische overgangen in het leven van een student (Janine)
 1. Geconcentreerd, Niet geconcentreerd
-2. Wifi -> Geen wifi
-3. Geïnteresseerd -> Verveeld
-4. Verliefd -> Niet verliefd
-5. Stoned -> drugsvrij
-6. Energiek -> Moe
+2. Wifi > Geen wifi
+3. Geïnteresseerd > Verveeld
+4. Verliefd > Niet verliefd
+5. Stoned > drugsvrij
+6. Energiek > Moe
 7. Ziek -> Beter
 8. Inspiratieloos -> inspiratie
 9. Geen RSI -> RSI
