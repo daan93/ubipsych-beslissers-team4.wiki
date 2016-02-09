@@ -1,4 +1,4 @@
-20 problematische overgangen
+## 20 problematische overgangen
 
 1. ov op tijd - ov te laat
 2. lang reizen - kort reizen
@@ -21,9 +21,11 @@
 19. veel vrije tijd - geen vrije tijd
 20. gezond - ziek
 
-20 vragen aan de doelgroep (RSI)
+## 20 vragen aan de doelgroep (RSI)
 
-------heeft wel RSI------
+
+
+**------heeft wel RSI------**
 
 1. Hoe lang heb je al RSI?
 2. Waar is het ontstaan?
@@ -39,7 +41,7 @@
 12. Praat je weleens over RSI?
 13. ....
 
-------heeft nog geen RSI------- 
+**------heeft nog geen RSI------- **
 
 14. Wat denk je dat RSI is? 
 15. Ben je bang voor RSI?
