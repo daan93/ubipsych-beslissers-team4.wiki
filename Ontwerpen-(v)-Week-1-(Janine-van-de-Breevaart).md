@@ -19,3 +19,33 @@ Mogelijke en onmogelijke problematische overgangen in het leven van een student 
 18. Begeleiding -> Geen begeleiding
 19. Goed gestemd -> Chagrijnig
 20. Verslaafd -> Niet verslaafd
+
+Gekozen overgang: Wel risico op RSI -> Geen risico op RSI
+
+Zelfgemaakte vragen
+Voor studenten die RSI hebben en/of hebben gehad
+1. Wat merk je / ervaar je met je RSI?
+2. Wat doe je eraan / gebruik je om de gevolgen / pijn te verminderen?
+3. Wanneer besefte je dat je RSI had?
+4. Merk je verschillen bij de RSI als je met verschillende materialen (Andere laptop, andere tafel, enz...) werkt?
+5. Heeft de RSI nog gevolgen gehad voor je privé leven?
+6. Met welke delen van je lichaam ervaar je de meeste pijn bij RSI?
+7. Wist je al veel van RSI af voordat je het kreeg, waarom wel of niet?
+8. Heb je, doordat je RSI hebt, nieuwe stoelen, tafels, bureau's, apparaten enz... aan moeten schaffen en geef eens voorbeelden?
+9. Welk advies kreeg je van de dokter?
+10. Denk je dat er iets bedacht kan worden waardoor RSI helemaal voorkomen kan worden, heb jij misschien al een idee?
+
+Voor studenten die (nog) geen RSI hebben
+1. Weet je wat de symptomen zijn van RSI?
+2. Wat is volgens jou RSI?
+3. Houd jij rekening met de tijd die je achter de computer zit en de ergonomie op je werkplek?
+4. Maak je gebruik van een losse muis als je achter een laptop werkt en waarom?
+5. Zou jij iets aan willen schaffen dat de kans op RSI verkleint, waarom wel of niet?
+6. Heb je mensen in je familiekring/vriendenkring die last hebben van RSI en wat hoor je altijd van hen over RSI?
+7. Hoe denk jij dat RSI het beste voorkomen kan worden?
+8. Weet je misschien nog interessante technologieën die misschien van toepassing kunnen zijn, voor een ter voorkoming van RSI?
+9. Hoe denk je dat de school mee kan helpen om RSI zo veel mogelijk te voorkomen?
+10. Welke soort student denk jij maakt de meeste kans op het krijgen van RSI?
+
+
+
