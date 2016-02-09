@@ -1,4 +1,4 @@
-Welcome to the ubipsych-beslissers-team4 wiki!
+Welcome op de ubipsych beslissers team 4 wiki! Op deze pagina vind je de resultaten van onze gezamenlijke opdrachten. Elk teamlid heeft een eigen pagina waar zijn of haar opdrachtresultaten staan.
 
 ## ontwerpuitdagingen, vragen, testontwerp
 
