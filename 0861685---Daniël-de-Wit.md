@@ -48,3 +48,13 @@ Opdrachten van Daniël de Wit
 19. Wat doe je nu om RSI te voorkomen?
 20. Wat zou je bereid zijn om te doen voor het voorkomen van RSI?
 21. Hoeveel geld wil je uitgeven aan het voorkomen van RSI?
+
+## verken testen met Q Edison
+
+### welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?
+
+1. Enthousiasme
+1. Negeren
+1. Woede
+1. Nieuwsgierigheid
+1. Blijdschap
