@@ -25,6 +25,7 @@ Gekozen overgang: Wel risico op RSI -> Geen risico op RSI
 
 Zelfgemaakte vragen
 Voor studenten die RSI hebben en/of hebben gehad
+
 1. Wat merk je / ervaar je met je RSI?
 2. Wat doe je eraan / gebruik je om de gevolgen / pijn te verminderen?
 3. Wanneer besefte je dat je RSI had?
