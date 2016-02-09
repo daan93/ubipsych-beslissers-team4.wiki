@@ -41,7 +41,7 @@
 12. Praat je weleens over RSI?
 13. ....
 
-**------heeft nog geen RSI------- **
+**------heeft nog geen RSI-------**
 
 14. Wat denk je dat RSI is? 
 15. Ben je bang voor RSI?
