@@ -1,9 +1,9 @@
 Mogelijke en onmogelijke problematische overgangen in het leven van een student (Janine)
-1. Geconcentreerd -> Niet geconcentreerd</br>
-2. Wifi -> Geen wifi</br>
+1. Geconcentreerd -> Niet geconcentreerd
+2. Wifi -> Geen wifi
 3. Geïnteresseerd -> Verveeld
 4. Verliefd -> Niet verliefd
-5. Stoned -> drugsvrij````
+5. Stoned -> drugsvrij
 6. Energiek -> Moe
 7. Ziek -> Beter
 8. Inspiratieloos -> inspiratie
