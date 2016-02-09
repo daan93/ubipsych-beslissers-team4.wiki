@@ -20,21 +20,31 @@ Welcome op de ubipsych beslissers team 4 wiki! Op deze pagina vind je de resulta
 
 ### Must (moeten we hebben)
 1. Wat merk je / ervaar je van je RSI?
-  * antwoordsoort
+  * Klachten / symptomen
 1. Hoeveel werk je achter een laptop of computer?
+  * Tijden
 1. Wat doe je eraan / gebruik je om de gevolgen / pijn te verminderen?
+  * Oplossingen
 1. Hoe beperkt RSI je?
+  * Klachten
 1. Waar heb je behoefte aan als je last hebt?
+  * Oplossingen
 1. Wanneer heb je het meeste last van RSI?
+  * Tijden
 1. Wat is je werkhouding achter een laptop of computer?
+  * Oorzaken
 1. Met welke delen van je lichaam ervaar je de meeste pijn bij RSI?
-1. Heb je verschillende momenten verschillend last van RSI?
-1. Met wat kan je RSI pijn vergelijken?
+  * Klachten
 1. Wat is volgens jou RSI of een muisarm?
+  * Kennis
 1. Maak je gebruik van een losse muis als je achter een laptop werkt en waarom? 
+  * Oplossingen
 1. Wat zijn jouw tips om met RSI om te gaan?
+  * Oplossingen
 1. Wat voel je als je last hebt van RSI?
+  * Klachten
 1. Hoe denk jij dat RSI het beste voorkomen kan worden?
+  * Oplossingen
 
 ### Should (zouden we moeten hebben)
 1. Waarom werk je zo lang achter een laptop of computer?
