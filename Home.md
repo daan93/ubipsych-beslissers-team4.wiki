@@ -20,7 +20,7 @@ Welcome op de ubipsych beslissers team 4 wiki! Op deze pagina vind je de resulta
 
 ### Must (moeten we hebben)
 1. Wat merk je / ervaar je van je RSI?
-⋅⋅* antwoordsoort
+  * antwoordsoort
 1. Hoeveel werk je achter een laptop of computer?
 1. Wat doe je eraan / gebruik je om de gevolgen / pijn te verminderen?
 1. Hoe beperkt RSI je?
