@@ -22,3 +22,28 @@ Opdrachten van Renate Bartels
 18. Licht - donker
 19. Te warm - Te koud
 20. Nat - droog
+
+**Vragen aan de doelgroep**
+
+1. Wat is RSI?
+2. Wanneer heb je het meeste last van RSI?
+3. Wat kun je doen tegen je RSI?
+4. Welke medicijnen gebruik je tegen je RSI?
+5. Welke aanpassingen zijn er gemaakt tegen je RSI?
+6. Hoe ontstaat RSI?
+7. Wat voel je als je last hebt van RSI?
+8. In welk deel van je arm heb je het meeste last van RSI?
+9. Welke mensen hebben de meeste kans op RSI?
+10. Hoeveel mensen hebben last van RSI?
+11. Welke leeftijden hebben het meest last van RSI?
+12. Wat voor belemmering geeft RSI?
+13. Wat voor middelen zijn er al tegen RSI?
+14. Wat kosten de middelen tegen RSI?
+15. Wat voor klachten krijgen mensen als ze door werken met RSI?
+16. Kun je met mensen praten over RSI?
+17. Wat voor vergoedingen zijn er voor RSI?
+18. Welk onderzoek is er gedaan voor RSI?
+19. Is het erfelijk?
+20. Is er fysiotherapie voor RSI?
+
+
