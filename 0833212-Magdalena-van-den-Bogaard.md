@@ -22,8 +22,7 @@
 20. digitaal werken - niet digitaal werken
 
 
-
-**# Vragen over RSI:**
+**## Vragen over RSI:**
 
 1. Wat is RSI?
 2. Hoe kom je eraan?
