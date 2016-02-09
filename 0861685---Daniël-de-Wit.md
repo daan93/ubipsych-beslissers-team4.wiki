@@ -22,3 +22,5 @@ Opdrachten van Daniël de Wit
 18. Idee > Concept
 19. Geen kennis van doelgroep > Inzichten over doelgroep
 20. Hongerig > Propvol
+
+### Vragen aan de doelgroep
