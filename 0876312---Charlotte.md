@@ -39,7 +39,7 @@
 10. Hoe verlicht je de RSI?
 11. Stond je voor je RSI kreeg weleens stil bij het feit dat je het kon krijgen?
 12. Praat je weleens over RSI?
-13. ....
+13. Heb je dromen om van de RSI af te komen? Hoe zie je dat voor je?
 
 **------heeft nog geen RSI-------**
 
