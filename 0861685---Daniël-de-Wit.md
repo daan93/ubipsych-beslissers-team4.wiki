@@ -1,5 +1,7 @@
 Opdrachten van Daniël de Wit
 
+## ontwerpuitdagingen, vragen, testontwerp
+
 ### Problematische overgangen
 
 1. Onvoldoende > Voldoende
@@ -24,3 +26,25 @@ Opdrachten van Daniël de Wit
 20. Hongerig > Propvol
 
 ### Vragen aan de doelgroep
+
+1. Hoeveel werk je achter een laptop of computer?
+2. Waarom werk je zo lang achter een laptop of computer?
+3. Heb je wel eens last gehad van je hand, pols of arm?
+4. Wat weet je over RSI of een muisarm?
+5. Wanneer zou je naar een dokter gaan voor pijnklachten?
+6. Weet je wat de oorzaken zijn van RSI?
+7. Weet je hoe je RSI kunt voorkomen?
+8. Wat is je werkhouding achter een laptop of computer?
+9. Wat is je ideale werkhouding?
+10. Hoeveel beweeg je?
+11. Hoe gezond eet je?
+12. Hoeveel minder of meer zou je achter een computer of laptop willen werken?
+13. Werk je met een touchpad of muis?
+14. Wat vind je van het touchpad of de muis waarmee je nu werkt?
+15. Wat is voor jou de ideale touchpad of muis?
+16. Wat vind je van het toetsenbord waar je nu mee werkt?
+17. Wat is voor jou het ideale toetsenbord?
+18. Hoeveel geld wil je uitgeven aan een muis of toetsenbord?
+19. Wat doe je nu om RSI te voorkomen?
+20. Wat zou je bereid zijn om te doen voor het voorkomen van RSI?
+21. Hoeveel geld wil je uitgeven aan het voorkomen van RSI?
