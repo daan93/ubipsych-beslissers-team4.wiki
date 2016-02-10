@@ -64,7 +64,8 @@ De hypothese is dat zodra de lijn waarop de Q-edison rijdt, minder dan 5mm dik i
 De test Het onderzoek kunt u vinden via deze link: https://youtu.be/5b6s1294ZMM
 Uit de verzamelde data uit de test is gebleken dat de Q-edison stopt bij een lijn van zo'n 5mm dik.
 
-**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones **
+**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones**
+
 1. Verdrietig
 2. Vrolijk
 3. Denken
@@ -73,8 +74,12 @@ Uit de verzamelde data uit de test is gebleken dat de Q-edison stopt bij een lij
 
 
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
+
 1. Voelen
 2. Ruiken
 3. Zicht
 4. Proeven
 5. Horen
+
+**Reflecteer individueel op het verschil tussen perceptie en gewaarwording**
+Bij gewaarwording hebben de hersenen de prikkels nog niet verwerkt zoals dat wel het geval is bij perceptie is.
