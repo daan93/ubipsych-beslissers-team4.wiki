@@ -188,6 +188,8 @@ Video 2: https://youtu.be/IcPEIPawB40
 
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
 1. Voelen
+
+
 2. Ruiken
 3. Zicht
 4. Proeven
