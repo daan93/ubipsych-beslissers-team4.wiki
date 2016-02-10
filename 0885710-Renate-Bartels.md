@@ -47,11 +47,11 @@ Opdrachten van Renate Bartels
 20. Is er fysiotherapie voor RSI?
 
 **Welke 5 gedragingen kan ik oproepen bij de doelgroep met de Q edison:**
- Afleiding
- Vermaken
- Irriteren
- Klappen
- Weerstand
+ 1. Afleiding
+ 2. Vermaken
+ 3. Irriteren
+ 4. Klappen
+ 5. Weerstand
 
 **Wat de basis elementen zijn van een gecontroleerd experiment**
 Bevat een variabelen die je wil testen de rest van de attributen is precies hetzelfde.
