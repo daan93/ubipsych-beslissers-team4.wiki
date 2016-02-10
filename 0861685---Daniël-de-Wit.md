@@ -77,6 +77,6 @@ Opdrachten van Daniël de Wit
 1. motoriek gebruiken om de wereld om je heen te beïnvloeden
 1. motoriek gebruiken om je te verplaatsen in de fysieke ruimte
 
-### reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
+### Het verschil tussen perceptie en gewaarwording
 
 Gewaarwording is het gebruiken van je zintuigen of als een machine input registreert en meet met sensoren. Perceptie is als je een betekenis geeft aan de input die je registreert, bijvoorbeeld als je mensen ziet en ze herkent als je ouders en daar vertrouwen bij voelt. Een machine kan dit niet. 
