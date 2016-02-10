@@ -128,6 +128,11 @@ Met behulp van barcodes die je kunt uitprinten en door het in elkaar slepen van 
 8. Woede
 9. Nieuwsgierigheid
 10. Blijdschap
+11. Concentratie
+12. Verbazing
+13. Plezier
+14. Verwarring
+15. Chagerijnigheid
 
 **welke zintuigen en actuatoren (inputs, outputs, efferent, afferente stromen) kan ik bij mijn doelgroep aanspreken met een Q Edison?**
 Zintuigen
