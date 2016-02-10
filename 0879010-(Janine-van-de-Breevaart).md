@@ -87,9 +87,33 @@ Waarnemen als ontwerptaal voor CMD'ers
 Op zoek naar de menselijke maat
 - Neuro-ethologie versus Human-Centred Design
 
-Human-centred = de interface, het concept erachter en de volgende stap.
+Human-centred = de interface (concept) staat bijna altijd centraal en dus niet het gedrag van mensen. 
 
 Ethologie is een ander woord dan gedrag, neuro heeft betrekking op de relatie tussen hersenen en gedrag. 
+
+Menselijke maat:
+Wordt voor een groot deel bepaald door selecteren, organiseren en interpreteren van zintuigelijke prikkels. 
+
+Zintuigen:
+- Zien
+- Horen
+- Proeven
+- Voelen
+- Ruiken
+- Positie
+- Warmte
+- Electriciteit
+
+Sensoren in je lichaam:
+- Chemo-receptoren
+- Mechano-receptoren
+- Electro receptoren
+- Thermo-receptoren
+- Foto-receptoren
+- Nocio-receptoren
+
+
+
 
 
 
