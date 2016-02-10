@@ -178,9 +178,9 @@ Uit de test is gebleken dat de Q-edison stopt bij een lijn van zo'n 5mm dik.
 _______________
 Video 2: https://youtu.be/IcPEIPawB40
 
-### Toepasselijkheid van menselijke maat op drones
+## Toepasselijkheid van menselijke maat op drones
 
-## Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones** 
+### Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones
 
 1. Verdrietig
 2. Vrolijk
@@ -209,7 +209,7 @@ Video 2: https://youtu.be/IcPEIPawB40
 1. Drones hebben geen perceptie
 
 
-## Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
+### Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.
 
 1. Voelen
 2. Ruiken
@@ -237,7 +237,7 @@ Video 2: https://youtu.be/IcPEIPawB40
 1. Gedrag
 1. Motoriek
 
-## welke aspecten gaan wij als team inzetten in de volgende ontwerpcyclus
+### welke aspecten gaan wij als team inzetten in de volgende ontwerpcyclus
 
 1. Emoties (Verdrietig, Vrolijk, Denken, Dromen, Liefdesverdriet)
 1. Gewaarwording van pijn (vanwege ons RSI concept)
