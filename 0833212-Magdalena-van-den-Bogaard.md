@@ -1,4 +1,4 @@
-**Problematische overgangen:**
+# 20 Problematische overgangen
 
 1. op tijd zijn - te laat komen 
 2. gezond zijn - ziek zijn
@@ -24,7 +24,7 @@
 
 
 
-**Vragen aan de doelgroep:**
+# 20 Vragen aan de doelgroep
 
 1. Wat is RSI?
 2. Hoe kom je eraan?
@@ -55,7 +55,7 @@ Welke 5 waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edi
 - Nieuwsgierigheid
 
 
-**Gecontroleerd Experiment:**
+# Gecontroleerd Experiment
 
 Een gecontroleerde experiment is een experiment in welke alle onderdelen 
 constant zijn behalve 1 variabele. Ook bekend als een eerlijke test.
