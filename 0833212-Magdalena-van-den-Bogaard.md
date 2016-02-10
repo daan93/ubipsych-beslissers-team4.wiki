@@ -47,7 +47,14 @@
 19. hoe ben je er achter gekomen dat je RSI had?
 20. Wat kan je allemaal niet meer doen door RSI?
 
-**Experiment:**
+
+Welke 5 waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?
+- Blijdschap 
+- Irritatie
+- Nieuwsgierigheid
+
+
+**Gecontroleerd Experiment:**
 
 Een gecontroleerde experiment is een experiment in welke alle onderdelen 
 constant zijn behalve 1 variabele. Ook bekend als een eerlijke test.
