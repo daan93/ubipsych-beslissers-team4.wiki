@@ -58,3 +58,21 @@ Opdrachten van Daniël de Wit
 1. Woede
 1. Nieuwsgierigheid
 1. Blijdschap
+
+## Toepasselijkheid van menselijke maat op drones
+
+### Aspecten waarin de menselijke maat _niet_ van toepassing is op drones
+
+1. Perceptie van spraak en taal 
+1. betekenis die mensen aan objecten geven. 
+1. Emoties die loskomen bij het herkennen van waarnemingen
+1. Voortplanting door middel van geslachtsgemeenschap
+1. Liefde voor elkaar / Haat tegenover elkaar
+
+### Aspecten waarin de menselijke maat _wel_ van toepassing is op drones
+
+1. Gewaarworden dat er objecten aanwezig zijn in de ruimte
+1. Zintuigen worden nagebootst door middel van sensors die input registreren en meten
+1. Reageren op een waarneming door het genereren van output
+1. motoriek gebruiken om de wereld om je heen te beïnvloeden
+1. motoriek gebruiken om je te verplaatsen in de fysieke ruimte
