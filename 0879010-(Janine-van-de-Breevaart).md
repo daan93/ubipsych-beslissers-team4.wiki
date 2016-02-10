@@ -81,5 +81,9 @@ Er zijn verschillende variabelen dit zijn:
 - Analyseren = het in kaart brengen van de mate waarin een prototype door gebruikers in een gegeven praktijkomgeving kan worden gebruikt/toegepast/ervaren.
 - Testen ="Supossing is good Finding out yourself is better" gecontroleerd experimenten om de juistheid/efficitiveit van je (werk)hypothese/ontwerpdoel en de validteit/betrouwbaarheid van de gebruikte onderzoeksmethode te kunnen verifiëren. 
 
+Waarnemen als ontwerptaal voor CMD'ers
+- Fysieke ruimte versus Mentale ruimte
 
+Op zoek naar de menselijke maat
+- Neuro-ethologie versus Human-Centred Design
 
