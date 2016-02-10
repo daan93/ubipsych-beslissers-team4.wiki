@@ -145,6 +145,59 @@ Het verschil tussen perceptie en gewaarwording
 
 Gewaarwording houdt in dat er informatie wordt geregistreerd en gemeten, in deze stap wordt de informatie dus nog niet geïnterpreteerd. Bij perceptie gaat dit verder. Hierbij wordt er ook informatie geregistreerd en gemeten en door de hersenen worden deze geselecteerd, georganiseerd en geinterpreteert. Nadat dit heeft plaatsgevonden ontstaat er een zinvol en betekenisvol beeld van de buitenwereld en ons lichaam. 
 
+Sensatie (gewaarwording)
+Proces waarbij een gestimuleerde receptor een patroon van neurale impulsen creeërt. 
+
+Perceptie (waarnemen)
+Proces dat de inkomende sensorische patronen bewerkt en betekenis aan geeft. 
+
+Ligging van zintuigen is ook specifiek waardoor dit ook bepaalt hoe je bepaalde dingen moet vormgeven. 
+
+Perceptie stelt in staat tot gedrag.
+
+Auditief (zintuigen)
+- Visueel
+- Vestibulair
+- Proprioceptief
+- Tactiel
+- Smaak
+- Reuk
+
+Het Schema van J.Ayres 1972 geeft hier een duidelijker beeld van. 
+
+De "sensorische leemte" (Gestalltwet)
+Waarnemen van de wereld rondom ons is zelden natuurgetrouw. Eerder opgedane ervaringen sturen onze interpretatie ervan. 
+
+Sensorische leemte:filterwerking
+Bij snel veranderende (hoge spatiele frequenties) visuele patronen is een hoog ...
+
+De fysieke ruimte zoals wij hem zien, de "visuele ruimte", is niet gebonden aan meetkundige wetten, maar bestaat alleen in ons brein. 
+
+Tastbare objecten hebben een 3D vorm. Retinale afbeeldingen zijn 2D.
+
+Gestallt-psychologie classificeert perceptie volgens (rationele) groepering principes. 
+Gestalltprincipes vormen een rationale psychologische grondslag hoe mensen visuele stimuli waarnemen.
+Principes: Closure, proximity, continuation, figure and ground, similarity, emergence, multistability. 
+
+Gestallt is geen PoP-out fenomeen. 
+- Kleur
+- Size
+- Curvature
+- Sharpness
+
+Gestallt is geen texture fenomeen.
+- Orientation
+- Size
+- Curvature
+- Sharpness 
+
+"Perceptie is schaduwen zien" "Perceptie is diepte zien" "Perceptie is bijna overal gezichten in ZIEN" 
+Waarnemen is oordelen male / female?
+
+
+Waarnemen is kansberekenen. Waarnemen is switchen tussen gelijke waarschijnlijkheden. 
+
+
 
 
 
