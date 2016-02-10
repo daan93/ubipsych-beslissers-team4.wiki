@@ -79,11 +79,17 @@ Er zijn verschillende variabelen dit zijn:
 - Ontwerpen = De toekomstige / gewenste situatie exploreren, door verschillende oplossingsrichtingen in kaart te brengen.
 - Prototypen = Ontwerpideeën zodanig concretiseren, dat de werking ervan ervaren en gevalideerd (getest) kunnen worden worden. 
 - Analyseren = het in kaart brengen van de mate waarin een prototype door gebruikers in een gegeven praktijkomgeving kan worden gebruikt/toegepast/ervaren.
-- Testen ="Supossing is good Finding out yourself is better" gecontroleerd experimenten om de juistheid/efficitiveit van je (werk)hypothese/ontwerpdoel en de validteit/betrouwbaarheid van de gebruikte onderzoeksmethode te kunnen verifiëren. 
+- Testen ="Supossing is good Finding out yourself is better" gecontroleerd experimenten om de juistheid/efficitiveit van je (werk)hypothese/ontwerpdoel en de validiteit/betrouwbaarheid van de gebruikte onderzoeksmethode te kunnen verifiëren. 
 
 Waarnemen als ontwerptaal voor CMD'ers
 - Fysieke ruimte versus Mentale ruimte
 
 Op zoek naar de menselijke maat
 - Neuro-ethologie versus Human-Centred Design
+
+Human-centred = de interface, het concept erachter en de volgende stap.
+
+Ethologie is een ander woord dan gedrag, neuro heeft betrekking op de relatie tussen hersenen en gedrag. 
+
+
 
