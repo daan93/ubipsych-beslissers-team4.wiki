@@ -140,3 +140,14 @@ Zintuigen
 - Voelen
 - Horen
 - Indirect ruiken en proeven als er een geurverspreider aan vastmaakt of als je de edison gebruikt om eten van de keuken naar een persoon te brengen. 
+
+## Testen
+Onze hypothese
+?????
+
+De test
+Het onderzoek kunt u vinden via deze link: ?????????
+    
+Verzamel je data
+???????
+
