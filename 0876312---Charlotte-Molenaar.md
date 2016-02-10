@@ -59,3 +59,27 @@
 3. Irritatie
 4. Vrolijkheid
 5. Concentratie
+
+## Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q Edison) -elke student ten minste vijf
+
+1. Liefde 
+2. Honger
+3. Dromen
+4. Verdriet
+5. Gedachten
+
+## Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.
+
+1. Zien
+2. Voelen
+3. Horen
+4. Proeven
+5. Ruiken
+
+## Reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
+
+Bij gewaarwording worden sensorische prikkels gemeten. Bij perceptie worden de gegevens uit de gewaarwording geïnterpreteerd. Perceptie is niet mogelijk voor drones aangezien zij geen mogelijkheid hebben tot het interpreteren van informatie, wat mensen wel kunnen. Als mensen iets zien kunnen zij interpreteren waar het om gaat. Het is dan geen data, maar bijvoorbeeld een houten stoel, zachte stof of mens. Data kan door drones niet als bijvoorbeeld een tafel geïnterpreteerd worden want dat kennen zij niet.
+
+## Geef een beschouwing waar het essentiele verschil blijkt tussen perceptie en gewaarwording
+
+Bij gewaarwording worden sensorische prikkels gemeten. Bij perceptie worden de gegevens uit de gewaarwording geïnterpreteerd. Perceptie is niet mogelijk voor drones aangezien zij geen mogelijkheid hebben tot het interpreteren van informatie, wat mensen wel kunnen. Als mensen iets zien kunnen zij interpreteren waar het om gaat. Het is dan geen data, maar bijvoorbeeld een houten stoel, zachte stof of mens. Data kan door drones niet als bijvoorbeeld een tafel geïnterpreteerd worden want dat kennen zij niet.
