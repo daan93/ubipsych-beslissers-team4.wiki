@@ -47,6 +47,7 @@
 19. hoe ben je er achter gekomen dat je RSI had?
 20. Wat kan je allemaal niet meer doen door RSI?
 
+# Verken testen met Q Edison
 
 Welke 5 waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?
 - Blijdschap 
