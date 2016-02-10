@@ -59,7 +59,6 @@ Bijvoorbeeld: de zaadjes van een plant, de bodem waar de zaadjes in groeien en h
 Alleen de hoeveelheid water is verschillend om te testen bij welke hoeveelheid water het zaadje het hardste groeit.
 
 **Gecontroleerd experiment:**
-
 Op onze gezamenlijke blog ziet u dat: 
 De hypothese is dat zodra de lijn waarop de Q-edison rijdt, minder dan 5mm dik is de Q-edison stopt met het volgen van de lijn.
 De test Het onderzoek kunt u vinden via deze link: https://youtu.be/5b6s1294ZMM
