@@ -24,7 +24,6 @@
 
 
 
-
 **Vragen over RSI:**
 
 1. Wat is RSI?
@@ -47,3 +46,31 @@
 18. Voor dat je ziek werd, was je al bekend met deze ziekte?
 19. hoe ben je er achter gekomen dat je RSI had?
 20. Wat kan je allemaal niet meer doen door RSI?
+
+**Experiment:**
+
+Een gecontroleerde experiment is een experiment in welke alle onderdelen 
+constant zijn behalve 1 variabele. Ook bekend als een eerlijke test.
+
+Basis elementen van een gecontroleerde experiment:
+- alle onderdelen zijn constant
+- 1 variabele is afwijkend 
+
+Er zijn verschillende variabelen dit zijn:
+* Onafhankelijke (Independent) variabel (Deze moet dus nooit overal hetzelfde zijn) -> De oorzaak
+* Afhankelijk (Responding) variabel (Deze reageert op alles) -> Het effect
+* Vaste (Control) variabel (Deze staan altijd vast) -> Constante factoren
+
+Bijvoorbeeld:
+
+Je wilt testen of de hoeveelheid gegeven water de groei van een plant beïnvloed. 
+Je neemt 4 precies hetzelfde plant zaadjes, je plant ze naast elkaar in zelfde omgeving. Dat zijn de constante onderdelen. Enige wat er afwijkend is per plant is de hoeveelheid water die er wordt gegeven. Aan plant 1 geef je 100 ml, aan plant 2 50 ml, aan plant 3 25ml en aan plant 4 geen water. Aan de groei van alle planten kan je dus testen of hoeveelheid gegeven water invloed heeft op de groei van een plant. 
+
+
+Experiment:
+
+1. Een vraag
+2. Onderzoek
+3. Hypothese testen
+4. Verzamelen en analyseren van date
+5. Conclusie 
