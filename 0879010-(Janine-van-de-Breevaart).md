@@ -112,6 +112,23 @@ Sensoren in je lichaam:
 - Foto-receptoren
 - Nocio-receptoren
 
+Perceptie ontstaat in ons brein. 
+
+Psyhical world -> [perceptie subjectief]Sensory process, (registreren van informatie) -> Decision process (besluit nemen)[/perceptie subjectief]->Response behavior
+
+Perceptie is het proces in ons brein waarbij de waarnemer prikkels (stimuli) vanuit de (uitwendige & inwendige) omgeving selecteert, organiseert en interpreteert, zodat er een zinvol en betekenisvol beeld van de buitenwereld en ons lichaam ontstaat.
+
+Bij horen en zien worden ongelijksoortige stimuli omgevormd in zenuwimpulsen.
+
+visuele waarneming (zien) is gelokaliseerd en opgeslagen in een heel ander deel van onze hersenen dan autiditieve waarneming (horen)
+
+Auditieve informatie is tonotopsche geordend terwijl visuele informatie retinotopsch is geordend. 
+
+
+
+
+
+
 
 
 
