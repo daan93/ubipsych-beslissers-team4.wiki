@@ -46,10 +46,14 @@ Opdrachten van Renate Bartels
 19. Is het erfelijk?
 20. Is er fysiotherapie voor RSI?
 
-Welke 5 gedragingen kan ik oproepen bij de doelgroep met de Q edison:
-Afleiding
-Vermaken
-Irriteren
-Klappen
-Weerstand
+**Welke 5 gedragingen kan ik oproepen bij de doelgroep met de Q edison:**
+ Afleiding
+ Vermaken
+ Irriteren
+ Klappen
+ Weerstand
 
+**Wat de basis elementen zijn van een gecontroleerd experiment**
+Bevat een variabelen die je wil testen de rest van de attributen is precies hetzelfde.
+Bijvoorbeeld: de zaadjes van een plant, de bodem waar de zaadjes in groeien en het zonlicht is gelijk.
+Alleen de hoeveelheid water is verschillend om te testen bij welke hoeveelheid water het zaadje het hardste groeit.
