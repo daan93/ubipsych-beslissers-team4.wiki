@@ -1,4 +1,4 @@
-Mogelijke en onmogelijke problematische overgangen in het leven van een student (Janine)
+# Mogelijke en onmogelijke problematische overgangen in het leven van een student (Janine)
 
 1. Geconcentreerd, Niet geconcentreerd
 2. Wifi > Geen wifi
@@ -49,6 +49,10 @@ Voor studenten die (nog) geen RSI hebben
 8. Weet je misschien nog interessante technologieën die misschien van toepassing kunnen zijn, voor een ter voorkoming van RSI?
 9. Hoe denk je dat de school mee kan helpen om RSI zo veel mogelijk te voorkomen?
 10. Welke soort student denk jij maakt de meeste kans op het krijgen van RSI?
+
+Verken testen met Q Edison
+Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?
+- 
 
 
 
