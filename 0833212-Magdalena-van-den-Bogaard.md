@@ -95,18 +95,16 @@ De verzamelde data Uit de test is gebleken dat de Q-edison stopt bij een lijn va
 # Toepasselijkheid van menselijke maat op drones
 
 beschrijf aspecten waarin menselijke maat niet van toepassing is op drones:
-- pijn
-- verdriet
-- blijdschap 
-- honger
-- liefde
-- denken 
-
-
+- Drones kunnen geen pijn voelen
+- Drones hebben geen gevoelens
+- Drones kunnen niet zelfstandig denken, ze moeten geprogrammeerd worden 
+- Drones hebben geen besef
+- Drones kunnen zelf geen beslissingen nemen
+ 
+ 
 beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones:
 - zien
 - proeven
 - ruiken
 - voelen
 - horen
-
