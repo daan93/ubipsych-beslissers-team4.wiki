@@ -123,8 +123,23 @@ Bij horen en zien worden ongelijksoortige stimuli omgevormd in zenuwimpulsen.
 visuele waarneming (zien) is gelokaliseerd en opgeslagen in een heel ander deel van onze hersenen dan autiditieve waarneming (horen)
 
 Auditieve informatie is tonotopsche geordend terwijl visuele informatie retinotopsch is geordend. 
+Gewaarwording is registreren/meten.
 
+## Toepasselijkheid van menselijke maat op drones
 
+Vijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de Q edison)
+- Het registreren / meten van fysieke elementen. (feitelijke informatie)
+- Gewaarwording van informatie rondom.
+- Sensorische input verschillende omstandigheden waarneemt, maar niet kan interpreteren wat de omstandigheid precies inhoud. (Vb. sensor ruikt iets, maar weet niet wat hij ruikt)
+- In deze situaties zal er nooit perceptie plaatsvinden.  
+- Analyses worden verwerkt, maar kunnen niet geconcludeerd worden. 
+
+Vijf aspecten waarin menselijke maat wel van toepassing is op drones (zoals de Q edison)
+- Een perceptie die plaats vindt in het menselijk brein.
+- Sensorische input/prikkels die worden opgenomen door het automaat / de mens en worden geïnterpreteerd. 
+- Situaties waarin gedrag van mensen wordt gemeten. 
+- Als er wordt gereageerd op datgene wat er wordt gezien. 
+- Als de receptoren van het lichaam worden aangeroepen en deze signalen verzend naar de hersenen en deze ook daadwerkelijk beseft worden.
 
 
 
