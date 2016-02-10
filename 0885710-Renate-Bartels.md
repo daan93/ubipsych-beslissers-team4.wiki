@@ -46,4 +46,10 @@ Opdrachten van Renate Bartels
 19. Is het erfelijk?
 20. Is er fysiotherapie voor RSI?
 
+Welke 5 gedragingen kan ik oproepen bij de doelgroep met de Q edison:
+Afleiding
+Vermaken
+Irriteren
+Klappen
+Weerstand
 
