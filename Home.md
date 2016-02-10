@@ -143,11 +143,11 @@ Zintuigen
 
 ## Testen
 Onze hypothese
-?????
+Zodra de lijn waarop de Q-edison rijdt, minder dan 2 mm dik is stopt de Q-edison met de lijn volgen. 
 
 De test
 Het onderzoek kunt u vinden via deze link: ?????????
     
-Verzamel je data
+De verzamelde data
 ???????
 
