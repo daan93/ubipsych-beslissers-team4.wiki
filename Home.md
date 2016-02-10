@@ -149,5 +149,5 @@ De test
 Het onderzoek kunt u vinden via deze link: ?????????
     
 De verzamelde data
-???????
+Uit de test is gebleken dat de Q-edison stopt bij een lijn van zo'n 5mm dik. 
 
