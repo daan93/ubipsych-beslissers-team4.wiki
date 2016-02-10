@@ -66,7 +66,7 @@ Uit de verzamelde data uit de test is gebleken dat de Q-edison stopt bij een lij
 
 **Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones**
 
-1. Verdrietig
+1. Verdrietig 
 2. Vrolijk
 3. Denken
 4. Dromen
@@ -80,6 +80,8 @@ Uit de verzamelde data uit de test is gebleken dat de Q-edison stopt bij een lij
 3. Zicht
 4. Proeven
 5. Horen
+
+
 
 **Reflecteer individueel op het verschil tussen perceptie en gewaarwording**
 
