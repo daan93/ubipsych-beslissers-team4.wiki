@@ -82,4 +82,5 @@ Uit de verzamelde data uit de test is gebleken dat de Q-edison stopt bij een lij
 5. Horen
 
 **Reflecteer individueel op het verschil tussen perceptie en gewaarwording**
+
 Bij gewaarwording hebben de hersenen de prikkels nog niet verwerkt zoals dat wel het geval is bij perceptie is.
