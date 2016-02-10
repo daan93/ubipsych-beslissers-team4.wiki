@@ -85,5 +85,5 @@ Uit de verzamelde data uit de test is gebleken dat de Q-edison stopt bij een lij
 
 **Reflecteer individueel op het verschil tussen perceptie en gewaarwording**
 
-Gewaarwording is het gebruiken van zintuigen of bij een machine bijvoorbeeld input registreren die hij heeft gemeten met een sensor. Perceptie is als je een betekenis geeft aan zintuigelijk waarnemingen of prikkels.
-Bijvoorbeeld als ik mijn eten zie, krijg ik trek omdat het er lekker uitziet.
+Gewaarwording is het gebruiken van zintuigen of bij een machine bijvoorbeeld input registreren die hij heeft gemeten doormiddel van een sensor. Perceptie is als je een betekenis geeft aan zintuigelijk waarnemingen of prikkels.
+Bijvoorbeeld als ik mijn eten zie krijg ik trek, omdat het er lekker uitziet.
