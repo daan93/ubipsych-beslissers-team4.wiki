@@ -24,7 +24,7 @@
 
 
 
-**Vragen over RSI:**
+**Vragen aan de doelgroep:**
 
 1. Wat is RSI?
 2. Hoe kom je eraan?
