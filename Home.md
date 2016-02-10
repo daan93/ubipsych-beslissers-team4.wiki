@@ -141,6 +141,21 @@ Zintuigen
 - Horen
 - Indirect ruiken en proeven als er een geurverspreider aan vastmaakt of als je de edison gebruikt om eten van de keuken naar een persoon te brengen. 
 
+
+# Gecontroleerd Experiment
+
+Een gecontroleerde experiment is een experiment in welke alle onderdelen constant zijn behalve 1 variabele. Ook bekend als een eerlijke test.
+
+Basis elementen van een gecontroleerde experiment:
+
+alle onderdelen zijn constant
+1 variabele is afwijkend
+Er zijn verschillende variabelen dit zijn:
+
+Onafhankelijke (Independent) variabel (Deze moet dus nooit overal hetzelfde zijn) -> De oorzaak
+Afhankelijk (Responding) variabel (Deze reageert op alles) -> Het effect
+Vaste (Control) variabel (Deze staan altijd vast) -> Constante factoren
+
 ## Testen
 Onze hypothese
 Zodra de lijn waarop de Q-edison rijdt, minder dan 5mm dik is stopt de Q-edison met het volgen van de lijn. 
