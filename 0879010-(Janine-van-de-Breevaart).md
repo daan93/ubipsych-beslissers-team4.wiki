@@ -58,7 +58,7 @@ Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Ediso
 - Verwarring
 - Chagerijnigheid
 
-Testen (Wat heb ik geleerd over een gecontroleerd experiment?)
+## Testen (Wat heb ik geleerd over een gecontroleerd experiment?)
 
 Bij een gecontroleerd experiment is het belangrijk om de volgende stappen te nemen:
 1. Stel een vraag
