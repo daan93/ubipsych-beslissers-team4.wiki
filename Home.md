@@ -190,7 +190,21 @@ Video 2: https://youtu.be/IcPEIPawB40
 8. Sensorische input verschillende omstandigheden waarneemt, maar niet kan interpreteren wat de omstandigheid precies inhoud. (Vb. sensor ruikt iets, maar weet niet wat hij ruikt)
 9. Situaties waar geen perceptie plaatsvindt.
 10. Verwerking van analyses, maar hieruit geen conclusie kunnen krijgen.
-
+1. Perceptie van spraak en taal
+1. betekenis die mensen aan objecten geven.
+1. Emoties die loskomen bij het herkennen van waarnemingen
+1. Voortplanting door middel van geslachtsgemeenschap
+1. Liefde voor elkaar / Haat tegenover elkaar
+1. Liefde
+1. Honger
+1. Dromen
+1. Verdriet
+1. Gedachten
+1. Drones kunnen geen pijn voelen
+1. Drones hebben geen gevoelens
+1. Drones kunnen niet zelfstandig denken, ze moeten geprogrammeerd worden
+1. Drones hebben geen besef
+1. Drones hebben geen perceptie
 
 
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
@@ -205,4 +219,18 @@ Video 2: https://youtu.be/IcPEIPawB40
 8. Situaties waarin gedrag van mensen wordt gemeten.
 9. Reageren op datgene wat er wordt gezien.
 10. Aangeroepen receptoren van het lichaam zenden een signaal naar de hersenen en deze laten het de mens beseffen.
-
+1. Gewaarworden dat er objecten aanwezig zijn in de ruimte
+1. Zintuigen worden nagebootst door middel van sensors die input registreren en meten
+1. Reageren op een waarneming door het genereren van output
+1. motoriek gebruiken om de wereld om je heen te beïnvloeden
+1. motoriek gebruiken om je te verplaatsen in de fysieke ruimte
+1. Zien
+1. Voelen
+1. Horen
+1. Proeven
+1. Ruiken
+1. Gewaarwording van objecten
+1. Registratie en meten
+1. Sensorische input kan nagemaakt worden
+1. Gedrag
+1. Motoriek
