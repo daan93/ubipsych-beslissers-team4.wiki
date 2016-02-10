@@ -75,6 +75,7 @@ Er zijn verschillende variabelen dit zijn:
 - Vaste (Control) variabel (Deze staan altijd vast) -> Constante factoren
    
 **Analyse**
+
 Ontwerpen = De toekomstige / gewenste situatie exploreren, door verschillende oplossingsrichtingen in kaart te brengen.
 Prototypen = Ontwerpideeën zodanig concretiseren, dat de werking ervan ervaren en gevalideerd (getest) kunnen worden worden. 
 Analyseren = het in kaart brengen van de mate waarin een prototype door gebruikers in een gegeven praktijkomgeving kan worden gebruikt/toegepast/ervaren.
