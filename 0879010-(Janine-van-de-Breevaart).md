@@ -61,6 +61,7 @@ Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Ediso
 ## Testen (Wat heb ik geleerd over een gecontroleerd experiment?)
 
 Bij een gecontroleerd experiment is het belangrijk om de volgende stappen te nemen:
+
 1. Stel een vraag
 2. Doe onderzoek
 3. Test je hypothese 
