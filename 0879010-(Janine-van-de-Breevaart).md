@@ -144,7 +144,6 @@ Vijf aspecten waarin menselijke maat wel van toepassing is op drones (zoals de Q
 Het verschil tussen perceptie en gewaarwording
 Gewaarwording houdt in dat er informatie wordt geregistreerd en gemeten, in deze stap wordt de informatie dus nog niet geïnterpreteerd. Bij perceptie gaat dit verder. Hierbij wordt er ook informatie geregistreerd en gemeten en door de hersenen worden deze geselecteerd, georganiseerd en geinterpreteert. Nadat dit heeft plaatsgevonden ontstaat er een zinvol en betekenisvol beeld van de buitenwereld en ons lichaam. 
 
-reflecteer indiviueel op het verschil tussen perceptie en gewaarwording
 
 
 
