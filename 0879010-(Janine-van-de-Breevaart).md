@@ -58,5 +58,21 @@ Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Ediso
 - Verwarring
 - Chagerijnigheid
 
+Testen (Wat heb ik geleerd over een gecontroleerd experiment?)
+
+Bij een gecontroleerd experiment is het belangrijk om de volgende stappen te nemen:
+1. Stel een vraag
+2. Doe onderzoek
+3. Test je hypothese 
+4. Collect en analyseer de data
+5. Maak een conclusie en deel je bevindingen. 
+
+Er zijn verschillende variabelen dit zijn:
+- Onafhankelijke (Independent) variabel (Deze moet dus nooit overal hetzelfde zijn) -> De oorzaak
+- Afhankelijk (Responding) variabel (Deze reageert op alles) -> Het effect
+- Vaste (Control) variabel (Deze staan altijd vast) -> Constante factoren
+- 
+   
+
 
 
