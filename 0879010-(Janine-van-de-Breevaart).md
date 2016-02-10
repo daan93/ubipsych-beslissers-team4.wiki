@@ -131,15 +131,16 @@ Vijf aspecten waarin menselijke maat niet van toepassing is op drones (zoals de 
 - Het registreren / meten van fysieke elementen. (feitelijke informatie)
 - Gewaarwording van informatie rondom.
 - Sensorische input verschillende omstandigheden waarneemt, maar niet kan interpreteren wat de omstandigheid precies inhoud. (Vb. sensor ruikt iets, maar weet niet wat hij ruikt)
-- In deze situaties zal er nooit perceptie plaatsvinden.  
-- Analyses worden verwerkt, maar kunnen niet geconcludeerd worden. 
+- Situaties waar geen perceptie plaatsvindt. 
+- Verwerking van analyses, maar hieruit geen conclusie kunnen krijgen. 
 
 Vijf aspecten waarin menselijke maat wel van toepassing is op drones (zoals de Q edison)
 - Een perceptie die plaats vindt in het menselijk brein.
 - Sensorische input/prikkels die worden opgenomen door het automaat / de mens en worden geïnterpreteerd. 
 - Situaties waarin gedrag van mensen wordt gemeten. 
-- Als er wordt gereageerd op datgene wat er wordt gezien. 
-- Als de receptoren van het lichaam worden aangeroepen en deze signalen verzend naar de hersenen en deze ook daadwerkelijk beseft worden.
+- Reageren op datgene wat er wordt gezien. 
+- Aangeroepen receptoren van het lichaam zenden een signaal naar de hersenen en deze laten het de mens beseffen. 
+
 
 
 
