@@ -99,12 +99,14 @@ beschrijf aspecten waarin menselijke maat niet van toepassing is op drones:
 - Drones hebben geen gevoelens
 - Drones kunnen niet zelfstandig denken, ze moeten geprogrammeerd worden 
 - Drones hebben geen besef
-- Drones kunnen zelf geen beslissingen nemen
+- Drones hebben geen perceptie
  
  
 beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones:
-- zien
-- proeven
-- ruiken
-- voelen
-- horen
+- Gewaarwording van objecten
+- Registratie en meten 
+- Sensorische input kan nagemaakt worden 
+- Gedrag
+- Motoriek
+
+
