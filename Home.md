@@ -185,6 +185,12 @@ Video 2: https://youtu.be/IcPEIPawB40
 3. Denken
 4. Dromen
 5. Liefdesverdriet
+6. Het registreren / meten van fysieke elementen. (feitelijke informatie)
+7. Gewaarwording van informatie rondom.
+8. Sensorische input verschillende omstandigheden waarneemt, maar niet kan interpreteren wat de omstandigheid precies inhoud. (Vb. sensor ruikt iets, maar weet niet wat hij ruikt)
+9. Situaties waar geen perceptie plaatsvindt.
+10. Verwerking van analyses, maar hieruit geen conclusie kunnen krijgen.
+
 
 
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
@@ -194,3 +200,9 @@ Video 2: https://youtu.be/IcPEIPawB40
 3. Zicht
 4. Proeven
 5. Horen
+6. Een perceptie die plaats vindt in het menselijk brein.
+7. Sensorische input/prikkels die worden opgenomen door het automaat / de mens en worden geïnterpreteerd.
+8. Situaties waarin gedrag van mensen wordt gemeten.
+9. Reageren op datgene wat er wordt gezien.
+10. Aangeroepen receptoren van het lichaam zenden een signaal naar de hersenen en deze laten het de mens beseffen.
+
