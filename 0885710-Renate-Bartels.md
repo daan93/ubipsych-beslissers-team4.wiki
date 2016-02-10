@@ -68,17 +68,17 @@ Uit de verzamelde data uit de test is gebleken dat de Q-edison stopt bij een lij
 
 1. Verdrietig 
 2. Vrolijk
-3. Denken
-4. Dromen
-5. Liefdesverdriet
+3. Drones kunnen niet denken
+4. Drones kunnen niet dromen of dromen meten en registreren.
+5. Drones kunnen via sensorische input meten dat we bijvoorbeeld huilen maar hebben geen perceptie dus weten ze niet wat liefdesverdriet is.
 
 
 **Beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones -elke student ten minste vijf.**
 
 1. Voelen
 2. Ruiken
-3. Zicht
-4. Proeven
+3. Drones kunnen wel gewaarworden want ze zien dat ze ergens overheen rijden maar geven er geen perceptie aan, omdat ze niet kunnen interpreteren.
+4. Drones kunnen via sensoren stoffen waarnemen maar ze kunnen niet proeven.
 5. Horen
 
 
