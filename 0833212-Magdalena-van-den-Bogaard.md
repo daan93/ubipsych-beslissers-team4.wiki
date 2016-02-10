@@ -82,3 +82,11 @@ Experiment:
 3. Hypothese testen
 4. Verzamelen en analyseren van date
 5. Conclusie 
+
+# Testen
+
+Onze hypothese Zodra de lijn waarop de Q-edison rijdt, minder dan 5mm dik is stopt de Q-edison met het volgen van de lijn.
+
+De test Het onderzoek kunt u vinden via deze link: https://youtu.be/5b6s1294ZMM
+
+De verzamelde data Uit de test is gebleken dat de Q-edison stopt bij een lijn van zo'n 5mm dik.
