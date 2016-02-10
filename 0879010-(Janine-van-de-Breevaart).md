@@ -68,6 +68,7 @@ Bij een gecontroleerd experiment is het belangrijk om de volgende stappen te nem
 5. Maak een conclusie en deel je bevindingen. 
 
 Er zijn verschillende variabelen dit zijn:
+
 - Onafhankelijke (Independent) variabel (Deze moet dus nooit overal hetzelfde zijn) -> De oorzaak
 - Afhankelijk (Responding) variabel (Deze reageert op alles) -> Het effect
 - Vaste (Control) variabel (Deze staan altijd vast) -> Constante factoren
