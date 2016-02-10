@@ -148,13 +148,21 @@ Een gecontroleerde experiment is een experiment in welke alle onderdelen constan
 
 Basis elementen van een gecontroleerde experiment:
 
-alle onderdelen zijn constant
-1 variabele is afwijkend
-Er zijn verschillende variabelen dit zijn:
+- Alle onderdelen zijn constant
+- 1 variabele is afwijkend
+- Er zijn verschillende variabelen dit zijn:
 
 Onafhankelijke (Independent) variabel (Deze moet dus nooit overal hetzelfde zijn) -> De oorzaak
 Afhankelijk (Responding) variabel (Deze reageert op alles) -> Het effect
 Vaste (Control) variabel (Deze staan altijd vast) -> Constante factoren
+
+Experiment:
+
+1. Een vraag
+2. Onderzoek
+3. Hypothese testen
+4. Verzamelen en analyseren van date
+5. Conclusie 
 
 ## Testen
 Onze hypothese
@@ -165,4 +173,3 @@ Het onderzoek kunt u vinden via deze link: https://youtu.be/5b6s1294ZMM
     
 De verzamelde data
 Uit de test is gebleken dat de Q-edison stopt bij een lijn van zo'n 5mm dik. 
-
