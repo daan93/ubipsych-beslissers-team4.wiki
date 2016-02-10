@@ -178,7 +178,7 @@ Uit de test is gebleken dat de Q-edison stopt bij een lijn van zo'n 5mm dik.
 _______________
 Video 2: https://youtu.be/IcPEIPawB40
 
-**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones **
+**Beschrijf aspecten waarin menselijke maat niet van toepassing is op drones** 
 1. Verdrietig
 2. Vrolijk
 3. Denken
