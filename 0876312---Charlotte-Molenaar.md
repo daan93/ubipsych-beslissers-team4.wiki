@@ -51,3 +51,11 @@
 19. Wat zou jij denken dat je kunt doen om RSI te voorkomen?
 20. Wanneer zou jij denken dat je geen muisarm maar een RSI hebt?
 21. Zou je naar een dokter gaan met een muisarm?
+
+
+## Welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?
+1. Afleiding
+2. Beweging
+3. Irritatie
+4. Vrolijkheid
+5. Concentratie
