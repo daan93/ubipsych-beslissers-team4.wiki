@@ -92,11 +92,13 @@ Bijvoorbeeld als ik mijn eten zie krijg ik trek, omdat het er lekker uitziet.
 
 Doel: Wij willen dat het risico op RSI verlaagd wordt.
 
-Begin
-1.Eerst wil ik testen hoe een smsje versturen in een koude temperatuur gaat.
-2.Daarna wil ik testen hoe hetzelfde smsje versturen in een warme temperatuur gaat.
-3.Daarna wil ik testen hoe hetzelfde smsje versturen in een normale temperatuur gaat.
-Einde
+Begin: Vergroot risico op RSI.
+
+1.Onderzoek doen naar RSI.
+3.Ontwerp maken om het risico van RSI te verminderen.
+2.Prototype maken
+3.Testen
+Einde: Risico op RSI verlagen.
 
 **Per student: identificeer en beschrijf een aanname die je doet**
 Mijn aanname is dat door een warme temperatuur spierspanningen verminderd kunnen worden.
