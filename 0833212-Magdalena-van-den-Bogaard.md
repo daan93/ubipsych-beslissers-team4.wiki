@@ -131,3 +131,4 @@ Doelsituatie Wij willen dat het risico op RSI verlaagd wordt.
 
 Aanname 
 
+Een licht signaal is beter dan en geluid signaal om aan te geven dat de persoon in een verkeerde houding zit. Ik denk dat een geluid signaal na een tijdje irritant wordt en licht niet. 
