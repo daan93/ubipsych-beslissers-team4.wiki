@@ -154,7 +154,7 @@ Daarna ga ik testen hoe mijn spieren reageren als ik met veel kleren aan (als he
 
 1. typenummer en fabrikant:SEN-11574 SparkFun
 2. prijs:23,62
-3. soort sensor:Hartslag meter
+3. soort sensor: Hartslag meter
 4. moeilijkheidsgraad: 1 ster Clip gewoon de Pulse-sensor om uw oorlel of vingertop en sluit deze aan op uw 3 of 5 Volt Arduino en je bent klaar om de hartslag te lezen bent, niet zo heel moeilijk!
 5. grenswaarden en nauwkeurigheid:Betrouwbaar
 6. mogelijkheden binnen het concept: het meten van de hartslag als een proefpersoon pijn heeft.
