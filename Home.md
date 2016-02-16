@@ -245,7 +245,5 @@ Video 2: https://youtu.be/IcPEIPawB40
 
 ### Ontwerpen week 2
 
-- Ontwerpprobleem uiteenrafelen in kleine concrete vragen
-- Per vraag een prototype ontwerpen om vraag mee te testen (acitivity diagram)
-- Testopzet ontwerpen (flow per testcase)
+
 
