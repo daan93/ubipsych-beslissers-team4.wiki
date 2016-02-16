@@ -100,3 +100,62 @@ Ald je bezig bent met een ergonomische muis duurt het langer voordat iemand last
 ## Bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt
 
 Test duurt twee dagen. Twee dagen moeten de testpersonen precies dezelfde handeling op een computer uitvoeren. De ene dag met de muis, de andere met het touchpad. Noteren wanneer iemand last krijgt van zijn hand en wanneer hij echt moet stoppen. Kijken wat beter werkt.
+
+## 5 Sensors die in het project van pas kunnen komen
+
+Fingerprint Scanner - 5V TTL (GT-511C1R)
+- SEN-13007
+- $31.95
+- Fingerprint scanner
+- Moeilijkheid: ★★
+- Je kunt een signaal bijvoorbeeld uitzetten door je vinger te scannen. 
+- Gegevens:
+- High-Speed, High-Accuracy Fingerprint Identification using the SmackFinger 3.0 Algorithm
+* - Download Fingerprint Images from the Device
+* - Read and Write Fingerprint Templates and Databases
+* - Simple UART protocol (Default 9600 baud)
+* - Capable of 1:1 Verification and 1:N Identification
+* - 360° Fingerprint Recognition
+
+Temperature Sensor - TMP36
+- SEN-10988 ROHS
+- $1.50
+- Temperatuur sensor
+- Moeilijkheid: ★
+- Als je bijvoorbeeld in een ruimte zit die te warm of te koud is kan dan je spieren beïnvloeden. Is dus interessant om te kijken naar hoe mensen reageren en dan kijken of het aan de temperatuur kan liggen
+- Gegevens:
+* - Voltage Input: 2.7 V to 5.5 VDC
+* - 10 mV/°C scale factor
+* - ±2°C accuracy over temperature
+* - ±0.5°C linearity
+* - Operating Range: −40°C to +125°C
+
+PIR Motion Sensor (JST)
+- SEN-13285 ROHS
+- $9.95
+- Bewegingssensor
+- Moeilijkheid: ★★
+- Als er te lang geen duidelijke beweging is geweest kan de Arduino hierop inspelen door bijvoorbeeld een signaal te geven.
+- Werkt met 5 tot 12V
+
+
+SparkFun Sound Detector
+- SEN-12642 ROHS
+- $10.95
+- Geluidssensor
+- Moeilijkheid: ★★
+- Als er te lang geen geluid geweest is kan de Arduino hiermee een signaal afgeven om je actiever te maken.
+
+SparkFun RGB and Gesture Sensor - APDS-9960
+- SEN-12787 ROHS
+- $14.95
+- RGB Licht en gebaarsensor
+- Moeilijkheid: ★★
+- Herkent gebaren dus kan hierdoor eventueel tips/acties doorgeven.
+- Gegevens:
+* - Operational Voltage: 3.3V
+* - Ambient Light & RGB Color Sensing
+* - Proximity Sensing
+* - Gesture Detection
+* - Operating Range: 4-8in (10-20cm)
+* - I2C Interface (I2C Address: 0x39)
