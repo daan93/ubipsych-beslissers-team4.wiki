@@ -115,6 +115,7 @@ Daarna ga ik testen hoe mijn spieren reageren als ik met veel kleren aan (als he
 **kies per persoon vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept.**
 
 **SparkFun Atmosferische druksensor Breakout - BMP180**
+
 1. typenummer en fabrikant SEN-11824 ROHS SparkFun
 2. prijs 9,42
 3. soort sensor: sensor om de druk te meten.
@@ -123,6 +124,7 @@ Daarna ga ik testen hoe mijn spieren reageren als ik met veel kleren aan (als he
 6. mogelijkheden binnen het concept: meten van de druk die bijvoorbeeld op een muis wordt uitgeoefend.
 
 **Infrarood Thermometer - MLX90614**
+
 1. typenummer en fabrikant SEN-09570 ROHS SparkFun
 2. prijs:18,89
 3. soort sensor: kan omgevingstemperatuur en lichaamstemperatuur meten.
@@ -131,6 +133,7 @@ Daarna ga ik testen hoe mijn spieren reageren als ik met veel kleren aan (als he
 6. mogelijkheden binnen het concept: Het meten van de temperatuur, een goede temperatuur zorgt voor minder RSI klachten.
 
 **Fingerprint Scanner - 5V TTL (GT-511C1R)**
+
 1. typenummer en fabrikant: SEN-13007 SparkFun
 2. prijs:€ 30.25
 3. soort sensor: vinger afdruk scannen
@@ -148,6 +151,7 @@ Daarna ga ik testen hoe mijn spieren reageren als ik met veel kleren aan (als he
 6. mogelijkheden binnen het concept: Het opnemen van de testen die wij gaan uitvoeren.
 
 **polssensor**
+
 1. typenummer en fabrikant:SEN-11574 SparkFun
 2. prijs:23,62
 3. soort sensor:Hartslag meter
