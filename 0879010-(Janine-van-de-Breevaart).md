@@ -197,7 +197,18 @@ Waarnemen is oordelen male / female?
 
 Waarnemen is kansberekenen. Waarnemen is switchen tussen gelijke waarschijnlijkheden. 
 
+## Stroomdiagram ontwerpen week 2
+Begin: Vergrote kans op RSI
+Eind: Verlaging van het risico op RSI
 
+Stroomdiagram
+Vergrote kans op RSI -> Gewoonten van studenten leren begrijpen -> Situaties waarin een student zich kan bevinden, leren begrijpen -> Concluderen of het probleem voortkomt uit de student en/of uit het (tekort aan) meubilair -> 
+
+Als het vanuit de student komt:
+Probleem komt voort uit de student -> Een prototype ontwerpen wat de symptomen van RSI tegenhoudt of zo klein mogelijk houdt -> Testen en analyseren (3x) -> prototype verbeteren (3x) -> Concluderen dat het prototype is voltooid en foutloos is -> Realiseren product -> Lanceren product
+
+Als het vanuit het meubilair komt:
+Probleem komt voort uit het meubilair -> Meubilair onder de loep nemen -> Een prototype ontwerpen voor de ultieme stoel en tafel die de symptomen van RSI tegenhoudt of zo klein mogelijk houdt -> Testen en analyseren (3x) -> prototype verbeteren (3x) -> Concluderen dat het prototype is voltooid en foutloos is -> Realiseren product -> Lanceren product 
 
 
 
