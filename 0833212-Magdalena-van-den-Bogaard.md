@@ -109,4 +109,8 @@ beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones:
 - Gedrag
 - Motoriek
 
+# Week 2
+
+### Ontwerpen
+
 
