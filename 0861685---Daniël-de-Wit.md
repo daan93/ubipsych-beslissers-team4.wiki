@@ -98,3 +98,17 @@ Mijn aanname is dat een testpersoon door het ontvangen van hoorbare of visuele f
 ### Beschrijving testopstelling
 
 Een sensor op het beelscherm meet op welke hoogte die staat. Een andere sensor meet op welke hoogte de ogen van de testpersoon zich bevinden. Als er te veel hoogteverschil is wordt er hoorbare - of visuele feedback gegeven. Als het hoogteverschil ideaal is voor een juiste werkhouding is er geen feedback. 
+
+## Testontwerp
+
+### Variabelen
+
+* Hoogte van het beeldscherm > Gecontroleerde variabele
+* Hoogte van de ogen van de testpersoon > Onafhankelijke variabele
+* Verschil tussen hoogte van het beeldscherm en de hoogte van de ogen van de testpersoon > Afhankelijke variabele
+
+### Manieren waarop dit uit de hand kan lopen
+
+* Er is geen bureaustoel en beeldscherm aanwezig
+* De aanwezige bureaustoel past niet bij het aanwezige bureau
+* De testpersoon wil niet meewerken
