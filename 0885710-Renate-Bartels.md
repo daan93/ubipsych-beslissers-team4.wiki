@@ -139,9 +139,9 @@ grenswaarden en nauwkeurigheid: Heel betrouwbaar
 mogelijkheden binnen het concept: Producten beveiligen tegen diefstal.
 
 **SparkFun Electret Microfoon Breakout**
-typenummer en fabrikant:BOB-09964 ROHS SparkFun
-prijs:7,53
-soort sensor: opnemen van geluid
+  typenummer en fabrikant:BOB-09964 ROHS SparkFun
+  prijs:7,53
+  soort sensor: opnemen van geluid
 moeilijkheidsgraad:2 sterren, omdat ik niet weet hoe ik met de data uit de sheets moet omgaan.
 grenswaarden en nauwkeurigheid:100x opamp op de klanken van de stem, de deur klopt, etc luid genoeg door een microcontroller Analog te worden opgevangen.
 mogelijkheden binnen het concept: Het opnemen van de testen die wij gaan uitvoeren.
