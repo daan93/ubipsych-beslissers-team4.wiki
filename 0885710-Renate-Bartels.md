@@ -97,11 +97,9 @@ Begin
 Einde
 
 **Per student: identificeer en beschrijf een aanname die je doet**
-Warmte helpt om spieren te ontspannen.
+Mijn aanname is dat gemeten kan worden wat voor effect de temperatuur heeft op een student.
+Aan de hand daarvan kan de ideale temperatuur bepaald worden.
 
 **Per student: bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt**
-1.Ik ga buiten testen om zonder handschoenen op mijn telefoon een smsje te typen.
-2.Uit mijn test wil ik opmaken of dit makkelijk gaat of moeilijk en wat er gebeurd met mijn spieren.
-3.Hierna ga ik hetzelfde smsje binnen typen en kijken of mijn spieren daar aanspannen of ontspannen.
-4.Daarna ga ik testen of het sturen van een smsje als ik een tijdje een warm kopje koffie vast heb gehad makkelijker gaat.
-5.Aan de hand van dit onderzoek ga ik een conclusie schrijven.
+Een sensor die meet wat de temperatuur is en wat het effect is op de spieren. 
+Als de temperatuur te veel afwijkt van de ideale temperatuur voor mensen met RSI klinkt er een een geluidssignaal of verschijnt er een bericht op een scherm.
