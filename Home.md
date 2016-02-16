@@ -242,3 +242,10 @@ Video 2: https://youtu.be/IcPEIPawB40
 1. Emoties (Verdrietig, Vrolijk, Denken, Dromen, Liefdesverdriet)
 1. Gewaarwording van pijn (vanwege ons RSI concept)
 1. Perceptie van pijn (vanwege ons RSI concept)
+
+### Ontwerpen week 2
+
+- Ontwerpprobleem uiteenrafelen in kleine concrete vragen
+- Per vraag een prototype ontwerpen om vraag mee te testen (acitivity diagram)
+- Testopzet ontwerpen (flow per testcase)
+
