@@ -225,7 +225,9 @@ De opstelling op de arduino ziet er voor het geluid element als volgt uit:
 
 De opstelling op de arduino ziet er voor het bewegings element als volgt uit:
 
+Tijdens de testen wil ik gaan filmen en wil ik gaan meten bij welk element de meeste ogen worden afgeleid om naar de arduino te kijken, vanwege de actie die daar plaats vindt. 
 
+Na deze test gedaan te hebben kan ik hieruit een conclusie trekken. 
 
 
 
