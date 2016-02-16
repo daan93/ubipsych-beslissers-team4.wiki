@@ -1,5 +1,7 @@
 Opdrachten van Daniël de Wit
 
+# Week 1
+
 ## ontwerpuitdagingen, vragen, testontwerp
 
 ### Problematische overgangen
@@ -80,3 +82,19 @@ Opdrachten van Daniël de Wit
 ### Het verschil tussen perceptie en gewaarwording
 
 Gewaarwording is het gebruiken van je zintuigen of als een machine input registreert en meet met sensoren. Perceptie is als je een betekenis geeft aan de input die je registreert, bijvoorbeeld als je mensen ziet en ze herkent als je ouders en daar vertrouwen bij voelt. Een machine kan dit niet. 
+
+# Week 2
+
+## Probleem opdelen
+
+### Stroomdiagram begin-doel situatie
+
+Beginituatie: De bureaustoel staat te laag of te hoog voor een juiste houding achter het bureau en het beeldscherm. > Gevolg: Een alarm klinkt, een licht gaat branden, er verschijnt een melding op het beeldscherm of de bureaustoel gaat trillen. > Oplossing: De persoon op de bureaustoel versteld zelf de bureaustoel of de bureaustoel wordt automatisch aangepast. > Doelsituatie: De bureaustoel staat op precies de juiste hoogte voor een ideale werkhouding.
+
+### Beschrijving aanname
+
+Mijn aanname is dat gemeten kan worden hoe de relatie is tussen de hoogte van de persoon die op de bureaustoel zit en tussen de hoogte van het beeldscherm. Aan de hand daarvan moet de ideale hoogte van de bureaustoel bepaald worden.
+
+### Beschrijving testopstelling
+
+Een sensor op het beelscherm meet op welke hoogte die staat. Een andere sensor meet op welke hoogte de ogen van de testpersoon zich bevinden. Als er te veel hoogteverschil is wordt er hoorbare - of visuele feedback gegeven. Als het hoogteverschil ideaal is voor een juiste werkhouding is er geen feedback. 
