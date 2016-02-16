@@ -260,28 +260,38 @@ Wij willen dat het risico op RSI verlaagd wordt.
 
 https://github.com/daan93/ubipsych-beslissers-team4/blob/master/sos-morsecode.ino
 
+### Synchroom knipperen
+
 Wat zou je nodig hebben om de LEDs op de Q Edison en Arduino synchroon te laten knipperen? Elke student verzint en beschrijft één andere oplossing.
+
 1. Op hetzelfde moment aan zetten. (activeren)
 2. Tijd in beiden codes gelijk stellen. 
 3. Doorheveling van de arduino naar de auto. 
 4. Met een lichtsensor kijken of er licht is en zowel de arduino als de edison hierop laten reageren. 
 5. Met een geluidsensor luisteren of er geluid is en zowel de arduino als de edison hierop laten reageren. 
 
-Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomst.
+### Verschillen
 
-Verschillen
+Wat zijn de verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomst.
+
 1. Bij de arduino kan je meer sensoren gebruiken dan bij de edison.
 2. De mate van programmeren is anders. Arduino maakt gebruik van INO code en de edison maakt gebruik van een speciaal programma. 
 3. De edison is gelijk mobiel en bij de Arduino moet je de elementen nog in het paneel zetten. 
 4. De arduino is zeer goed uit te breiden naar je eigen wensen, terwijl dit niet geldt voor de edison. 
 5. De edison werkt standaard met een batterij, terwijl dit voor de arduino niet geldt, maar wel mogelijk is.
 
-Overeenkomsten
+### Overeenkomsten
+
+Wat zijn de overeenkomsten tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomst.
+
 1. Beiden zijn met de computer aan te sturen.
 2. Beiden zijn geschikt voor testen en experimenteren. 
 3. Beiden maken gebruik van een micro-controller. 
 
+### Keuze Arduino of Q Edison
+
 Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
+
 De edison willen we gebruiken (voor zover dat mogelijk is) voor snelle testen waar je snel resultaat van wilt zien. De arduino zou meer gebruikt voor meer uitgebreide testen, waar je factoren makkelijker kan combineren. 
 
 
