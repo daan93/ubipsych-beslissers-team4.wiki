@@ -210,6 +210,27 @@ Probleem komt voort uit de student -> Een prototype ontwerpen wat de symptomen v
 Als het vanuit het meubilair komt:
 Probleem komt voort uit het meubilair -> Meubilair onder de loep nemen -> Een prototype ontwerpen voor de ultieme stoel en tafel die de symptomen van RSI tegenhoudt of zo klein mogelijk houdt -> Testen en analyseren (3x) -> prototype verbeteren (3x) -> Concluderen dat het prototype is voltooid en foutloos is -> Realiseren product -> Lanceren product 
 
+Stroomdiagram herschreven
+Vergrote kans op RSI -> Student moet gealarmeerd worden wanneer deze een pauze moet nemen -> Door welk element wordt de student het meeste afgeleid? -> Een testopstelling maken voor het element licht -> Testen en analyseren (10x) -> Een testopstelling maken voor het element geluid -> Testen en analyseren (10x) -> Een testopstelling maken voor het element beweging -> Testen en analyseren (10x) -> Conclusie trekken -> uitkomst verwerken in oplossingsprototype. 
+
+Mijn aanname
+De student wordt het meeste afgeleid door beweging. 
+
+Omschrijving van de test
+Een student wordt achter een laptop aan een tafel gezet. Naast de laptop staat de arduino met de opstelling voor licht, beweging of geluid. Elke student zal maar een element testen. 
+
+De opstelling op de arduino ziet er voor het licht element als volgt uit:
+
+De opstelling op de arduino ziet er voor het geluid element als volgt uit:
+
+De opstelling op de arduino ziet er voor het bewegings element als volgt uit:
+
+
+
+
+
+
+
 
 
 
