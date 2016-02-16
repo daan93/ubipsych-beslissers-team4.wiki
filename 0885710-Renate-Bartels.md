@@ -90,16 +90,18 @@ Bijvoorbeeld als ik mijn eten zie krijg ik trek, omdat het er lekker uitziet.
 
 **Per student: beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.**
 
+Doel: Wij willen dat het risico op RSI verlaagd wordt.
+
 Begin
-1.Ik wil meten met een muis of een camera meten hoe een student zit.
-2.Als de sensoren voelen dat de student scheef zit krijgt de student een signaal dat hij recht moet zitten.
-3.Dit voorkomt dat de student door een verkeerde houding RSI oploopt.
+1.Eerst wil ik testen hoe een smsje versturen in een koude temperatuur gaat.
+2.Daarna wil ik testen hoe hetzelfde smsje versturen in een warme temperatuur gaat.
+3.Daarna wil ik testen hoe hetzelfde smsje versturen in een normale temperatuur gaat.
 Einde
 
 **Per student: identificeer en beschrijf een aanname die je doet**
-Mijn aanname is dat gemeten kan worden wat voor effect de temperatuur heeft op een student.
-Aan de hand daarvan kan de ideale temperatuur bepaald worden.
+Mijn aanname is dat door een warme temperatuur spierspanningen verminderd kunnen worden.
 
 **Per student: bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt**
-Een sensor die meet wat de temperatuur is en wat het effect is op de spieren. 
-Als de temperatuur te veel afwijkt van de ideale temperatuur voor mensen met RSI klinkt er een een geluidssignaal of verschijnt er een bericht op een scherm.
+Eerst ga ik testen hoe mijn spieren reageren als ik een smsje buiten wil versturen. 
+Daarna ga ik testen hoe mijn spieren reageren als ik een smsje binnen wil vesturen.
+Daarna ga ik testen hoe mijn spieren reageren als ik met veel kleren aan (als het warm is) een smsje wil versturen.
