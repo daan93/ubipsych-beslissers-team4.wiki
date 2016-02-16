@@ -245,5 +245,13 @@ Video 2: https://youtu.be/IcPEIPawB40
 
 ### Ontwerpen week 2
 
+Beginsituatie
+Studenten zitten tijdens/voor school 
+
+
+
+Doelsituatie
+
+
 
 
