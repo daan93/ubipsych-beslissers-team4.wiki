@@ -87,3 +87,21 @@ Uit de verzamelde data uit de test is gebleken dat de Q-edison stopt bij een lij
 
 Gewaarwording is het gebruiken van zintuigen of bij een machine bijvoorbeeld input registreren die hij heeft gemeten doormiddel van een sensor. Perceptie is als je een betekenis geeft aan zintuigelijk waarnemingen of prikkels.
 Bijvoorbeeld als ik mijn eten zie krijg ik trek, omdat het er lekker uitziet.
+
+**Per student: beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.**
+
+Begin
+1.Ik wil meten met een muis of een camera meten hoe een student zit.
+2.Als de sensoren voelen dat de student scheef zit krijgt de student een signaal dat hij recht moet zitten.
+3.Dit voorkomt dat de student door een verkeerde houding RSI oploopt.
+Einde
+
+**Per student: identificeer en beschrijf een aanname die je doet**
+Warmte helpt om spieren te ontspannen.
+
+**Per student: bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt**
+1.Ik ga buiten testen om zonder handschoenen op mijn telefoon een smsje te typen.
+2.Uit mijn test wil ik opmaken of dit makkelijk gaat of moeilijk en wat er gebeurd met mijn spieren.
+3.Hierna ga ik hetzelfde smsje binnen typen en kijken of mijn spieren daar aanspannen of ontspannen.
+4.Daarna ga ik testen of het sturen van een smsje als ik een tijdje een warm kopje koffie vast heb gehad makkelijker gaat.
+5.Aan de hand van dit onderzoek ga ik een conclusie schrijven.
