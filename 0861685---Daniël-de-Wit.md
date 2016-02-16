@@ -118,3 +118,43 @@ Een sensor op het beelscherm meet op welke hoogte die staat. Een andere sensor m
 <https://github.com/daan93/ubipsych-beslissers-team4/issues/6>
 
 Ik zou voor toepassingen voor de Arduino kiezen omdat er meer mee mogelijk is. "There's an app voor that" is in dit geval om te vormen naar "There's a sensor for that". Om te spelen en om mensen kennis te laten maken met de Arduino zou ik de Q Edison gebruiken. Als ik later kinderen heb zou ik ze daar zeker mee laten spelen. 
+
+### Arduino: can you feel me?
+
+https://github.com/daan93/ubipsych-beslissers-team4/issues/7
+
+1. Flex Sensor 4.5"
+   * SEN-08606
+   * $12.95
+   * Meet buiging
+   * een ster
+   * - 
+   * Kan gebruikt worden om de buiging van de pols of elleboog tijdens het werken te meten. 
+1. SparkFun Humidity and Temperature Sensor Breakout - SHT15
+   * SEN-13683
+   * $41.95
+   * Meet temperatuur en vochtigheid
+   * drie sterren
+   * Measurement range: 0-100% RH, Temp. accuracy: +/- 0.3°C @ 25°C
+   * Kan gebruikt worden om te waarschuwen als temperatuur en luchtvochtigheid in de ruimte het risico op rsi verhoogd.
+1. SparkFun Single Lead Heart Rate Monitor - AD8232
+   * SEN-12650
+   * $19.95
+   * Meet hartslag
+   * drie sterren
+   * - 
+   * Kan gebruikt worden om te meten hoeveel stress iemand heeft tijdens het werken, misschien tijd voor pauze
+1. SparkFun Barometric Pressure Sensor Breakout - BMP180
+   * SEN-11824
+   * $9.95
+   * Meet temperatuur en luchtdruk
+   * twee sterren
+   * - 
+   * Kan gebruikt worden om hoogte te meten om zo ideale zithouding te bepalen
+1. 
+   * 
+   * 
+   * 
+   * 
+   * 
+   * 
