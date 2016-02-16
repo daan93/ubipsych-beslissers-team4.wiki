@@ -151,10 +151,10 @@ https://github.com/daan93/ubipsych-beslissers-team4/issues/7
    * twee sterren
    * - 
    * Kan gebruikt worden om hoogte te meten om zo ideale zithouding te bepalen
-1. 
-   * 
-   * 
-   * 
-   * 
-   * 
-   * 
+1. Piezo Vibration Sensor - Large with Mass
+   * SEN-09197
+   * $2.95
+   * meet vibratie
+   * een ster
+   * Wide dynamic range
+   * kunnen we gebruiken om te meten hoeveel iemand beweegt tijdens het werken
