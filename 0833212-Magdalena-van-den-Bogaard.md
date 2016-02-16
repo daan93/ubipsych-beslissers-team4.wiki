@@ -113,7 +113,7 @@ beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones:
 
 ### Ontwerpen
 
-Beginsituatie
+**Beginsituatie**
 
 Studenten zitten tijdens/voor school vaak achter een computer. Ook voor eigen gebruik wordt er vaak gebruik gemaakt van een computer of een laptop. De sociale media speelt ook een grote rol. De meeste studenten gebruiken deze via hun telefoon, laptop of computer. Tijdens deze situaties denkt de student vaak niet na over hoe deze achter een laptop/computer zit en staat deze niet stil bij het feit dat het niet goed is te lang achter elkaar achter een laptop/computer te zitten. Deze studenten lopen een vergroot risico op RSI.
 
@@ -129,16 +129,16 @@ Doelsituatie Wij willen dat het risico op RSI verlaagd wordt.
 6. de persoon verbeterd zijn houding erdoor
 7. klachten worden een stuk kleiner
 
-Aanname 
+**Aanname **
 
 Een licht signaal is beter dan en geluid signaal om aan te geven dat de persoon in een verkeerde houding zit. Ik denk dat een geluid signaal na een tijdje irritant wordt en licht niet. 
 
-Test
+**Test**
 
 Ik heb een testpersoon nodig die een waarschuwing krijgt als die in een verkeerde houding zit. Ik moet testen wat de proefpersoon fijner vindt als een waarschuwing ; een licht signaal of een geluid signaal. Aan de hand van de ervaring van de testpersoon weet ik of ik gelijk heb of niet.
 
 
-5 sensoren
+**5 sensoren**
 
 1 temperatuur : Humidity and Temperature Sensor - RHT03 9,95 dollar , SEN-10167
 Deze kunnen wij gebruiken om de temperatuur in de ruimte te meten omdat die invloed kan hebben op de spieren. 
