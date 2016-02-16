@@ -136,3 +136,22 @@ Een licht signaal is beter dan en geluid signaal om aan te geven dat de persoon 
 Test
 
 Ik heb een testpersoon nodig die een waarschuwing krijgt als die in een verkeerde houding zit. Ik moet testen wat de proefpersoon fijner vindt als een waarschuwing ; een licht signaal of een geluid signaal. Aan de hand van de ervaring van de testpersoon weet ik of ik gelijk heb of niet.
+
+
+5 sensoren
+
+1 temperatuur : Humidity and Temperature Sensor - RHT03 9,95 dollar , SEN-10167
+Deze kunnen wij gebruiken om de temperatuur in de ruimte te meten omdat die invloed kan hebben op de spieren. 
+
+
+2 microfoon: EasyVR Shield 3.0 - Voice Recognition Shield, 49,94 dollar COM-13316
+Deze microfoon heeft een stem herkenning. Deze kunnen wij gebruiken om onze eind product persoonlijk te maken aan de hand van een stem. 
+
+
+
+3 hartslag ; Pulse Sensor 24,95 dollar SEN-11574. Biometrics , Deze kunnen wij gebruiken om de hartslag te meten van de testpersoon. Aan de hand van de hartslag kan onze product zich aanpassen.
+
+
+4 NeuroSky Mindwave Mobile, SEN-12805 ,109,95 dollar. Deze kunnen wij gebruiken om te registeren dat de proefpersoon pijn heeft en daardoor kan ons eindproduct zich daar aan aanpassen.
+
+5 webcam : Webcam - USB SEN-11957 15,95 dollar. Deze kunnen wij gebruiken om vast te stellen of de testpersoon in goeie houding zit 
