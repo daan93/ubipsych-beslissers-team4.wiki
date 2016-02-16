@@ -229,6 +229,30 @@ Tijdens de testen wil ik gaan filmen en wil ik gaan meten bij welk element de me
 
 Na deze test gedaan te hebben kan ik hieruit een conclusie trekken. 
 
+Vijf uitgekozen sensoren
+Pulse sensor 
+Typenummer en fabrikant: SEN-11574, Sparkfun Electronics inc. 
+Prijs: $ 24,95
+Soort sensor: Biometrische sensor
+Moeilijkheidsgraad in een, twee of drie sterren: een ster. 
+Grenswaarden en nauwkeurigheid: Onbekend.
+Mogelijkheden binnen het concept: Hierdoor kunnen we zien hoe de proefpersoon zich voelt en hoe het momenteel met zijn lichaam gaat.
+Link: https://www.sparkfun.com/products/11574
+
+Muscle Sensor v3
+Typenummer en fabrikant: SEN-13027 RoHS, Sparkfun Electronics inc.
+Prijs: $ 26,95
+Soort sensor: Biometrische sensor
+Moeilijkheidsgraad in een, twee of drie sterren: twee sterren. 
+Grenswaarden en nauwkeurigheid: Power supply voltage: min. +-3.5V.
+Mogelijkheden binnen het concept: Met deze sensor wordt de spierkracht omgezet in een bepaalde hoeveelheid electriciteit. Door dit te testen bij mensen met en zonder RSI, kunnen we erachter komen of de spierkracht bij mensen met RSI verminderd en of dat dit misschien een reden is waardoor ze meer pijn ervaren. 
+
+ 
+
+
+   
+
+
 
 
 
