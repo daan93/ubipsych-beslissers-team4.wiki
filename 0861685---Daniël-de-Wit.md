@@ -89,9 +89,9 @@ Gewaarwording is het gebruiken van je zintuigen of als een machine input registr
 
 ### Stroomdiagram begin-doel situatie
 
-Beginituatie: De bureaustoel staat te laag of te hoog voor een juiste houding achter het bureau en het beeldscherm. > Gevolg: Een alarm klinkt, een licht gaat branden, er verschijnt een melding op het beeldscherm of de bureaustoel gaat trillen. > Oplossing: De persoon op de bureaustoel versteld zelf de bureaustoel of de bureaustoel wordt automatisch aangepast. > Doelsituatie: De bureaustoel staat op precies de juiste hoogte voor een ideale werkhouding.
+Beginituatie: De bureaustoel staat te laag of te hoog voor een juiste houding achter het bureau en het beeldscherm. Daardoor is het risico op RSI hoog > Gevolg: Een alarm klinkt, een licht gaat branden, er verschijnt een melding op het beeldscherm of de bureaustoel gaat trillen. > Oplossing: De persoon op de bureaustoel versteld zelf de bureaustoel of de bureaustoel wordt automatisch aangepast. > Doelsituatie: De bureaustoel staat op precies de juiste hoogte voor een ideale werkhouding. Het risico op RSI is laag.
 
-### Beschrijving aanname
+### Beschrijving aanname 
 
 Mijn aanname is dat een testpersoon door het ontvangen van hoorbare of visuele feedback de hoogte van een bureaustoel optimaal kan instellen. 
 
