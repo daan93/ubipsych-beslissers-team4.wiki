@@ -83,3 +83,19 @@ Bij gewaarwording worden sensorische prikkels gemeten. Bij perceptie worden de g
 ## Geef een beschouwing waar het essentiele verschil blijkt tussen perceptie en gewaarwording
 
 Bij gewaarwording worden sensorische prikkels gemeten. Bij perceptie worden de gegevens uit de gewaarwording geïnterpreteerd. Perceptie is niet mogelijk voor drones aangezien zij geen mogelijkheid hebben tot het interpreteren van informatie, wat mensen wel kunnen. Als mensen iets zien kunnen zij interpreteren waar het om gaat. Het is dan geen data, maar bijvoorbeeld een houten stoel, zachte stof of mens. Data kan door drones niet als bijvoorbeeld een tafel geïnterpreteerd worden want dat kennen zij niet.
+
+
+Studenten zitten tijdens/voor school vaak achter een computer. Ook voor eigen gebruik wordt er vaak gebruik gemaakt van een computer of een laptop. De sociale media speelt ook een grote rol. De meeste studenten gebruiken deze via hun telefoon, laptop of computer. Tijdens deze situaties denkt de student vaak niet na over hoe deze achter een laptop/computer zit en staat deze niet stil bij het feit dat het niet goed is te lang achter elkaar achter een laptop/computer te zitten. Deze studenten lopen een vergroot risico op RSI.
+
+Doelsituatie: Wij willen dat het risico op RSI verlaagd wordt.
+
+## Beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.
+----
+
+## Identificeer en beschrijf een aanname die je doet
+
+Ald je bezig bent met een ergonomische muis duurt het langer voordat iemand last krijgt van zijn hand dan wanneer hij werkt met het touchpad van zijn laptop.
+
+## Bedenk een testopstelling om je aanname te falcifiëren; te bewijzen dat je ongelijk hebt
+
+Test duurt twee dagen. Twee dagen moeten de testpersonen precies dezelfde handeling op een computer uitvoeren. De ene dag met de muis, de andere met het touchpad. Noteren wanneer iemand last krijgt van zijn hand en wanneer hij echt moet stoppen. Kijken wat beter werkt.
