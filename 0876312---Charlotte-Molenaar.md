@@ -90,7 +90,8 @@ Studenten zitten tijdens/voor school vaak achter een computer. Ook voor eigen ge
 Doelsituatie: Wij willen dat het risico op RSI verlaagd wordt.
 
 ## Beschrijf in een stroomdiagram (state-transition of activity diagram) een unieke manier om van bovengenoemd begin naar het doel te komen.
-----
+
+![Img Stroomdiagram](https://api.genmymodel.com/projects/_E1cdQNSVEeW8urKDuXVE5A/diagrams/_E1cdQtSVEeW8urKDuXVE5A/png)
 
 ## Identificeer en beschrijf een aanname die je doet
 
