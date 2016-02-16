@@ -115,6 +115,6 @@ Een sensor op het beelscherm meet op welke hoogte die staat. Een andere sensor m
 
 ## Arduino vs. Q Edison 
 
-daan93/ubipsych-beslissers-team4#6
+<https://github.com/daan93/ubipsych-beslissers-team4/issues/6>
 
 Ik zou voor toepassingen voor de Arduino kiezen omdat er meer mee mogelijk is. "There's an app voor that" is in dit geval om te vormen naar "There's a sensor for that". Om te spelen en om mensen kennis te laten maken met de Arduino zou ik de Q Edison gebruiken. Als ik later kinderen heb zou ik ze daar zeker mee laten spelen. 
