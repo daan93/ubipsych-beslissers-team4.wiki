@@ -93,7 +93,7 @@ Beginituatie: De bureaustoel staat te laag of te hoog voor een juiste houding ac
 
 ### Beschrijving aanname
 
-Mijn aanname is dat gemeten kan worden hoe de relatie is tussen de hoogte van de persoon die op de bureaustoel zit en tussen de hoogte van het beeldscherm. Aan de hand daarvan moet de ideale hoogte van de bureaustoel bepaald worden.
+Mijn aanname is dat een testpersoon door het ontvangen van hoorbare of visuele feedback de hoogte van een bureaustoel optimaal kan instellen. 
 
 ### Beschrijving testopstelling
 
