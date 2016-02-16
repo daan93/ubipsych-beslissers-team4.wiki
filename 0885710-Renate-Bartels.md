@@ -148,7 +148,7 @@ mogelijkheden binnen het concept: Het opnemen van de testen die wij gaan uitvoer
 
 **polssensor**
 typenummer en fabrikant:SEN-11574 SparkFun
--prijs:23,62
+prijs:23,62
 soort sensor:Hartslag meter
 moeilijkheidsgraad: 1 ster Clip gewoon de Pulse-sensor om uw oorlel of vingertop en sluit deze aan op uw 3 of 5 Volt Arduino en je bent klaar om de hartslag te lezen bent, niet zo heel moeilijk!
 grenswaarden en nauwkeurigheid:Betrouwbaar
