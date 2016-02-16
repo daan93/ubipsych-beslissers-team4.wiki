@@ -111,3 +111,45 @@ Mijn aanname is dat door een warme temperatuur spierspanningen verminderd kunnen
 Eerst ga ik testen hoe mijn spieren reageren als ik een smsje buiten wil versturen. 
 Daarna ga ik testen hoe mijn spieren reageren als ik een smsje binnen wil vesturen.
 Daarna ga ik testen hoe mijn spieren reageren als ik met veel kleren aan (als het warm is) een smsje wil versturen.
+
+**kies per persoon vijf concrete sensoren om te verkennen. Beschrijf wat ze kunnen en wat je ermee zou kunnen voor jouw concept.**
+
+**SparkFun Atmosferische druksensor Breakout - BMP180**
+typenummer en fabrikant SEN-11824 ROHS SparkFun
+prijs 9,42
+soort sensor: sensor om de druk te meten.
+moeilijkheidsgraad:3 sterren ik snap bijna niks van de tekst die er bij staat.
+grenswaarden en nauwkeurigheid:De BMP180 biedt drukmeetbereik van 300-1100 hPa met een nauwkeurigheid tot aan 0,02 hPa in geavanceerde resolutiemodus
+mogelijkheden binnen het concept: meten van de druk die bijvoorbeeld op een muis wordt uitgeoefend.
+
+**Infrarood Thermometer - MLX90614**
+typenummer en fabrikant SEN-09570 ROHS SparkFun
+prijs:18,89
+soort sensor: kan omgevingstemperatuur en lichaamstemperatuur meten.
+moeilijkheidsgraad: 3 sterren moeilijk omdat ik niet weet wat PWM en SMBus zijn.
+grenswaarden en nauwkeurigheid:  De MLX90614 biedt een standaard nauwkeurigheid van 0,5 ° C rond kamertemperatuur.
+mogelijkheden binnen het concept: Het meten van de temperatuur, een goede temperatuur zorgt voor minder RSI klachten.
+
+**Fingerprint Scanner - 5V TTL (GT-511C1R)**
+typenummer en fabrikant: SEN-13007 SparkFun
+prijs:€ 30.25
+soort sensor: vinger afdruk scannen
+moeilijkheidsgraad: 2 sterren "Het enige wat u hoeft te doen is sturen eenvoudige commando's" staat op de site
+grenswaarden en nauwkeurigheid: Heel betrouwbaar
+mogelijkheden binnen het concept: Producten beveiligen tegen diefstal.
+
+**SparkFun Electret Microfoon Breakout**
+typenummer en fabrikant:BOB-09964 ROHS SparkFun
+prijs:7,53
+soort sensor: opnemen van geluid
+moeilijkheidsgraad:2 sterren, omdat ik niet weet hoe ik met de data uit de sheets moet omgaan.
+grenswaarden en nauwkeurigheid:100x opamp op de klanken van de stem, de deur klopt, etc luid genoeg door een microcontroller Analog te worden opgevangen.
+mogelijkheden binnen het concept: Het opnemen van de testen die wij gaan uitvoeren.
+
+**polssensor**
+typenummer en fabrikant:SEN-11574 SparkFun
+prijs:23,62
+soort sensor:Hartslag meter
+moeilijkheidsgraad: 1 ster Clip gewoon de Pulse-sensor om uw oorlel of vingertop en sluit deze aan op uw 3 of 5 Volt Arduino en je bent klaar om de hartslag te lezen bent, niet zo heel moeilijk!
+grenswaarden en nauwkeurigheid:Betrouwbaar
+mogelijkheden binnen het concept: het meten van de hartslag als een proefpersoon pijn heeft.
