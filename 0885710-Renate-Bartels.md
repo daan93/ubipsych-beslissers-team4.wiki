@@ -95,9 +95,13 @@ Doel: Wij willen dat het risico op RSI verlaagd wordt.
 Begin: Vergroot risico op RSI.
 
 1.Onderzoek doen naar RSI.
+
 3.Ontwerp maken om het risico van RSI te verminderen.
+
 2.Prototype maken
+
 3.Testen
+
 Einde: Risico op RSI verlagen.
 
 **Per student: identificeer en beschrijf een aanname die je doet**
