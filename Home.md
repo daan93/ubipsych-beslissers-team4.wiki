@@ -295,5 +295,8 @@ Als team: In welke situatie kies je voor een Q Edison, in welke voor een Arduino
 De edison willen we gebruiken (voor zover dat mogelijk is) voor snelle testen waar je snel resultaat van wilt zien. De arduino zou meer gebruikt voor meer uitgebreide testen, waar je factoren makkelijker kan combineren. 
 
 
-
+Wij denken dat wij de volgende sensoren zullen kopen:
+- hartslag meter
+- temperatuur meter
+- flex en vibratie sensor 
 
