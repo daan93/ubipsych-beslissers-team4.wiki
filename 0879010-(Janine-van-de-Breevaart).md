@@ -247,7 +247,60 @@ Moeilijkheidsgraad in een, twee of drie sterren: twee sterren.
 Grenswaarden en nauwkeurigheid: Power supply voltage: min. +-3.5V.
 Mogelijkheden binnen het concept: Met deze sensor wordt de spierkracht omgezet in een bepaalde hoeveelheid electriciteit. Door dit te testen bij mensen met en zonder RSI, kunnen we erachter komen of de spierkracht bij mensen met RSI verminderd en of dat dit misschien een reden is waardoor ze meer pijn ervaren. 
 
- 
+ Sensoren nog afmaken.....
+
+## Testfase week 2
+Ideeën voor je eigen testruimte:
+-	Analoog geheugen tafel
+-	Een tafel met papier erop waar je al op kunt schrijven en dus dingen kan onthouden.
+-	Verrijbare tafels en stoelen (Zodat je groepen kunt maken, maar ook individueel kunt gaan zitten als je dat wilt.)
+-	Actieve tafels/stoelen
+-	Posters voor inspiratie en/of motivatie
+-	Speel muziek af van een coffeebar dit geeft een boost aan het werkproces.
+-	Zorgt dat er iets staat, waarbij/waarmee je ook even kunt ontspannen.
+-	Zorg ervoor dat als iemand alleen wil werken,  diegene zichzelf even kan afzonderen op een bepaalde plek. 
+-	 Laat zien als je individueel te werk gaat of je gestoord wil worden of juist even helemaal niet. 
+-	Probeer eens andere meubels uit, het kan nooit geen kwaad. 
+-	Zorg dat je iets van een muur of bord hebt, waarop je kan schrijven. 
+
+
+Pyschologische onderzoeken:
+-	Interviewing
+-	Hersenonderzoek
+-	Genetische testen
+-	Intelligentie testen. 
+
+Een onderzoek moet betrouwbaar, werkelijkheid en vrij van oordelen zijn. 
+
+Betrouwbaarheid is als een onderzoek constant dezelfde resultaten oplevert. 
+
+Twee soorten betrouwbaarheid:
+-	Inter-rater betrouwbaarheid
+-	Test-retest betrouwbaarheid
+
+
+Inter rater betrouwbaarheid 
+Als twee verschillende mensen met hetzelfde antwoord komen als ze hetzelfde onderzoek gebruiken.
+
+Test-retest betrouwbaarheid
+Als uit een onderzoek telkens hetzelfde antwoord komt. 
+
+Werkelijkheid
+Als een onderzoek precies (accuraat) aantoont wat het aan zal moeten tonen. 
+
+Onderzoek vooroordelen
+Als verschillende groepen mensen constant verschillende uitkomsten hebben bij een test. 
+
+Vooroordelen die voorkomen / in:
+-	Ras en geslachts vooroordelen
+-	Intelligentie testen
+-	Psychologische evaluatie
+-	Veel anderen. 
+
+
+
+
+
 
 
    
