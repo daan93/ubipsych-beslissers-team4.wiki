@@ -309,3 +309,9 @@ https://github.com/daan93/ubipsych-beslissers-team4/issues/10
 ![](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/IMG_20160217_123846.jpg?raw=true)
 
 Wij hebben in onze experimenten dojo iets persoonlijks van onszelf wat ons rustig maakt. Die spullen staan in de kast. Aan de muur hangen inspirationele posters. In de hoek staat een whiteboard waarop gebrainstormd kan worden met post-its. Er staat muziek op en er is een tafel met spelletjes. Er staat zelfs een sofa om de testpersonen op hun gemak te laten voelen. 
+
+## Analyse
+
+### PERCEPTIE versus COGNITIE
+
+Human centered design en semiotiek is allebei makkelijk te begrijpen door mensen, omdat het gericht is op mensen of omdat mensen de symbolen herkennen. Human centered design is gericht op de mens en wat die makkelijk begrijpt. Semiotiek gaat over symbolen waar mensen gezamenlijk een betekenis van hebben afgesproken. Cognitief handelen in relatie tot human centered design is vaak reflectief-semiotisch van aard, omdat betekenissen van tekens zijn aangeleerd en daardoor zijn de symbolen door mensen te begrijpen.
