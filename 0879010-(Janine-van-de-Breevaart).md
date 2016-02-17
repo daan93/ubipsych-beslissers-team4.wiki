@@ -298,6 +298,25 @@ Vooroordelen die voorkomen / in:
 -	Veel anderen. 
 
 ## Analyseren week 2
+Cognitie & Semiotiek
+Semiotiek is symbolenleer
+
+Alle cognitieve fenomenen die je kunt beschrijven met een mens hebben te maken met een lerend vermogen. 
+
+Breinlateralisatie: Linkshandigheid of rechtshandigheid
+
+Hemidyslect: Lopen in de wereld en kunnen een bepaalde kant van de wereld niet waarnemen. Deze zijn niet blind, maar die registeren dit niet goed. 
+
+Uitval van cognitie
+Cognitieve functies
+- Bewustzijn (Schommelingen in het bewustzijn, zoals wisselingen in helderheid, verlies van aandacht, verminderd concentratievermogen, verhoogde of verlaagde waakzaamheid.)
+- Geheugen (Niet onthouden van nieuwe informatie, verlies van recent geheugen, desoriëntatie in plaats en persoon.)
+- Denken (Versneld of vertraagd, onsamenhangend, wanen, achterdocht, verminderd vermogen tot oordelen en kritisch denken)
+- Stemming (Angst, radeloosheid, opstandigheid, lusteloosheid, een sombere vijandige of geprikkelde gemoedstoestand, niet kunnen beheersen van gevoelens.)
+- Waarnemen (Dispercepties, gezichts-, gehoor- en gevoelhallucinaties)
+- Psycomotoriek (Onrust, agitatie, agressie, ontbreken van activiteiten, apathie, verstarring.)
+- Autonome lichaamsfuncties (Versneld hartritme, verhoogde bloeddruk, verhoogde transpiratie, incontinentie.)
+
 
 
 
