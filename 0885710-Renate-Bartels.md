@@ -158,3 +158,13 @@ Daarna ga ik testen hoe mijn spieren reageren als ik met veel kleren aan (als he
 4. moeilijkheidsgraad: 1 ster Clip gewoon de Pulse-sensor om uw oorlel of vingertop en sluit deze aan op uw 3 of 5 Volt Arduino en je bent klaar om de hartslag te lezen bent, niet zo heel moeilijk!
 5. grenswaarden en nauwkeurigheid:Betrouwbaar
 6. mogelijkheden binnen het concept: het meten van de hartslag als een proefpersoon pijn heeft.
+
+**Labjournaal**
+
+**Les 1**
+
+**Les 2**
+
+**Les 3**
+
+**Les 4**
