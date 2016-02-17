@@ -300,3 +300,10 @@ Wij denken dat wij de volgende sensoren zullen kopen:
 - temperatuur meter
 - flex en vibratie sensor 
 
+## YOUR OWN EXPERIMENTAL/TEST-SPACE 
+
+https://github.com/daan93/ubipsych-beslissers-team4/issues/10
+
+![](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/IMG_20160217_123846.jpg?raw=true)
+
+Wij hebben in onze experimenten dojo iets persoonlijks van onszelf wat ons rustig maakt. Die spullen staan in de kast. Aan de muur hangen inspirationele posters. In de hoek staat een whiteboard waarop gebrainstormd kan worden met post-its. Er staat muziek op en er is een tafel met spelletjes. Er staat zelfs een sofa om de testpersonen op hun gemak te laten voelen. 
