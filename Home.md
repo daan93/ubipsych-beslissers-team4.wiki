@@ -300,7 +300,9 @@ Wij denken dat wij de volgende sensoren zullen kopen:
 - temperatuur meter
 - flex en vibratie sensor 
 
-## YOUR OWN EXPERIMENTAL/TEST-SPACE 
+## Testen
+
+### YOUR OWN EXPERIMENTAL/TEST-SPACE 
 
 https://github.com/daan93/ubipsych-beslissers-team4/issues/10
 
