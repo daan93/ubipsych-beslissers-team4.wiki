@@ -314,9 +314,11 @@ Cognitieve functies
 - Denken (Versneld of vertraagd, onsamenhangend, wanen, achterdocht, verminderd vermogen tot oordelen en kritisch denken)
 - Stemming (Angst, radeloosheid, opstandigheid, lusteloosheid, een sombere vijandige of geprikkelde gemoedstoestand, niet kunnen beheersen van gevoelens.)
 - Waarnemen (Dispercepties, gezichts-, gehoor- en gevoelhallucinaties)
-- Psycomotoriek (Onrust, agitatie, agressie, ontbreken van activiteiten, apathie, verstarring.)
+- Psychomotoriek (Onrust, agitatie, agressie, ontbreken van activiteiten, apathie, verstarring.)
 - Autonome lichaamsfuncties (Versneld hartritme, verhoogde bloeddruk, verhoogde transpiratie, incontinentie.)
 
+Betekenis leer is cognitief
+Als je moet waarnemen of iets rood, oranje, groen is is dat zintuigelijk.
 
 
 
