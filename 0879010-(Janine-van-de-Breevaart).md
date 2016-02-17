@@ -320,6 +320,7 @@ Cognitieve functies
 Betekenis leer is cognitief
 Als je moet waarnemen of iets rood, oranje, groen is is dat zintuigelijk.
 
+Reflecteer op je blog over of je hersenen ontploft zijn ja of te nee :P
 
 
 
