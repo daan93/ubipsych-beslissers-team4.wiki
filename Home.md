@@ -310,6 +310,8 @@ https://github.com/daan93/ubipsych-beslissers-team4/issues/10
 
 Wij hebben in onze experimenten dojo iets persoonlijks van onszelf wat ons rustig maakt. Die spullen staan in de kast. Aan de muur hangen inspirationele posters. In de hoek staat een whiteboard waarop gebrainstormd kan worden met post-its. Er staat muziek op en er is een tafel met spelletjes. Er staat zelfs een sofa om de testpersonen op hun gemak te laten voelen. 
 
+https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12742633_10205818566599632_3976800967710978573_n.jpg
+
 ## Analyse
 
 ### PERCEPTIE versus COGNITIE
