@@ -297,6 +297,8 @@ Vooroordelen die voorkomen / in:
 -	Psychologische evaluatie
 -	Veel anderen. 
 
+## Analyseren week 2
+
 
 
 
