@@ -317,4 +317,6 @@ Wij hebben in onze experimenten dojo iets persoonlijks van onszelf wat ons rusti
 
 ### PERCEPTIE versus COGNITIE
 
-Human centered design en semiotiek is allebei makkelijk te begrijpen door mensen, omdat het gericht is op mensen of omdat mensen de symbolen herkennen. Human centered design is gericht op de mens en wat die makkelijk begrijpt. Semiotiek gaat over symbolen waar mensen gezamenlijk een betekenis van hebben afgesproken. Cognitief handelen in relatie tot human centered design is vaak reflectief-semiotisch van aard, omdat betekenissen van tekens zijn aangeleerd en daardoor zijn de symbolen door mensen te begrijpen.
+Human centered design en semiotiek is allebei makkelijk te begrijpen door mensen, omdat het gericht is op mensen of omdat het aangeleerd is. Human centered design is gericht op de mens en wat die makkelijk begrijpt. Semiotiek gaat over symbolen waar mensen gezamenlijk een betekenis van hebben afgesproken. Cognitief handelen in relatie tot human centered design is vaak reflectief-semiotisch van aard, omdat betekenissen van tekens zijn aangeleerd en daardoor zijn de symbolen door mensen te begrijpen.
+
+Het AFORDANCE principe houdt in dat het ontwerp van een object visuele aanwijzingen bevat waardoor het meteen duidelijk is hoe het object gebruikt kan worden. Human Centered design maakt hier gebruik van en semiotiek kan gebruikt worden bij deze visuele aanwijzingen. 
