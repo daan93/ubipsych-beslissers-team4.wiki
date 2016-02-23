@@ -79,6 +79,18 @@ Lateralisatie: is dat een functie in een hersenhelft wordt uitgevoerd.
 
 
 **Gelezen boeken:**
+Gelezen boeken:
+
+**Hoofdstuk 1&2**
+Je denkt dat als je rond loopt en rond kijkt je ogen informatie naar je brein sturen en dat je zo een realistische kijk op alles krijgt.
+Maar deze gedachten klopt niet. Je brein interpreteert continu wat je ogen zien, zo kan het zijn dat je door je brein een ander beeld krijgt dan dat je ogen in werkelijkheid zien.
+Een voorbeeld hiervan is Kanizsa triangle waarbij je denkt driehoeken te zien die er in werkelijkheid niet zijn.
+Door het gebruik van kleuren en vormen kun je beïnvloeden wat mensen zien.
+Optische illusies zijn voorbeelden van verkeerd interpretatie van het brein.
+In de design wereld is het belangrijk om rekening te houden met het feit dat mensen niet altijd zien wat jij denkt dat ze zien.
+Wat iemand ziet en hoe hij dit interpreteert hangt af van de achtergrond en de kennis die iemand heeft.
+Larson and Loschky zijn erachter gekomen dat het middelste deel van een foto het belangrijkste is. Als dit deel mist kunnen mensen de foto niet meer interpreteren.
+
 
 **Gekeken filmpjes:**
 https://www.youtube.com/watch?v=9GP6M2sf_hg
