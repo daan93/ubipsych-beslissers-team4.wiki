@@ -1,0 +1,84 @@
+**Logboek **
+
+**Les 1 – 9 oktober 2016 Ontwerpen en prototypen**
+
+Met mijn groepje zijn wij de dag begonnen met ontwerpen en prototypen.
+We zijn begonnen met het bedenken van problematische overgangen, hiervan heb ik er 20 bedacht.
+Tijdens het bedenken van de problematische overgangen merkte we dat iedereen een ander werktempo heeft. Zo was ik al heel snel klaar met de opdracht terwijl anderen hier een hele tijd mee bezig waren. Dit heeft als resultaat dat ons team soms erg lang op elkaar moest wachten en we hierdoor opdrachten niet goed konden bespreken. We hebben toen besloten om de opdracht op te delen en een tijdslimiet in te stellen voor de onderdelen. We hebben toen gezamenlijk afgesproken dat de personen die nog niet klaar zijn met het onderdeel dit thuis afmaken. Het resultaat hiervan is dat we meer tijd hebben om de opdrachten te bespreken en we productiever zijn in de lessen.
+Na het ontwerpen begonnen we aan het onderdeel prototypen.
+Voor het onderdeel pro typen kreeg ik ik voor het eerst te maken met de Q Edison.
+Ik vond het werken met de Q Edison erg lastig, omdat ik er nooit van had gehoord.
+Door de vragen te beantwoorden kreeg ik een beeld van wat een Q Edison is en wat hij kan.
+Het meest lastige aan de Q Edison vond ik het programmeren ervan.
+Ik leerde dat de Q Edison op twee manieren programmeerbaar is.
+Je kunt de Q Edison programmeren met een barcode en met een kabel en een programma.
+Omdat het programmeren met een kabel mij lastig leek wilde ik de Q Edison gaan programmeren met een barcode.
+Ik vond dit erg lastig, omdat ik niet wist welke knopjes ik moest indrukken voor het programmeren en omdat ik niet wist wanneer het programmeren van de Q Edison was gelukt. Ik ben eerst zelf gaan proberen om de Q Edison te programmeren maar dat lukte niet, omdat ik op allerlei knopjes aan het drukken was zonder dat ik wist wat ze betekende.
+Omdat dit te lang duurde ben ik op You tube naar een tutorial gaan zoeken. De tutorial die ik vond staat op You tube https://www.youtube.com/watch?v=9GP6M2sf_hg. 
+Deze tutorial heeft mij erg geholpen bij het programmeren en hierdoor kan ik de Q Edison vanaf nu zelf programmeren. 
+
+
+
+**Les 2- 10 oktober 2016 Testen en analyseren**
+
+Bij deze les moesten we een gecontroleerd experiment met de Q Edison uitvoeren.
+Ik vond dit erg lastig, omdat ik nog maar net kennis had gemaakt met de Q Edison en omdat ik nog niet goed wist wat een gecontroleerd experiment was.
+Met ons groepje zijn we toen gaan brainstormen om ideeën op te doen voor een gecontroleerd experiment.
+We besloten om te kijken of de Q Edison ook licht kleurige lijnen kan volgen.
+Dit experiment is een gecontroleerd experiment, omdat de lichtval, de ondergrond en de stiften altijd hetzelfde zijn. De uitslag van het onderzoek was dat de Q Edison geen licht kleurige lijnen kan volgen.
+Na het experiment gingen we in de middag verder met analyseren.
+Tijdens deze les hebben we het over de menselijke maat gehad en hebben we geleerd wat perceptie en gewaarwording is. 
+We hebben geleerd dat perceptie zintuigelijke waarnemingen zijn en dat gewaarwording het registeren van deze informatie is.
+Ook heb ik geleerd dat perceptie wordt ingevuld door geheugen en emotie. 
+Iemand die bijvoorbeeld een brand heeft meegemaakt kan anders reageren dan een persoon die dit niet heeft meegemaakt.
+
+**Les 3- 16 oktober 2016 Ontwerpen en prototypen**
+
+In de ontwerp les heeft iedereen een test bedacht voor on onderwerp RSI.
+De aanname die ik wilde testen is dat door een warme temperatuur spierspanningen verminderd kunnen worden.
+Ik wilde dit testen door eerst te gaan testen hoe mijn spieren reageren als ik een smsje buiten wil versturen. Daarna wilde ik gaan testen hoe mijn spieren reageren als ik een smsje binnen wil vesturen. Daarna wilde ik gaan testen hoe mijn spieren reageren als ik met veel kleren aan (als het warm is) een smsje wil versturen.
+In de prototyping les hebben we met groep onderzoek gedaan naar sensoren.
+We hebben bekeken welke sensoren we denken nodig te hebben.
+We verwachten dat we de volgende sensoren nodig zullen hebben:
+-hartslag meter om te kijken wanneer de hartslag van de testen persoon veranderd en er pijn wordt waargenomen.
+-temperatuur meter om te meten in welke tempratuur de persoon zich bevindt en of deze temperatuur invloed heeft op de klachten.
+-flex en vibratie sensor om te meten wat voor spanningen er worden gecreëerd.
+Het onderzoek naar sensoren vondt ik erg nuttig. Door onderzoek te doen naar de sensoren heb ik een beter beeld gekregen van de Arduino.
+Door dit onderzoek weet ik wat de mogelijkheden zijn met Arduino en wat ik allemaal kan meten met een Arduino.
+
+
+**Les 4- 17 oktober 2016 Testen en analyseren**
+
+
+In de testles zijn we bezig geweest met het uittekenen van een testruimte.
+Verder hebben we een video bekeken die gaat over:
+-betrouwbaarheid  is wanneer een test of experiment consequent hetzelfde antwoord geeft.
+Bijvoorbeeld met een weegschaal die hoe vaak je er ook op gaat staan steeds hetzelfde antwoord geeft. Geeft de weegschaal steeds een ander antwoord dan is het antwoord onbetrouwbaar.
+-Validiteit Meet je wat je wil meten.
+Als je bijvoorbeeld je temperatuur wilt meten en de thermometer geeft 23 graden aan dan meet je de temperatuur van je huis in plaats van de temperatuur van je lichaam.
+-Vooroordelen wanneer verschillende groepen mensen voortdurend verschillende uitkomsten op dezelfde test.
+ 
+Na het testen kwamen we bij het onderdeel analyseren
+Tijdens dit onderdeel gaf Rob een hoorcollege waar ik de volgende dingen van geleerd heb:
+
+-Proeven is een perceptuele gewaarwording.
+	-bepalen wat de kleur van iets is, alles met zintuigen is perceptie.
+
+-semiotiek is symbolen leer.
+	- Alle cognitieve fenomenen hebben te maken met het lerend vermogen
+	-Cognitieve functies: schilderen, lopen, fietsen (wat je leert)
+	-Alles wordt opgeslagen in het ruggenmerg besluit nemen is in de hersenen en besluit 		 lopen is in het ruggenmerg.
+
+symbolen moet je eerst leren interpreteren, cognitie.
+
+De hersenen bestaan uit twee hersenhelften
+Spraak zit links in de hersenen
+Creatieve deel zit rechts in de hersenen
+
+Lateralisatie: is dat een functie in een hersenhelft wordt uitgevoerd.
+
+
+**Gelezen boeken:**
+
+**Gekeken filmpjes:**
+https://www.youtube.com/watch?v=9GP6M2sf_hg
