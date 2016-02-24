@@ -79,7 +79,7 @@ Lateralisatie: is dat een functie in een hersenhelft wordt uitgevoerd.
 
 
 **Gelezen boeken:**
-Gelezen boeken:
+Gelezen boeken: 100 Things every designer need to know about people
 
 **Hoofdstuk 1&2**
 Je denkt dat als je rond loopt en rond kijkt je ogen informatie naar je brein sturen en dat je zo een realistische kijk op alles krijgt.
