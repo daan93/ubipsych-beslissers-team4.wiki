@@ -91,6 +91,17 @@ In de design wereld is het belangrijk om rekening te houden met het feit dat men
 Wat iemand ziet en hoe hij dit interpreteert hangt af van de achtergrond en de kennis die iemand heeft.
 Larson and Loschky zijn erachter gekomen dat het middelste deel van een foto het belangrijkste is. Als dit deel mist kunnen mensen de foto niet meer interpreteren.
 
+**Hoofdstuk 3 en 4**
+Je ogen en hersenen willen overal patronen in zien, zelfs zonder dat er werkelijk patronen zijn.
+Er zijn door de jaren heen verschillende theorieën over hoe objecten door mensen herkend worden.
+Een theorie die vroeger bekend was. Was de theorie van de databank de hersenen vergeleken een object met de databank tot ze het object hadden gevonden.
+Maar nu denken we dat je basis vormen herkent in het gene naar wat je kijkt en dat je deze vormen gebruikt om objecten te identificeren.
+Als je wilt dat mensen een object zoals bijvoorbeeld een icoon makkelijk herkennen dan kan er het beste gebruik worden gemaakt van simpele vormen.
+Ook is het slim om patronen te gebruiken omdat mensen daar altijd naar opzoek zijn.
+Verder is het mogelijk voor het brein om gezichten te herkennen ook al zijn  er miljoenen mensen die op elkaar lijken.
+Bij het ontwerpen is het belangrijk om hierop te letten omdat mensen gezichten herkennen en hier meteen op reageren.
+
+
 
 **Gekeken filmpjes:**
 https://www.youtube.com/watch?v=9GP6M2sf_hg
