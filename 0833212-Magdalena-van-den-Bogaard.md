@@ -155,3 +155,17 @@ Deze microfoon heeft een stem herkenning. Deze kunnen wij gebruiken om onze eind
 4 NeuroSky Mindwave Mobile, SEN-12805 ,109,95 dollar. Deze kunnen wij gebruiken om te registeren dat de proefpersoon pijn heeft en daardoor kan ons eindproduct zich daar aan aanpassen.
 
 5 webcam : Webcam - USB SEN-11957 15,95 dollar. Deze kunnen wij gebruiken om vast te stellen of de testpersoon in goeie houding zit 
+
+# Ontwerp week 3 - Voorbij het vacuum 
+
+onze concept zou goed samen kunnen werken met Mother. Het is een soort “moeder” die alles in de gaten houdt onder andere:
+⁃	hoe je slaapt
+⁃	hoeveel koffie je drinkt
+⁃	wanner je koffie capsules op gaan
+⁃	hoeveel je hebt bewogen
+⁃	hoeveel kcal je hebt verband 
+⁃	het herinnerd je als je je pillen in moet nemen
+⁃	het houd bij wanneer je kinderen thuis komen
+⁃	of je je tanden goed poetst 
+
+Bij ons concept draait het natuurlijk ook om in de gaten houden van de houding en corrigeren ervan. Dat zou prima samen werken met Mother. 
