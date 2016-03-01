@@ -169,4 +169,12 @@ Een healt watch kan bewegingen meten een healt watch kan ook in de gaten houden 
 
 **Versie 1**
 
+Dit is een versie waarbij de Rsi muis geen muis meer is maar dat we alles doen met een eye tracker.
+Door de eye tracker of een lens is het werken met de armen niet meer nodig. 
+
 **Versie 2**
+
+Dit is een versie dat de rsi muis niet alleen een muis zal zijn die alleen helpt voor RSI maar die ook de algemene gezondheid in de gaten houdt zoals bloeddruk en hartslag meten.
+Om onze muis hiervoor aan te passen zouden we veel meer sensoren moeten hebben en moet er veel meer tijd gestoken worden in het maken van deze muis.
+
+Om in de toekomst een goed product op de markt te kunnen brengen moeten we het nieuws over: gezondheid en smartthings in de gaten houden. We moeten weten hoe ze zich ontwikkelen en wat de relatie met ons product zal zijn.
