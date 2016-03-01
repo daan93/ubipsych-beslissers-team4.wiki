@@ -178,3 +178,29 @@ Dit is een versie dat de rsi muis niet alleen een muis zal zijn die alleen helpt
 Om onze muis hiervoor aan te passen zouden we veel meer sensoren moeten hebben en moet er veel meer tijd gestoken worden in het maken van deze muis.
 
 Om in de toekomst een goed product op de markt te kunnen brengen moeten we het nieuws over: gezondheid en smartthings in de gaten houden. We moeten weten hoe ze zich ontwikkelen en wat de relatie met ons product zal zijn.
+
+**Sensor, open u!**
+
+**wat heb je nodig om de sensor te laten werken?**
+Ik wil met een temperatuur sensor 
+- Arduino
+- 1x Temperatuur sensor
+- 1x breadboard
+- 1x blauwe jumpwire
+- 1x zwarte jumpwire
+- 1x rode jumpwire
+
+**hoe weet je dat je sensor werkt?**
+
+Via de monitor in de Arduino kun je zien of hij de code runt anders krijg je een fout melding.
+Ik dacht eerst dat mijn code niet goed was maar toen zei een klasgenoot dat er geen lampjes op mijn Arduino branden en dat betekende dat mijn Arduino geen stroom had.
+
+**beschrijf de technische eigenschappen van deze sensor**
+
+Een thermistor is een elektrische weerstand onderdeel waarvan de elektrische weerstand is afhankelijk van de temperatuur.
+De thermistor heeft een ingangsspanning van 3.1 tot 5.5 volt.
+
+**wat is een alternatief, als je het niet aan de praat krijgt?**
+Eerst ga ik kijken of mijn Arduino stroom heeft. Zo ja dan zit er iets fout in de aansluitingen op mijn Arduino of mijn breadboard of er zit in een fout in mijn code.
+Als ik er niet uit kom kan ik voorbeelden opzoeken op google of op You tube.
+Mocht ik er dan nog niet uitkomen dan ga ik klasgenoten raadplegen.
