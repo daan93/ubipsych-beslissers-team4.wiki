@@ -322,9 +322,14 @@ Als je moet waarnemen of iets rood, oranje, groen is is dat zintuigelijk.
 
 Reflecteer op je blog over of je hersenen ontploft zijn ja of te nee :P
 
+## Ontwerpen week 3
+Als Iot product heb ik gekozen voor de wireless bloeddrukmeter. Ik heb dit product gevonden via de volgende link: http://www.withings.com/us/en/products/blood-pressure-monitor?
 
+Hoe werkt de wireless bloeddrukmeter?
+Doe de band om je arm heen en zet de bloeddrukmeter aan. De app zou dan automatisch gaan werken. Deze app zal je constant bepaalde feedback geven in kleur-codes gebaseerd op de ESH (Europese maatschappij van hypertensie (verhoogde bloeddruk) en de AHA (Amerikaanse hart vereniging). Hierdoor ga je beter begrijpen hoe gezond je hart is, de gezondheids app bewaar al je BP lezingen, synchronisaties met de "gezondheids" Cloud en creeërt een gemakkelijk begrijpbare tabel.  
 
-
+Hoe verhoudt deze bloeddrukmeter zich met ons concept?
+RSI ontstaat meestal door spanningsklachten die ontstaan door stress. Stress kan zich op verschillende manieren uiten in het lichaam. Door middel van stress gaat meestal ook de bloeddruk en hartslag omhoog. Hierdoor zou de bloeddrukmeter goed van passen komen. Met deze bloeddrukmeter zouden we ook kunnen zien of de RSI ontstaat doordat de persoon echt RSI heeft of doordat de persoon last van stress heeft. 
 
 
    
