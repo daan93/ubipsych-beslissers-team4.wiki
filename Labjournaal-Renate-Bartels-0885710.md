@@ -1,6 +1,6 @@
 **Logboek **
 
-**Les 1 – 9 oktober 2016 Ontwerpen en prototypen**
+**Les 1 – 9 februari 2016 Ontwerpen en prototypen**
 
 Met mijn groepje zijn wij de dag begonnen met ontwerpen en prototypen.
 We zijn begonnen met het bedenken van problematische overgangen, hiervan heb ik er 20 bedacht.
@@ -19,7 +19,7 @@ Deze tutorial heeft mij erg geholpen bij het programmeren en hierdoor kan ik de 
 
 
 
-**Les 2- 10 oktober 2016 Testen en analyseren**
+**Les 2- 10 februari 2016 Testen en analyseren**
 
 Bij deze les moesten we een gecontroleerd experiment met de Q Edison uitvoeren.
 Ik vond dit erg lastig, omdat ik nog maar net kennis had gemaakt met de Q Edison en omdat ik nog niet goed wist wat een gecontroleerd experiment was.
@@ -32,7 +32,7 @@ We hebben geleerd dat perceptie zintuigelijke waarnemingen zijn en dat gewaarwor
 Ook heb ik geleerd dat perceptie wordt ingevuld door geheugen en emotie. 
 Iemand die bijvoorbeeld een brand heeft meegemaakt kan anders reageren dan een persoon die dit niet heeft meegemaakt.
 
-**Les 3- 16 oktober 2016 Ontwerpen en prototypen**
+**Les 3- 16 februari 2016 Ontwerpen en prototypen**
 
 In de ontwerp les heeft iedereen een test bedacht voor on onderwerp RSI.
 De aanname die ik wilde testen is dat door een warme temperatuur spierspanningen verminderd kunnen worden.
@@ -47,7 +47,7 @@ Het onderzoek naar sensoren vondt ik erg nuttig. Door onderzoek te doen naar de 
 Door dit onderzoek weet ik wat de mogelijkheden zijn met Arduino en wat ik allemaal kan meten met een Arduino.
 
 
-**Les 4- 17 oktober 2016 Testen en analyseren**
+**Les 4- 17 februari 2016 Testen en analyseren**
 
 
 In de testles zijn we bezig geweest met het uittekenen van een testruimte.
