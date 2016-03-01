@@ -158,3 +158,13 @@ https://github.com/daan93/ubipsych-beslissers-team4/issues/7
    * een ster
    * Wide dynamic range
    * kunnen we gebruiken om te meten hoeveel iemand beweegt tijdens het werken
+
+# Week 3
+
+## Ontwerpen
+
+### Vul het vaccuüm
+
+https://www.bma-ergonomics.com/axiasmartactive/
+
+Deze slimme bureaustoel kan verbonden worden met je smartphone. Daardoor kan je via een app de data inzien die je bureaustoel verzamelt en op basis daarvan gezondheidsadviezen krijgen. Als je te lang op je bureaustoel zit zal die bovendien gaan trillen zodat je weer even actief kunt bewegen. Op deze manier kun je RSI en klachten die daarmee gepaard gaan goed voorkomen.
