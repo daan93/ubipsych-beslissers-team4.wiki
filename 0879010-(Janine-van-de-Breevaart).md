@@ -331,6 +331,15 @@ Doe de band om je arm heen en zet de bloeddrukmeter aan. De app zou dan automati
 Hoe verhoudt deze bloeddrukmeter zich met ons concept?
 RSI ontstaat meestal door spanningsklachten die ontstaan door stress. Stress kan zich op verschillende manieren uiten in het lichaam. Door middel van stress gaat meestal ook de bloeddruk en hartslag omhoog. Hierdoor zou de bloeddrukmeter goed van passen komen. Met deze bloeddrukmeter zouden we ook kunnen zien of de RSI ontstaat doordat de persoon echt RSI heeft of doordat de persoon last van stress heeft. 
 
+## Prototype week 3
+
+
+    wat heb je nodig om de sensor te laten werken?
+    hoe weet je dat je sensor werkt?
+    beschrijf de technische eigenschappen van deze sensor
+    wat is een alternatief, als je het niet aan de praat krijgt?
+
+
 
    
 
