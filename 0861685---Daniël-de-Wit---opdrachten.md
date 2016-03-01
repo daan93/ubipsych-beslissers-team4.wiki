@@ -174,3 +174,25 @@ Deze slimme bureaustoel kan verbonden worden met je smartphone. Daardoor kan je 
 **Elke student extrapoleert één product naar ten minste twee versies in de toekomst. Welke eigenschappen moet je nu aan je eigen concept veranderen? **
 
 **Welk nieuws moet je in de gaten gaan houden?**
+
+## Prototypen
+
+### Sensor, open u!
+
+Ik gebruik de BMP180, een barometrische luchtdruksensor die ook de temperatuur meet. 
+
+**wat heb je nodig om de sensor te laten werken?**
+
+Een Arduino, twee Arduino libraries en een programma. Daarnaast elektronica om de sensor aan te sluiten. 
+
+**hoe weet je dat je sensor werkt?**
+
+Met behulp van de seriële monitor in de Arduinosoftware kun je met het voorbeeldprogramma zien of er gemeten wordt en wat er gemeten wordt. 
+
+**beschrijf de technische eigenschappen van deze sensor**
+
+De sensor heeft stroom aansluiting nodig (5V) en een ground aansluiting op de arduino. Daarnaast moeten er twee draden aangesloten voor data en het kloksignaal. 
+
+**wat is een alternatief, als je het niet aan de praat krijgt?**
+
+Het kan zijn dat de sensor kapot is, dan kun je een nieuwe kopen want ze zijn niet heel duur. Je kunt ook je experiment aanpassen en iets anders meten. 
