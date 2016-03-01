@@ -165,3 +165,8 @@ Elke student verkent ten minste één ander IoT product en vertelt kort hoe het 
 Health watch: 
 Een healt watch kan bewegingen meten een healt watch kan ook in de gaten houden hoe lang je met een activiteit bezig bent. De healt watch zou prima samen gaan met onze RSI muis, omdat de healt watch een seintje kan geven aan de gebruiker als hij te lang met de muis bezig is en dus te lang achter de computer zit.
 
+**Voorbij het vacuum**
+
+**Versie 1**
+
+**Versie 2**
