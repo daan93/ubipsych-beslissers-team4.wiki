@@ -204,3 +204,10 @@ De thermistor heeft een ingangsspanning van 3.1 tot 5.5 volt.
 Eerst ga ik kijken of mijn Arduino stroom heeft. Zo ja dan zit er iets fout in de aansluitingen op mijn Arduino of mijn breadboard of er zit in een fout in mijn code.
 Als ik er niet uit kom kan ik voorbeelden opzoeken op google of op You tube.
 Mocht ik er dan nog niet uitkomen dan ga ik klasgenoten raadplegen.
+
+**Na input komt...**
+
+**Elke student beschrijft hoe de aansturing van één bestaand product kan werken en hoe het nuttig ingezet kan worden bij de test. **
+
+Voor ons project zouden we met een muis kunnen testen welke temperatuur mensen het fijnst vinden voor een muis.
+Vinden mensen een warme temperatuur het fijnst of een koude. Wat kan de muis betekenen voor de spieren.
