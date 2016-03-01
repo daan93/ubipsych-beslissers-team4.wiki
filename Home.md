@@ -320,3 +320,45 @@ Wij hebben in onze experimenten dojo iets persoonlijks van onszelf wat ons rusti
 Human centered design en semiotiek is allebei makkelijk te begrijpen door mensen, omdat het gericht is op mensen of omdat het aangeleerd is. Human centered design is gericht op de mens en wat die makkelijk begrijpt. Semiotiek gaat over symbolen waar mensen gezamenlijk een betekenis van hebben afgesproken. Cognitief handelen in relatie tot human centered design is vaak reflectief-semiotisch van aard, omdat betekenissen van tekens zijn aangeleerd en daardoor zijn de symbolen door mensen te begrijpen.
 
 Het AFORDANCE principe houdt in dat het ontwerp van een object visuele aanwijzingen bevat waardoor het meteen duidelijk is hoe het object gebruikt kan worden. Human Centered design maakt hier gebruik van en semiotiek kan gebruikt worden bij deze visuele aanwijzingen. 
+
+# Week 3
+
+## Ontwerpen
+
+### Voorbij het vaccuum
+
+### Voorbij het vacuum
+
+**Hoe zou een huidig IoT product er over een paar jaar -wanneer jullie product op de markt komt- eruit zien? **
+
+**Hoe zullen de fabrikanten reageren op jullie product? **
+
+**Wie zijn partners en wie concurrenten?**
+
+**Je kunt bijvoorbeeld Google Trends gebruiken om te zien hoe de interesse in zoektermen zoals ubiquitous computing, internet of things, home automation, smart home en smart city zich ontwikkelen. Welke termen dalen en wat zijn de stijgers? Kun je een nieuwe term voorstellen? **
+
+Dalers: 
+
+* https://www.google.nl/trends/explore#q=ubiquitous%20computing
+* https://www.google.nl/trends/explore#q=home%20automation
+
+Stijgers:
+
+* https://www.google.nl/trends/explore#q=internet%20of%20things
+* https://www.google.nl/trends/explore#q=smart%20home
+* https://www.google.nl/trends/explore#q=smart%20city
+
+Nieuwe term: 
+
+* Intelligent home
+* Intelligent device
+
+**Laat twee concepten vechten met Google Fight. **
+
+Nest v.s. Apple Homekit: http://www.googlefight.com/nest-vs-apple+homekit.php
+
+**Bekijk wat Consultants voorspellen in de Gartner Hypecycle 2015. **
+
+Internet of things en wearables staan bovenaan de hype en gaan dalen. Over vijf tot tien jaar zijn ze volwassen. IoT platform en Connected home zijn nog op weg naar de hype, maar zijn ook over vijf tot tien jaar volwassen. 
+
+**Combineer dit met de ladder of enchantment en de human drives in de periodic table om de eigenschappen van het produt van je toekomstige concurrenten of partners te voorspellen.**
