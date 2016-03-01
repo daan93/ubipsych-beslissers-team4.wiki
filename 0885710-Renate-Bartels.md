@@ -159,12 +159,9 @@ Daarna ga ik testen hoe mijn spieren reageren als ik met veel kleren aan (als he
 5. grenswaarden en nauwkeurigheid:Betrouwbaar
 6. mogelijkheden binnen het concept: het meten van de hartslag als een proefpersoon pijn heeft.
 
-**Labjournaal**
+**Vul het vacuum**
+Elke student verkent ten minste één ander IoT product en vertelt kort hoe het zich verhoudt met jullie concept.
 
-**Les 1**
+Health watch: 
+Een healt watch kan bewegingen meten een healt watch kan ook in de gaten houden hoe lang je met een activiteit bezig bent. De healt watch zou prima samen gaan met onze RSI muis, omdat de healt watch een seintje kan geven aan de gebruiker als hij te lang met de muis bezig is en dus te lang achter de computer zit.
 
-**Les 2**
-
-**Les 3**
-
-**Les 4**
