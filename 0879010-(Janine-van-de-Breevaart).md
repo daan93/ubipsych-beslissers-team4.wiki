@@ -339,7 +339,7 @@ RSI ontstaat meestal door spanningsklachten die ontstaan door stress. Stress kan
     beschrijf de technische eigenschappen van deze sensor
     wat is een alternatief, als je het niet aan de praat krijgt?
 
-
+https://learn.adafruit.com/tilt-sensor/using-a-tilt-sensor
 
    
 
