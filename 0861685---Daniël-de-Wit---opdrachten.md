@@ -169,6 +169,8 @@ https://www.bma-ergonomics.com/axiasmartactive/
 
 Deze slimme bureaustoel kan verbonden worden met je smartphone. Daardoor kan je via een app de data inzien die je bureaustoel verzamelt en op basis daarvan gezondheidsadviezen krijgen. Als je te lang op je bureaustoel zit zal die bovendien gaan trillen zodat je weer even actief kunt bewegen. Op deze manier kun je RSI en klachten die daarmee gepaard gaan goed voorkomen.
 
+### Voorbij het Vacuum
+
 **Elke student extrapoleert één product naar ten minste twee versies in de toekomst. Welke eigenschappen moet je nu aan je eigen concept veranderen? **
 
 **Welk nieuws moet je in de gaten gaan houden?**
