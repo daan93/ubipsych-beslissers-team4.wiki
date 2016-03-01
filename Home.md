@@ -327,15 +327,13 @@ Het AFORDANCE principe houdt in dat het ontwerp van een object visuele aanwijzin
 
 ### Voorbij het vaccuum
 
-### Voorbij het vacuum
+**Hoe zou een huidig IoT product er over een paar jaar -wanneer jullie product op de markt komt- eruit zien?**
 
-**Hoe zou een huidig IoT product er over een paar jaar -wanneer jullie product op de markt komt- eruit zien? **
-
-**Hoe zullen de fabrikanten reageren op jullie product? **
+**Hoe zullen de fabrikanten reageren op jullie product?**
 
 **Wie zijn partners en wie concurrenten?**
 
-**Je kunt bijvoorbeeld Google Trends gebruiken om te zien hoe de interesse in zoektermen zoals ubiquitous computing, internet of things, home automation, smart home en smart city zich ontwikkelen. Welke termen dalen en wat zijn de stijgers? Kun je een nieuwe term voorstellen? **
+**Je kunt bijvoorbeeld Google Trends gebruiken om te zien hoe de interesse in zoektermen zoals ubiquitous computing, internet of things, home automation, smart home en smart city zich ontwikkelen. Welke termen dalen en wat zijn de stijgers? Kun je een nieuwe term voorstellen?**
 
 Dalers: 
 
@@ -353,11 +351,11 @@ Nieuwe term:
 * Intelligent home
 * Intelligent device
 
-**Laat twee concepten vechten met Google Fight. **
+**Laat twee concepten vechten met Google Fight.**
 
 Nest v.s. Apple Homekit: http://www.googlefight.com/nest-vs-apple+homekit.php
 
-**Bekijk wat Consultants voorspellen in de Gartner Hypecycle 2015. **
+**Bekijk wat Consultants voorspellen in de Gartner Hypecycle 2015.**
 
 Internet of things en wearables staan bovenaan de hype en gaan dalen. Over vijf tot tien jaar zijn ze volwassen. IoT platform en Connected home zijn nog op weg naar de hype, maar zijn ook over vijf tot tien jaar volwassen. 
 
