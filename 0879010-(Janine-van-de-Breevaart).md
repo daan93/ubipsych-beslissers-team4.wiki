@@ -341,7 +341,19 @@ RSI ontstaat meestal door spanningsklachten die ontstaan door stress. Stress kan
 
 https://learn.adafruit.com/tilt-sensor/using-a-tilt-sensor
 
-   
+## Analyseren week 3
+Klassieke tradities in communicatie onderzoek
+Cybernetische traditie: Systeemtheorie benadering: Communicatie als zuivere informatiedracht.
+Retorica, dialectica en analytica: Communicatie als praktische kunst: "Wie heeft gelijk?"
+Semiotiek: Focus op tekens en symbolen.
+Linguïstiek: Focus op (natuurlijke) talen die als moedertaal worden aangeleerd
+Fenomenologische traditie: Persoonlijke ervaring als basis.
+Sociophsychologische traditie: Benadrukt expressie, interactie en invloed.
+Socioculturele traditie: Communicatie als lijm van de maatschappij.
+Kritische traditie: Focus op macht en onderdrukking. 
+
+
+
 
 
 
