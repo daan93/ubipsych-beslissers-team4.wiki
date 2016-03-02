@@ -352,6 +352,66 @@ Sociophsychologische traditie: Benadrukt expressie, interactie en invloed.
 Socioculturele traditie: Communicatie als lijm van de maatschappij.
 Kritische traditie: Focus op macht en onderdrukking. 
 
+Cybernetica: human-computer-interaction/human factors/informatica)
+
+Communicatie als informatieproces. 
+De overdracht van informatie vindt plaats via een communicatie kanaal (medium of middel).
+
+Communicatie is de verzameling van signalen & symbolen die gedetecteerd en geïnterpreteerd kunnen worden. 
+
+Turing-test versus chinese-room
+Turing-test: an impartial (human) judge converses with two parties: a human and a computer (or, in Turing's language, a "machine") that has been programmed to attempt to appear human. If the judge is not able to determine which party is human and which is the computer, then the computer is said to pass the turing test.
+
+Chinese-room:Je stopt iemand in een afgesloten kamer. Meer informatie: http://www.cogsci.rpi.edu/~heuveb/teaching/CogSci/Web/Presentations/ChineseRoom.pdf
+
+De toekomst van Mens-Machine-Interactie is brein-machine communicatie. 
+
+Zender - Ontvanger model
+Communicatie is de verzameling van signalen die waargenomen en geïntepreeterd kunnen worden al dan niet overeenkomstig de bedoeling van de zender. Volgens de algemeen aanvaarde systeemtheorie is communicatie aan een drietal basis-regels verbonden:
+1. Het is voor mensen onmogelijk niet te communiceren 
+(Ook het signaal "Ik communiceer niet" is communicatie)
+2. De Wet van de wederzijdse invloed: wat ik doe, beïnvloedt jou en andersom. 
+(De rollen van zender en ontvanger zijn dus uitwisselbaar)
+3. Communicatie kent twee kanten: de inhoud en de relatie. 
+(Beide hebben een signaalwerking & oefenen wederzijdse invloed op elkaar uit)
+
+Belangrijke benamingen. 
+Coderen, decoderen, Medium, Feedback
+
+Intermenselijke communicatie
+Effectiviteit van een (kanaal) communicatie medium wordt bepaald door:
+- Benodigdheden van de verzender
+- Benodigdheden van de ontvanger
+- Kenmerken van de boodschap
+- Kenmerken van het kanaal (medium) zelf
+
+Factoren die effectieve communicatie kunnen bemoeilijken:
+- Selectieve waarneming (filterwerking)
+- Informatie overload
+- Ruis overload
+- Emotionele overload
+- Semantische overload (veel begrippen en contexten gebruikt die bepaalde betekenissen dragen, die je moet kennen om het te kunnen volgen)
+
+Communicatieve selectiemechanismen
+
+Binnen het domein van cognitieve psychologie & psychologie ondescheiden we de volgende communicatieve selectiemechanismen:
+- Selectieve blootstelling (ruis filter) (selective exposure)
+- Waarneming (selective perception)
+- Intepretatie (Selective interpretation)
+- Acceptatie(selective adaption)
+- Selectief onderhouden (selective revention)
+
+Signaal detectie theorie (signaal-ruisverhouding)
+We onderscheiden 4 typen ruis:
+1. fysieke ruis
+2. Fysiologische ruis (bijvoorbeeld verhoogde hartslag, lage bloeddruk enz...)
+3. (Sociaal)psychologische Ruis
+4. Semantische ruis
+
+Model:
+Te verzenden boodschap -> Coderen boodschap -> Kanaal -> Decoderen boodschap -> Boodschap ontvangen -> Feedback 
+Tijdens het kanaal en feedback dan bevindt zich ruis. 
+
 
 
 
