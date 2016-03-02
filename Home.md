@@ -368,14 +368,14 @@ Internet of things en wearables staan bovenaan de hype en gaan dalen. Over vijf 
 **Hypothese**
 
 1. Wij denken dat mensen een verwarmd muispad beter vinden werken dan een muispad dat koud is. 
-* 1. Facts / Cognitive Theory
-* 1. Hypothesis
-* 1. independant variable
-* 1. dependant variable
-* 1. constant variable
+⋅⋅1. Facts / Cognitive Theory
+⋅⋅1. Hypothesis
+⋅⋅1. independant variable
+⋅⋅1. dependant variable
+⋅⋅1. constant variable
 1. Wij denken dat een irritant geluid mensen stimuleert om pauze te nemen
-* 1. Facts / Cognitive Theory
-* 1. Hypothesis
-* 1. independant variable
-* 1. dependant variable
-* 1. constant variable
+⋅⋅1. Facts / Cognitive Theory
+⋅⋅1. Hypothesis
+⋅⋅1. independant variable
+⋅⋅1. dependant variable
+⋅⋅1. constant variable
