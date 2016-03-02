@@ -360,3 +360,22 @@ Nest v.s. Apple Homekit: http://www.googlefight.com/nest-vs-apple+homekit.php
 Internet of things en wearables staan bovenaan de hype en gaan dalen. Over vijf tot tien jaar zijn ze volwassen. IoT platform en Connected home zijn nog op weg naar de hype, maar zijn ook over vijf tot tien jaar volwassen. 
 
 **Combineer dit met de ladder of enchantment en de human drives in de periodic table om de eigenschappen van het produt van je toekomstige concurrenten of partners te voorspellen.**
+
+## Testen
+
+### Uitvoer gecontroleerde test van het IoT apparaat en/of service
+
+**Hypothese**
+
+1. Wij denken dat mensen een verwarmd muispad beter vinden werken dan een muispad dat koud is. 
+* 1. Facts / Cognitive Theory
+* 1. Hypothesis
+* 1. independant variable
+* 1. dependant variable
+* 1. constant variable
+1. Wij denken dat een irritant geluid mensen stimuleert om pauze te nemen
+* 1. Facts / Cognitive Theory
+* 1. Hypothesis
+* 1. independant variable
+* 1. dependant variable
+* 1. constant variable
