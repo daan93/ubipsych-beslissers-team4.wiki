@@ -390,3 +390,9 @@ Hypothese C
 1. independant variable: Straf, beloning of herinnering
 1. dependant variable: Neiging om pauze te nemen
 1. constant variable: De deadline, beschikbare tijd, het soort werk
+
+[Hypothese C video #1](https://youtu.be/WpcMU8t2EPo)
+
+[Hypothese C video #2](https://youtu.be/oPn7RYnW1Lc)
+
+[Hypothese C video #3](https://youtu.be/YzPVoB3tG-k)
