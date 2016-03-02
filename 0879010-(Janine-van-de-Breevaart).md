@@ -412,6 +412,86 @@ Model:
 Te verzenden boodschap -> Coderen boodschap -> Kanaal -> Decoderen boodschap -> Boodschap ontvangen -> Feedback 
 Tijdens het kanaal en feedback dan bevindt zich ruis. 
 
+Communiceren = "delen met" of "tot gemeen goed maken".
+
+Intermenselijke communicatie is emotie overdracht. 
+Intermenselijke communicatie & Gedrag
+"De menselijke maat"
+Wordt vooral bestuurd binnen de toegepaste cognitieve psychologie & sociologie
+Deze vakgebieden beslaan het:
+1. Innerlijke leven
+(kennen aanvoelen en streven)
+2. Communicatieve "gedrag"
+(aansturen, begrijpen voorspellen)
+van de mens.
+
+Intermenselijke communicatie: De manier waarop mensen de wereld proberen te begrijpen door te streven naar emotionele verbondenheid. 
+
+Emotionele verbondenheid met de wereld wordt versterkt door fenomenen zoals: 
+- Beelden & Objecten
+- Symbolen
+- Concepten
+- Modellen
+- Gebaren 
+- Taal 
+(Al deze punten zijn een representatie van de wereld)
+
+Theorieën over intermenselijke communicatie
+"Alle gedrag is communicatie" (Watzlawick 1978)
+"Communication constitutes reality" (Graig 1996)
+"Er is geen effectieve communicatie zonder emotie"
+(Susanne Piët 2005)
+
+Wat leert ons de cognitieve psychologie & sociologie over communicatief gedrag?
+Wat is er communicatief aan:
+- Eerlijkheid?
+- Motivatie?
+- Verleiding?
+- Taal?
+
+Emoties zijn functioneel, ze hebben gunstige effecten voor individuen die leven in sociale groepen. 
+Sociaal denken, Sociale invloeden, Sociale relaties zijn componenten van emotionele verbondenheid. 
+
+Binnen de algemeen aanvaarde emotieleer onderscheiden we een viertal componenten waaruit een emotie is opgebouwd.
+- Cognitieve component
+(We nemen een gebeurtenis waar, die we op een bepaalde manier interpreteren.)
+- Gedragscomponent (expressieve component)
+(Aan ons uiterlijk of aan ons gedrag is te zien dat we een bepaalde emotie ervaren.)
+- Fysiologisch component
+(Binnen in ons lichaam treden veranderingen op zoals een verhoogd hartritme)
+- Subjectieve component
+
+Intermenselijke communicatie faciliteerT:
+- Overleven, voortplanting, identiteit, creativiteit, mentale ontwikkeling, Abstractie / theoretische vermogen.
+Zie meer in presentatie
+
+Belangrijke componenten van communicatie zijn:
+- sociale interactie
+- Emotioneleexpressie
+- Identiteit
+- Controle
+
+Basis kenmerken van intermenselijke communicatie
+- Verbaal / non verbaal
+- Modaliteit/ medium
+- Massagestuurd / individueel
+- Context afhankelijk coderen /decoderen
+- Intrapersoonlijk / interpesoonlijk
+- Redundant / Gebrekkig
+- Ruisgevoelig / Ruisongevoelig
+- Uni-directioneel / wederkerig
+- intentioneel / non-intenioneel
+- Selectief / aselectief
+- Adaptief / Passief
+- Aangeleerd / instinctief
+- Gericht / Ongericht
+Zie meer in presentatie
+
+Basisvoorwaarden voor effectieve intermenselijke communicatie
+- Technische voorwaarden
+- Cognitieve voorwaarden 
+Zie meer in presentatie 
+
 
 
 
