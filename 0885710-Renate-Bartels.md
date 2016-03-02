@@ -211,3 +211,8 @@ Mocht ik er dan nog niet uitkomen dan ga ik klasgenoten raadplegen.
 
 Voor ons project zouden we met een muis kunnen testen welke temperatuur mensen het fijnst vinden voor een muis.
 Vinden mensen een warme temperatuur het fijnst of een koude. Wat kan de muis betekenen voor de spieren.
+
+**Uitvoer gecontroleerde test van het IoT apparaat en/of service**
+_Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is._
+
+**Communicatie als zuivere vorm van informatiedracht**
