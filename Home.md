@@ -367,23 +367,26 @@ Internet of things en wearables staan bovenaan de hype en gaan dalen. Over vijf 
 
 **Hypothese**
 
-1. 
-  1. Facts / Cognitive Theory: Depressie door stress [Elsevier: Psycholoog helpt beter dan oefeningen bij RSI ](http://www.elsevier.nl/Carriere/nieuws/2010/12/Psycholoog-helpt-beter-dan-oefeningen-bij-RSI-ELSEVIER283508W/)
-  1. hypothese: Wij denken dat mensen een verwarmd muispad beter vinden werken dan een muispad dat koud is. 
-  1. independant variable: Warm of koud
-  1. dependant variable: Neiging om door te werken
-  1. constant variable: Hitpit
+Hypothese A
 
-1. 
-  1. Facts / Cognitive Theory: Depressie door stress [Elsevier: Psycholoog helpt beter dan oefeningen bij RSI ](http://www.elsevier.nl/Carriere/nieuws/2010/12/Psycholoog-helpt-beter-dan-oefeningen-bij-RSI-ELSEVIER283508W/)
-  1. hypothese: Wij denken dat mensen een verwarmd muispad beter vinden werken dan een muispad dat koud is. 
-  1. independant variable: 
-  1. dependant variable: 
-  1. constant variable: 
+1. Facts / Cognitive Theory: Depressie door stress [Elsevier: Psycholoog helpt beter dan oefeningen bij RSI ](http://www.elsevier.nl/Carriere/nieuws/2010/12/Psycholoog-helpt-beter-dan-oefeningen-bij-RSI-ELSEVIER283508W/
+1. hypothese: Wij denken dat mensen een verwarmd muispad beter vinden werken dan een muispad dat koud is. 
+1. independant variable: Warm of koud
+1. dependant variable: Neiging om door te werken
+1. constant variable: Hitpit
 
-1. 
-  1. Facts / Cognitive Theory: Depressie door stress [Elsevier: Psycholoog helpt beter dan oefeningen bij RSI ](http://www.elsevier.nl/Carriere/nieuws/2010/12/Psycholoog-helpt-beter-dan-oefeningen-bij-RSI-ELSEVIER283508W/)
-  1. hyptothese: Wij denken dat een straf beter werkt dan een beloning of herinnering om pauze te houden. 
-  1. independant variable: Straf, beloning of herinnering
-  1. dependant variable: Neiging om pauze te nemen
-  1. constant variable: De deadline, beschikbare tijd, het soort werk
+Hypothese B
+
+1. Facts / Cognitive Theory: Depressie door stress [Elsevier: Psycholoog helpt beter dan oefeningen bij RSI ](http://www.elsevier.nl/Carriere/nieuws/2010/12/Psycholoog-helpt-beter-dan-oefeningen-bij-RSI-ELSEVIER283508W/)
+1. hypothese: Wij denken dat mensen een verwarmd muispad beter vinden werken dan een muispad dat koud is. 
+1. independant variable: 
+1. dependant variable: 
+1. constant variable: 
+
+Hypothese C
+
+1. Facts / Cognitive Theory: Depressie door stress [Elsevier: Psycholoog helpt beter dan oefeningen bij RSI ](http://www.elsevier.nl/Carriere/nieuws/2010/12/Psycholoog-helpt-beter-dan-oefeningen-bij-RSI-ELSEVIER283508W/)
+1. hypothese: Wij denken dat een straf beter werkt dan een beloning of herinnering om pauze te houden. 
+1. independant variable: Straf, beloning of herinnering
+1. dependant variable: Neiging om pauze te nemen
+1. constant variable: De deadline, beschikbare tijd, het soort werk
