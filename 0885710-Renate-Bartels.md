@@ -213,6 +213,29 @@ Voor ons project zouden we met een muis kunnen testen welke temperatuur mensen h
 Vinden mensen een warme temperatuur het fijnst of een koude. Wat kan de muis betekenen voor de spieren.
 
 **Uitvoer gecontroleerde test van het IoT apparaat en/of service**
-_Beschrijf in je persoonlijk labjournaal hoe het experiment verlopen is._
+
+Als doelgroep hebben wij mensen met klachten van RSI. 
+Voor deze doelgroep is het belangrijk dat ze niet te lang dezelfde handeling uitvoeren.
+Met de test die we willen uitvoeren willen we onderzoek doen naar wat het beste werkt?
+Straffen, belonen of herinneren.
+Wij voorspellen dat een straf het beste zal werken, omdat mensen willen dat de straf stopt. 
+Tijdens deze test willen we de onafhankelijke waarden meten. De afhankelijke waarde is pauze nemen. 
+Wij meten deze waarde door: te observeren, vragen te stellen en door te vragen aan de proefpersoon. 
+Om de betrouwbaarheid te vergroten herhalen wij deze test 3 keer met 3 verschillende proefpersonen. 
+De gecontroleerde waarden zijn de waarden die tijdens de tests hetzelfde blijven bijvoorbeeld: de omgeving, licht inval etc. 
+Voor de test hadden we bedacht dat de testpersoon tijdens het uitvoeren een opdracht een herinnering krijgt in de vorm van een pop up. Op deze herinnering staat: je bent al heel lang aan het werk neem een pauze.
+Daarnaast straffen we de persoon met een geluidssignaal als deze toch doorgaat en vragen we hem of hij zou stoppen met werken als hij als beloning een warm kussentje krijgt.
+Bij de eerste test met Raul ging het compleet mis doordat we niet van te voren een oefen test hadden gedaan.
+Er werden dingen vergeten te zeggen tegen Raul die voor hem belangrijk waren en iedereen had een ander idee over hoe test zou moeten verlopen. Hierdoor was het voor Raul en ons groepje erg verwarrend omdat niemand precies wist wat hij moest doen.
+Na de eerste uitvoering hebben we met elkaar besproken wie wat doet en waneer. We wilde zo een geordend mogelijke test krijgen. Tijdens de test met de tweede testpersoon kwamen we er achter dat vragen waarom iemand iets doet goed werkt. Doordat we vroegen waarom Job bepaalde beslissingen nam konden wij er op doorvragen. Hierdoor kregen we betere en uitgebreidere antwoorden. Wat we tijdens deze test nog wel waren vergeten te vertellen was dat de piep die hij tijdens het werken te horen kreeg een straf was en dat de piep zou stoppen zodra hij zou stoppen met werken. Omdat we dit niet hadden vertelt snapte Job niet waarvoor de piep was.
+De derde test ging heel erg goed, omdat we precies wisten waar we aan toe waren.
+Als ik dezelfde test opnieuw zou willen uitvoeren zou ik dit op dezelfde manier doen.
+Ik zou er wel voor zorgen dat we van te voren meer proeftesten hadden uitgevoerd zodat de grootste fouten er al uit waren gehaald.
+
+**De video's van onze test **
+https://youtu.be/WpcMU8t2EPo
+https://youtu.be/oPn7RYnW1Lc
+https://youtu.be/YzPVoB3tG-k
+
 
 **Communicatie als zuivere vorm van informatiedracht**
