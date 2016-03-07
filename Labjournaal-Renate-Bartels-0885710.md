@@ -107,6 +107,31 @@ https://youtu.be/YzPVoB3tG-k
 
 **Analyseren**
 
+zender kan een ontvanger worden en andersom.
+Verbaal en non verbale communicatie.
+Coderen en decoderen
+Waarde van boodschap is er laag als je weinig tijd wil besteden aan het geen dat je wil communiceren. Zoals bij fb en social media.
+
+factoren die de effectiviteit van communicatie kunnen bemoeilijken.
+-Informatie overlaad
+-semantische overload als je boodschappen dingen bevatten die je moet snappen om ze te begrijpen.
+-ruis overload 
+-emotionele overload
+
+Ruis niveaus
+-Fysieke ruis - afzuig installatie 
+-Fsygolosche ruis  - verhoogde bloeddruk
+-Sociaal psychologische ruis - Burn out, stress
+-Semantische ruis - taal niet kennen, het missen van de betekenis van bijvoorbeeld symbolen bij de computer.
+
+Belangrijk: coderen, decoderen,medium, feedback.
+
+Belangrijk tijdens de communicatie:
+sociale interactie
+Emotionele uitdrukkingen
+Identiteit
+
+
 
 
 **Gekeken filmpjes:**
