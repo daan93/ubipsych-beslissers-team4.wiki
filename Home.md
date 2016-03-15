@@ -396,3 +396,25 @@ Hypothese C
 [Hypothese C video #2](https://youtu.be/oPn7RYnW1Lc)
 
 [Hypothese C video #3](https://youtu.be/YzPVoB3tG-k)
+
+# Week 5
+
+## Ontwerpen
+
+### Ladder of Enchantment
+
+**1. Augmentation**
+
+Onze computermuis kan meten of er een hand op ligt. Op die manier kan de muis data verzamelen. Daarom is de muis augmented. Deze data wordt verzameld via een druk of lichtsensor. 
+
+**2. Personalization**
+
+De ene persoon wil 5 minuten pauze, de ander een kwartier maar met langere werktijden. Als de computermuis kan herkennen wie de muis gebruikt kan het gedrag van de muis daarop aangepast worden. Wij denken aan een vingerafdruksensor om te herkennen wie de muis gebruikt. 
+
+Een alternatief is het invoeren van een code als je de muis gebruikt. Dat kan door in een bepaald ritme met de muis te klikken, of de muis in een bepaald patroon te bewegen. Op die manier kan de muis ook herkennen wie de muis gebruikt. 
+
+**3. Socialization**
+
+**4. Gamification**
+
+**5. Storification**
