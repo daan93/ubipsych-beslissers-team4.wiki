@@ -430,3 +430,10 @@ Net als met je smartphone zou je de muis een hoesje kunnen geven. Dit hoesje kan
 ***
 
 Voor ons concept willen we een echte muis gaan kopen. Deze halen we uit elkaar en sluiten we aan op de Arduino. Vervolgens lezen we de data uit van de muis. De muis is daardoor augmented. Vervolgens gaan we er voor zorgen dat de gebruiker herkend kan worden door een patroon te maken met de muis. Dan is de muis ook personalized. 
+
+### Pivots
+
+1. Door in de muis een vingerafdrukscanner in te bouwen kan de muis ook gebruikt worden voor biometrische identificatie. Onbevoegde personen kunnen dan geen gebruik meer maken van de computer waar de muis op is aangesloten. 
+1. In plaats van muizen kunnen we ook muishoesjes gaan verkopen. Die zijn gewoon leuk om te gebruiken. 
+1. Potloodslijper in de muis
+1. Geurverspreider in de muis
