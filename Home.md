@@ -427,6 +427,6 @@ Je kunt punten krijgen voor de tijd die je neemt voor je pauze. Hoe langer je pa
 
 Net als met je smartphone zou je de muis een hoesje kunnen geven. Dit hoesje kan dan de vorm hebben van een karakter. Dit karakter is de basis van een verhaal waarin het karakter jou gaat helpen om het risico op RSI te verlagen. Ook kun je door punten te verzamelen nieuwe hoesjes ontvangen "Spaar ze allemaal". 
 
----
+***
 
 Voor ons concept willen we een echte muis gaan kopen. Deze halen we uit elkaar en sluiten we aan op de Arduino. Vervolgens lezen we de data uit van de muis. De muis is daardoor augmented. Vervolgens gaan we er voor zorgen dat de gebruiker herkend kan worden door een patroon te maken met de muis. Dan is de muis ook personalized. 
