@@ -436,5 +436,6 @@ Voor ons concept willen we een echte muis gaan kopen. Deze halen we uit elkaar e
 1. Door in de muis een vingerafdrukscanner in te bouwen kan de muis ook gebruikt worden voor biometrische identificatie. Onbevoegde personen kunnen dan geen gebruik meer maken van de computer waar de muis op is aangesloten. 
 1. In plaats van muizen kunnen we ook muishoesjes gaan verkopen. Die zijn gewoon leuk om te gebruiken. 
 1. De muis kan ook gebruikt worden als spel waarbij mensen punten krijgen voor de tijd dat ze de muis gebruiken. Hoe langer je de muis gebruikt, hoe meer punten je scoort. Voor computernerds is dit een leuke manier om elkaar af te troeven met punten en achievements. 
+1. De muis kan ook je algehele gezondheid in de gaten te houden door hartslag en bloeddruk te meten. Net als een smart watch. 
 1. Potloodslijper in de muis
 1. Geurverspreider in de muis
