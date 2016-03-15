@@ -418,3 +418,5 @@ Een alternatief is het invoeren van een code als je de muis gebruikt. Dat kan do
 **4. Gamification**
 
 **5. Storification**
+
+Voor ons concept willen we een echte muis gaan kopen. Deze halen we uit elkaar en sluiten we aan op de Arduino. Vervolgens lezen we de data uit van de muis. De muis is daardoor augmented. Vervolgens gaan we er voor zorgen dat de gebruiker herkend kan worden door een patroon te maken met de muis. Dan is de muis ook personalized. 
