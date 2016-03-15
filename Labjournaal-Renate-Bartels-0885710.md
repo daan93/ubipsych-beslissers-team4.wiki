@@ -77,7 +77,7 @@ Creatieve deel zit rechts in de hersenen
 
 Lateralisatie: is dat een functie in een hersenhelft wordt uitgevoerd.
 
-**les 5 woensdag 4 maart Ontwerpen en prototypen**
+**les 5 - 4 maart Ontwerpen en prototypen**
 Van de prototype les heb ik enorm veel geleerd.
 Ik wist voor deze nog niet hoe een Arduino werkte. Tijdens deze les heb ik geleerd hoe ik een Arduino aan moet sluiten aan mijn computer en dat ik hem los moet koppelen als ik dingen wil veranderen aan het breadboard, omdat je anders zelf een schok kunt krijgen of de Arduino hier kapot van kan gaan.
 Verder heb ik geleerd dat je kunt zien of er een fout in de code zit of dat de Arduino geen stroom krijgt.
@@ -88,7 +88,7 @@ Bijvoorbeeld in 3.3 volt en niet per ongeluk in 5 volt. Tot dat meneer Mahieu ve
 Als laatste heb ik geleerd hoe ik met het Arduino programma om moet gaan.
 Ik heb geleerd dat je eerst moet verifiëren en daarna met seriële monitor kunt kijken wat er gebeurd met de Arduino. Daarnaast heb ik geleerd dat je Board en Poort goed ingesteld moeten staan.
 
-**Les 6 donderdag 3 maart Testen en analyseren**
+**Les 6 - 3 maart Testen en analyseren**
 
 **Testen**
 **Uitvoer gecontroleerde test van het IoT apparaat en/of service**
@@ -142,8 +142,12 @@ sociale interactie
 Emotionele uitdrukkingen
 Identiteit
 
-
-
+**Les 7 - 15 maart ontwerpen en prototypen**
+Firmata is een programma waarmee je sneller code kunt creëren, omdat je de code niet opnieuw 
+hoeft te renderen als je een variable wil veranderen.
+Eerst hebben we Firmata gedownload daarna hebben we de Arduino aangesloten.
+Daarna hebben we de libary geinstalleerd en daarna hebben we de test app gedownload. 
+Doormiddel van de pins hebben we gekeken of de Arduino iets ontvangt. We hebben dit gedaan door pin 3 op pwn in te stellen en daarna de schuifbalk te verschuiven. Aan de hand van de lampjes die op de Arduino gaan branden kunnen we zien dat de Arduino iets ontvangt.
 
 **Gekeken filmpjes:**
 https://www.youtube.com/watch?v=9GP6M2sf_hg
