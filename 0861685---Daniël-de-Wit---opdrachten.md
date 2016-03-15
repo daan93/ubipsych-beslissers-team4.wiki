@@ -196,3 +196,12 @@ De sensor heeft stroom aansluiting nodig (5V) en een ground aansluiting op de ar
 **wat is een alternatief, als je het niet aan de praat krijgt?**
 
 Het kan zijn dat de sensor kapot is, dan kun je een nieuwe kopen want ze zijn niet heel duur. Je kunt ook je experiment aanpassen en iets anders meten. 
+
+# Week 5
+
+## Ontwerpen
+
+### Firmata
+
+Ik heb de firmata library vanuit de Arduino software naar het Arduino board geüpload. Daarna heb ik de Firmata testapp gedownload en één van de pinnen ingesteld PWM zodat ik een slider kon bewegen. Als ik de slider bewoog zag ik het RX led op de Arduino knipperen. Dit betekent dat er data wordt verzonden naar de Arduino.
+
