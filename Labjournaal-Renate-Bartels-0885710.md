@@ -150,6 +150,7 @@ Mio vertelde dat een printplaat bestaat uit lijnen (bij Arduino zijn dit de wire
 Omdat het mij gaaf lijkt om zelf een printplaat te maken en omdat ik beter wil snappen hoe een printplaat werkt  heb ik opgezocht hoe een printplaat wordt gemaakt.
  
 Maken van een printplaat:
+
 1. Afdrukken
 2. Printplaat zagen
 3. Printplaat schoonmaken
@@ -162,10 +163,15 @@ Maken van een printplaat:
 10. Als laatste een ga je de printplaat vlak schuren. 
 
 Firmata is een programma waarmee je sneller code kunt creëren, omdat je de code niet opnieuw 
-hoeft te renderen als je een variable wil veranderen.
+hoeft te laden als je een variable wil veranderen.
 Eerst hebben we Firmata gedownload daarna hebben we de Arduino aangesloten.
 Daarna hebben we de libary geïnstalleerd en daarna hebben we de test app gedownload. 
 Doormiddel van de pins hebben we gekeken of de Arduino iets ontvangt. We hebben dit gedaan door pin 3 op pwn in te stellen en daarna de schuifbalk te verschuiven. Aan de hand van de lampjes die op de Arduino gaan branden kunnen we zien dat de Arduino iets ontvangt.
+Ik vind Firmata nog erg lastig om te begrijpen daarom heb ik naar websites gezocht met informatie over Firmata.
+Ik kwam dit filmpje tegen: https://www.youtube.com/watch?v=l4jFQIoY9ZY
+Firmata is software voor de Arduino, deze software is opgebouwd uit verschillende bibliotheken.
+Firmata is te downloaden via de Arduino website.
+
 
 **Gekeken filmpjes:**
 https://www.youtube.com/watch?v=9GP6M2sf_hg
