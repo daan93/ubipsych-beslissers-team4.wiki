@@ -198,3 +198,13 @@ Als je wilt dat mensen een object zoals bijvoorbeeld een icoon makkelijk herkenn
 Ook is het slim om patronen te gebruiken omdat mensen daar altijd naar opzoek zijn.
 Verder is het mogelijk voor het brein om gezichten te herkennen ook al zijn  er miljoenen mensen die op elkaar lijken.
 Bij het ontwerpen is het belangrijk om hierop te letten omdat mensen gezichten herkennen en hier meteen op reageren.
+
+**Hoofdstuk 5 en 6**
+De meeste mensen herkennen een object het snelst als het van de voorkant en een klein beetje van bovenaf genomen is. Ook wel het canonical perspective. Dit is handig om mee te nemen als ik logo's of pictogrammen wil maken.
+Waar mensen het eerste beginnen met kijken op een computerscherm hangt af van de taal waarin ze lezen.
+Lezen ze bijvoorbeeld van links naar rechts dan kijken ze als eerste links.
+Mensen beginnen nooit bovenaan met lezen, omdat ze gewend zijn dat daar logo's en niet belangrijke dingen staan.
+Ik moet er voortaan opletten dat als ik een website ontwerp dat ik dus geen belangrijke content in de randen van de site plaats.
+
+**Hoofdstuk 7 en 8**
+Een schaduw die je aan een button meegeeft kan aan de gebruiker vertellen dat deze button kan worden ingedrukt.
