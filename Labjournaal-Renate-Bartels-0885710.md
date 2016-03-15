@@ -143,10 +143,28 @@ Emotionele uitdrukkingen
 Identiteit
 
 **Les 7 - 15 maart ontwerpen en prototypen**
+In de les ontwerpen hebben we eerst de opdrachten gemaakt en daarna hebben we gezamenlijk besloten om 2 muizen te kopen. Van deze muizen willen we ons eindproduct maken voor onze doelgroep mensen met RSI klachten.
+In de les prototypen hebben we een muis uit elkaar gehaald en deze hebben we samen met Mio en Eric bekeken.
+In de muis hebben we: een printplaat, twee drukknopjes een laser en een lampje herkent.
+Mio vertelde dat een printplaat bestaat uit lijnen (bij Arduino zijn dit de wires) en soldeerpunten die de lijnen verbinden bestaat.
+Omdat het mij gaaf lijkt om zelf een printplaat te maken en omdat ik beter wil snappen hoe een printplaat werkt  heb ik opgezocht hoe een printplaat wordt gemaakt.
+ 
+Maken van een printplaat:
+1. Afdrukken
+2. Printplaat zagen
+3. Printplaat schoonmaken
+4. Printplaat toneren of wel het erop strijken van de afdruk
+5. Daarna ga je de printplaat weken en het papier verwijderen
+6. Daarna ga je met een zwarte pen de paden die gebroken zijn opvullen.
+7. Daarna gaat de printplaat in een "etching machine" deze trekt de lijnen over. (home made kun je ijzer chloride gebruiken en de printplaat hier 15 minuten inleggen, daarna moet de printplaat worden afgespoeld, daarna kun je met staalwol het bord schoonmaken)
+8. Dan ga je de gaten boren
+9. Daarna moet je met aceton de lijnen verwijderen.
+10. Als laatste een ga je de printplaat vlak schuren. 
+
 Firmata is een programma waarmee je sneller code kunt creëren, omdat je de code niet opnieuw 
 hoeft te renderen als je een variable wil veranderen.
 Eerst hebben we Firmata gedownload daarna hebben we de Arduino aangesloten.
-Daarna hebben we de libary geinstalleerd en daarna hebben we de test app gedownload. 
+Daarna hebben we de libary geïnstalleerd en daarna hebben we de test app gedownload. 
 Doormiddel van de pins hebben we gekeken of de Arduino iets ontvangt. We hebben dit gedaan door pin 3 op pwn in te stellen en daarna de schuifbalk te verschuiven. Aan de hand van de lampjes die op de Arduino gaan branden kunnen we zien dat de Arduino iets ontvangt.
 
 **Gekeken filmpjes:**
