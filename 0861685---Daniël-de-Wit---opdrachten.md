@@ -208,3 +208,22 @@ Ik heb de firmata library vanuit de Arduino software naar het Arduino board geü
 ### Processing
 
 Om iets meer te kunnen doen wilde ik ook proberen om data naar processing te sturen vanaf de Arduino. Daarvoor heb ik een tutorial gevolgd: https://learn.sparkfun.com/tutorials/connecting-arduino-to-processing. Met de tutorial laat je de Arduino door een programma te uploaden om de zoveel tijd een zin naar de computer sturen. In processing kun je vervolgens de juiste poort uitlezen en de data die de Arduino opstuurt opvangen en weergeven. Daarna heb ik het proces omgedraaid door processing informatie te laten versturen naar de Arduino. Aan de hand van een voorbeeld uit de tutorial kon ik een lampje laten knipperen op de Arduino als ik op het scherm klikte. Deze manier van werken is nuttig voor ons concept omdat we de gebruiker zo de muis kunnen in laten stellen of aan de hand van data van de muis meldingen kunnen weergeven op het scherm. Ook kunnen we data van het scherm combineren met data van een toetsenbord of camera. 
+
+## Analyse
+
+### Aantekeningen
+
+**Theory of mind**
+
+Het duurt zes jaar voordat een kind emoties kan herkennen en daarop kan reageren
+Autisten hebben moeite om te reageren op emoties, ze kunnen wel emoties herkennen
+Theory of mind vind niet plaats in dieren. 
+
+Theory of mind = de menselijke behoefte om de gedachten van andere (mens of dier) te kunnen lezen. Wannneer je je voorstelt wat een ander waarneemt, voelt of denkt. "Je verplaatsen in het gevoelsleven van een ander" oftewel empathisch handelen. 
+
+Mensen kunnen makkelijk zien waar iemand naartoe kijkt. Computers hebben daar ontzettend veel moeite mee. De interpretatie van oogbewegingen hangt sterk af van cultuur. Om emoties te herkennen zijn alleen de ogen niet genoeg
+
+In abstractie kunnen mensen menselijke interactie herkennen. Onze Theory of Mind is zover ontwikkeld dat we dat overal willen zien. Zonder Theory of mind kun je een verhaal minder goed begrijpen omdat je je niet inleeft in de personages. 
+
+https://www.ted.com/talks/pamela_meyer_how_to_spot_a_liar?language=nl
+
