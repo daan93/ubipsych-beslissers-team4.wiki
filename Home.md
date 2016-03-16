@@ -439,3 +439,27 @@ Voor ons concept willen we een echte muis gaan kopen. Deze halen we uit elkaar e
 1. De muis kan ook je algehele gezondheid in de gaten te houden door hartslag en bloeddruk te meten. Net als een smart watch. 
 1. Potloodslijper in de muis
 1. Geurverspreider in de muis
+
+## Testen
+
+### Gecontroleerd experiment
+
+**Facts / Cognitive Theory**
+
+
+
+**Hypothesis**
+
+Een mens kan makkelijk een code van 6 klikken onthouden om in te loggen via de muis. 
+
+**independant variable**
+
+Het aantal klikken waaruit de inlogcode bestaat. 
+
+**dependant variable**
+
+Het vermogen van de mens om een klikcode te onthouden.
+
+**constant variable**
+
+De muis en de manier waarop de code uitgelegd wordt. 
