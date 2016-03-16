@@ -492,6 +492,43 @@ Basisvoorwaarden voor effectieve intermenselijke communicatie
 - Cognitieve voorwaarden 
 Zie meer in presentatie 
 
+## Analyse
+Theory of Mind
+Een psychosociaal model voor "de menselijke maat"
+
+Psychosociaal -> Het innerlijke leven betreffend voor zoveel dit door sociale factoren beïnvloedt wordt. 
+
+Dagelijkse sociale interactie met andere mensen is essentieel voor ons mens-zijn.
+
+Bij kinderen die opgroeien zonder affectief contact met anderen neemt de gezondheid af.
+Mensen leven in groepen en nemen gedragskenmerken van andere mensen over.
+
+Door ons te identificeren met anderen neemt ons zelfbewustzijn toe.
+
+Uiteenlopende aspecten van het leven als roken,eet & drinkgewoonten, gewicht en leesgewoonten zijn in hoge mate te voorspellen door te kijken naar iemands netwerk, naar iemands vrienden en kennissen. Dit lijkt ook te gelden voor de mate waarin iemand zich gelukkig voelt. 
+
+Theory of mind
+Is een term voor het eerst gebruikt door neuro-ethologen Premack & Woodruff
+Zij bestudeerde het gedrag van chimpansees. Doel van het onderzoek was om na te gaan of aapachtige zich kunnen inleven in de gedachten en intenties van mensen en/of andere apen. 
+
+Theory of mind is de menselijke behoefte om de "gedachten" van andere (mens of dier) te kunnen lezen.
+
+Je maakt gebruik van TOM wanneer je je probeert voor te stellen wat een ander waarneemt, voelt of denkt. 
+
+Theory of Mind stelt je instaat om empatisch te handelen: "je verplaatsen in het gevoelsleven van een ander."
+
+Gaze (Blikrichting/kijkrichting) & Oogbewegingen
+Theory of mind vereist kennis over oogbewegingen en blikrichting/kijkrichting
+
+Oogbewegingen zijn complex en moeten worden aangeleerd. 
+TOM Methoden van onderzoek
+False Belief Tasks
+- 1st Order
+- 2nd Order
+- 3rd Order
+TOM stories
+... Meer in powerpoint.
+
 
 
 
