@@ -172,6 +172,9 @@ Ik kwam dit filmpje tegen: https://www.youtube.com/watch?v=l4jFQIoY9ZY
 Firmata is software voor de Arduino, deze software is opgebouwd uit verschillende bibliotheken.
 Firmata is te downloaden via de Arduino website.
 
+**Les 8- 16 maart 2016 Testen en analyseren**
+Baby's zijn gevoelig voor emoties.
+Ze verwachten blije stemmen bij een blij gezicht en verdrietige stemmen bij een verdrietig gezicht.
 
 **Gekeken filmpjes:**
 https://www.youtube.com/watch?v=9GP6M2sf_hg
@@ -208,3 +211,4 @@ Ik moet er voortaan opletten dat als ik een website ontwerp dat ik dus geen bela
 
 **Hoofdstuk 7 en 8**
 Een schaduw die je aan een button meegeeft kan aan de gebruiker vertellen dat deze button kan worden ingedrukt.
+
