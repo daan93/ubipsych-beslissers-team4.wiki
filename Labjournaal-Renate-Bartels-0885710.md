@@ -175,6 +175,7 @@ Firmata is te downloaden via de Arduino website.
 **Les 8- 16 maart 2016 Testen en analyseren**
 Baby's zijn gevoelig voor emoties.
 Ze verwachten blije stemmen bij een blij gezicht en verdrietige stemmen bij een verdrietig gezicht.
+Baby;s scannen 7 weken na de geboorte gezichten op overgangen en ogen.
 
 **Gekeken filmpjes:**
 https://www.youtube.com/watch?v=9GP6M2sf_hg
