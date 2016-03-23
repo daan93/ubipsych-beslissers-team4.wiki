@@ -1,5 +1,3 @@
-Opdrachten van Daniël de Wit
-
 # Week 1
 
 ## ontwerpuitdagingen, vragen, testontwerp
@@ -51,6 +49,10 @@ Opdrachten van Daniël de Wit
 20. Wat zou je bereid zijn om te doen voor het voorkomen van RSI?
 21. Hoeveel geld wil je uitgeven aan het voorkomen van RSI?
 
+## Reflectie 
+
+Voor mijn groep heb ik een github repository aangemaakt. Door het maken van de opdrachten zijn we er achter gekomen dat we willen ontwerpen voor het verlagen van het risico op RSI. Bij het prototypen hebben we een Q-Edison gekregen. Ik had voor de les al gekeken bij één van mijn medestudenten die er ‘s ochtends mee gewerkt had. Zo wist ik dat de Q-Edison geprogrammeerd kon worden met een streepjescode. In de les heb ik met mijn groep ook nog geprobeerd om de Q-Edison te programmeren met behulp van de software. Dat lukte echter niet goed en zo zijn we de hele middag geprobeerd om de Q-Edison iets anders te laten doen. Aan het einde van de les bleek dat mijn laptop niet overweg kon met de kabel van de Q-Edison, en dat de kabel bij iemand anders niet goed aangesloten was. Uiteindelijk waren we dus niet heel veel opgeschoten maar wisten we inmiddels wel hoe we de Q-Edison konden programmeren en wat we er mee konden. Door het maken van de opdrachten had ik ook al het idee gekregen dat een Q-Edison net als een mens kan waarnemen en daar op reageren.
+
 ## verken testen met Q Edison
 
 ### welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?
@@ -82,6 +84,14 @@ Opdrachten van Daniël de Wit
 ### Het verschil tussen perceptie en gewaarwording
 
 Gewaarwording is het gebruiken van je zintuigen of als een machine input registreert en meet met sensoren. Perceptie is als je een betekenis geeft aan de input die je registreert, bijvoorbeeld als je mensen ziet en ze herkent als je ouders en daar vertrouwen bij voelt. Een machine kan dit niet. 
+
+## Reflectie 
+
+Bij het testen hebben we experimenten gedaan waaruit moest blijken hoe nauwkeurig de lijnsensor van de Q-Edison was. Daarvoor hadden we een video bekeken die liet zien wat een gecontroleerd experiment is. Doordat ik op mijn stage een a/b test heb gedaan en daar veel over heb gelezen waren experimenten voor mij niet helemaal nieuw. Ook wist ik al wat variabelen zijn en wat je daarmee kan doordat ik al veel geprogrammeerd heb. Het was wel interessant om te zien dat er eigenlijk drie verschillende variabelen zijn. Onafhankelijke variabelen stel je zelf in, en meestal heb je er maar één zodat je het verschil ziet als je die variabele veranderd in de test. Afhankelijke variabelen worden beïnvloed door de onafhankelijke variabelen en bepalen het resultaat van je test. Alle andere andere variabelen zijn gecontroleerde variabelen, die hou je constant zodat ze de resultaten van je test niet beïnvloeden. 
+
+Bij het analyseren kregen we les over de menselijke maat. Hierin werd mijn vermoeden dat een Q-Edison vergelijkbaar is met de werking van een mens bevestigd. Daarbij hebben we geleerd wat gewaarwording en perceptie is. Gewaarwording is het registreren van informatie met je zintuigen, en de Q-Edison kan dat met sensors. Perceptie is interpretatie, selectie en organisatie van zintuigelijke informatie. De Q-Edison heeft dit niet, maar je zou hem wel kunnen programmeren om de informatie die hij binnenkrijgt via de sensors te verwerken. Ook moesten we de menselijke maat vergelijken met drones en aspecten benoemen waarbij de menselijke maat niet van toepassing is op drones. Ik vond dit lastig omdat het menselijk brein in wezen ook een machine is. Het registreert zintuigelijke informatie en doordat het geleerd heeft connecties te maken kan het daarop reageren. In de toekomst gaan machines ook zelf leren om connecties te maken en op basis daarvan te reageren. Er zijn zelfs nu al voorbeelden te noemen van zelflerende machines. Dus het verschil tussen de menselijke maat en de drones is er wat mij betreft eigenlijk niet. 
+
+Thuis heb ik nog een keer gekeken naar de Q-Edison en geprobeerd om deze te programmeren met een andere laptop. Dat lukte en daarna heb ik nog een programma gemaakt waarbij de Q-Edison objecten kan ontwijken. Tijdens het experiment bleek wel dat de Q-Edison bepaalde code twee keer uitvoerde bij het waarnemen van een object, maar ik kon er niet achterkomen waarom dat zo was en wat ik er aan kon doen. 
 
 # Week 2
 
@@ -158,6 +168,29 @@ https://github.com/daan93/ubipsych-beslissers-team4/issues/7
    * een ster
    * Wide dynamic range
    * kunnen we gebruiken om te meten hoeveel iemand beweegt tijdens het werken
+
+## Reflectie - Ontwerpen en prototypen
+
+In de ontwerples hebben we testen bedacht voor ons onderwerp met RSI. Zelf wilde ik meten of een persoon op de juiste hoogte voor beeldscherm zit, en daarvoor ben ik op zoek gegaan naar een sensor die hoogte kan meten. Ik heb daarvoor een sensor gevonden die luchtdruk en temperatuur kan meten, en voorbeelden waarbij op basis van deze gegevens de hoogte van de sensor berekend wordt. In de les heb ik meteen de sensor besteld met een elektronica doos erbij. In de prototyping les hebben we vervolgens met de groep nog meer sensors opgezocht die van pas zouden kunnen komen bij ons onderwerp. 
+
+## Reflectie - Testen en analyseren
+
+In de testles zijn we met de groep vooral bezig geweest met het uittekenen van een testruimte. Omdat een groot deel van de lestijd in beslag werd genomen door de introductie van een ander vak hadden we daar niet veel tijd voor. Ook hebben we een video bekeken over betrouwbaarheid, validiteit en onbevooroordeeeldheid van onderzoeken. 
+
+Bij de analyse hebben we weer les gehad over gewaarwording en perceptie, met daarbij het begrip cognitie. Ik heb deze begrippen later nog opgezocht en kwam erachter dat er veel overlap in deze begrippen zit. Zo is perceptie eigenlijk een ander woord voor waarnemen, maar is het iets breder dan gewaarwording omdat je bij perceptie ook informatie interpreteert, selecteert en organiseert. Gewaarwording en perceptie vallen vervolgens ook onder cognitie, maar daarbij wordt ook het geheugen betrokken omdat bepaalde dingen zijn aangeleerd. Deze relatie tussen de begrippen vond ik in de les niet heel duidelijk. Ook probeerde de docent aan te tonen dat lateraal denken niet bestaat met behulp van een breintest.Helaas was de breintest niet heel betrouwbaar en vond ik zijn redenatie daardoor niet heel erg overtuigend. Wel had ik eerder al onderzoek gedaan naar lateraal denken waardoor ik al wist dat het idee dat de linker hersenhelft logisch is en de rechter hersenhelft creatief is door marketingspecialisten bedacht is en nooit echt bewezen is. Maar ook wist ik al dat als er één rechter hersenhelft uitvalt functionaliteit kan overgenomen door de andere hersenhelft. Ik had namelijk al gelezen over iemand met een herseninfarct waarbij een hersenhelft uitschakelde en daardoor het begrip van haar eigen ik kwijt was, maar na veel tijd kreeg ze dat begrip weer terug. Wel vond ik het interessant dat de docent vertelde dat met behulp van een magnetisch veld een hersenhelft tijdelijk uitgeschakeld kan worden, en dat je daardoor kunt ervaren hoe het is om met één hersenhelft te denken. Tijdens de les heb ik aantekeningen gemaakt.
+
+waarnemen = registreren met zintuigen 
+perceptie = onderscheiden van waargenomen informatie tijdens lopen kun je ongelijkheid in ondergrond waarnemen 
+cognitie = heeft te maken met lerend vermogen: lopen, denken. Informatie over lopen is opgeslagen in ruggenmerg 
+
+affordance = slim gebruik maken van cognitie in combinatie met perceptie.
+
+rechts of linkshandig is een keuze beïnvloed door cultuur je hersenenhelften registreren allebei één helft van je blikhelft. Sommige mensen zien maar één helft daardoor. ook creatief en logisch denken kan uitgevoerd worden door beide hersenhelften maar meestal door één van beide.
+
+# Vakantie
+
+## Reflectie
+
 
 # Week 3
 
