@@ -189,8 +189,21 @@ rechts of linkshandig is een keuze beïnvloed door cultuur je hersenenhelften re
 
 # Vakantie
 
-## Reflectie
+## 20 oktober
 
+De doos met elektronica en de sensor die ik besteld had waren snel bezorgd en vandaag ben ik er mee aan de slag gegaan. Ik heb heb met een knop een lamp laten branden, en een replica van een inbraaksysteem gemaakt waarbij er een alarm afgaat als het circuit onderbroken worden. De volgende stap voor mij is om de Arduino aan te sluiten op het circuit. Ik heb wel al met de arduino geëxperimenteerd maar kon alleen nog maar het ledlampje dat er standaard op gemonteerd was laten branden. Nu wil ik graag ook mijn sensor en de andere elektronica kunnen besturen met de arduino. 
+
+## 25 oktober
+
+Ik heb een tutorial gevolgd over de BMP 180 sensor die ik besteld had. Na het downloaden van de libraries en het aansluiten van de sensor op de arduino kon ik in de monitor op mijn laptop de waarden van de sensor uitlezen. Zo kon ik zien wat de luchtdruk was, de temperatuur en de hoogte. Helaas varieerde de hoogte nog wel veel zonder dat ik de sensor verplaatste. Daarom wil ik een script schrijven wat met een gemiddelde de grootste variaties compenseert. 
+
+## 27 oktober
+
+Ik heb nog twee tutorials gevolgd om met de arduino een led en een pieper aan te sturen. Daarna heb ik mijn BMP 180 sensor en een pieper samen aangesloten op de arduino. Ik heb een script geschreven waarbij de arduino de gemiddelde hoogtewaardes uitrekent binnen een bepaalde tijd, en een pieptoon laat horen als de gemiddelde hoogte veranderd. Ik heb gevarieerd met het aantal metingen, de hoogte van het verschil en de hoogte van de sensor. Helaas was de sensor niet nauwkeurig genoeg om echte verschillen te meten. Vaak ging de pieptoon af als de sensor niet verplaatst was, of hij ging niet af als de sensor wel verplaatst werden. Ik kan de sensor dus niet gebruiken om kleine hoogteverschillen te meten, maar misschien kan ik er een andere toepassing bedenken voor de luchtdruk, temperatuur, of iets minder nauwkeurige hoogteverschillen. 
+
+## 29 oktober
+
+10 punten uit 100 things every designer needs to know about people gelezen. 
 
 # Week 3
 
@@ -230,6 +243,52 @@ De sensor heeft stroom aansluiting nodig (5V) en een ground aansluiting op de ar
 
 Het kan zijn dat de sensor kapot is, dan kun je een nieuwe kopen want ze zijn niet heel duur. Je kunt ook je experiment aanpassen en iets anders meten. 
 
+## Reflectie - Ontwerpen en prototypen
+
+Vandaag hebben we de fases ontwerpen en prototypen gekregen. Bij het ontwerpen heb ik mijn prototype met de barometrische luchtdruksensor laten zien aan mijn groepsgenoten. Bij het prototypen hebben we samen geprobeerd om meer sensors aan het werk te krijgen. Zelf heb ik met een drukknop een led aan of uit gezet via de Arduino. Ook heb ik een lichtsensor aangesloten en de metingen daarvan uitgelezen. 
+Vandaag heb ik ook een nieuw idee gekregen voor een prototype. Door het uitlezen van sensors die luchtdruk, temperatuur en licht meten kan informatie over de omgeving verzameld worden. Deze informatie kan beoordeeld worden en zo kan het apparaat een emotie vertonen. Als de condities van de omgeving slecht zijn voor het menselijk lichaam kan het apparaat een verdrietige emotie tonen, en als de condities goed zijn kan het apparaat een blije emotie vertonen. Hierdoor kan een gebruiker gestimuleerd worden om de condities binnen de omgeving aan te passen of om zich te verplaatsen naar een omgeving met betere condities. 
+
+## Testen
+
+### Lab rapport
+
+Wij willen onderzoeken of een straf beter werkt dan een beloning of een herinnering om mensen te stimuleren om een pauze te nemen. 
+Dit willen wij onderzoeken omdat we geobserveerd hebben dat er verschillende manieren zijn om mensen te prikkelen. 
+Wij voorspellen dat een straf het beste zal werken. Wij denken dat dit zo is omdat mensen dit als onaangenaam ervaren en proberen te vermijden. 
+
+De onafhankelijke waarde is de waarde die wij aanpassen. Onze onafhankelijke waarde is de prikkel om een pauze te nemen. Wij passen deze waarde aan door steeds een straf, beloning of herinnering te geven. 
+Onze afhankelijke waarde is de waarde die wij willen meten. Onze afhankelijke waarde is de neiging van de proefpersoon om een pauze te nemen. Wij meten de afhankelijke waarde door te observeren en door vragen te stellen aan de proefpersoon. Wij herhalen onze test 3 keer zodat die betrouwbaarder wordt. 
+De gecontroleerde waarden zijn de waarden die tijdens de tests hetzelfde blijven om deze betrouwbaarder te maken. Wij controleren het werk dat de proefpersoon moet maken en de hulpmiddelen waarmee de testpersoon het werk moet maken omdat deze waarden de neiging van de proefpersoon om een pauze te nemen zouden kunnen beïnvloeden. 
+
+Er zijn geen risico’s in dit onderzoek omdat er niet met gevaarlijk materiaal gewerkt wordt en er geen werkelijk risico op rsi is. 
+Wij gebruiken een tafel, een stoel, een laptop, een computermuis, een tekenprogramma en een tekening in mijn test. 
+Wij moeten de proefpersooon uitleggen dat hij met de muis op de laptop de tekening moet namaken die hij gekregen heeft. Ook vertellen we dat de persoon zich moet voorstellen dat hij al twee uur bezig is geweest en last van zijn arm begint te krijgen Als de testpersoon bezig is maken we een pieptoon en hou ik een papier omhoog met een herinnering. We vragen de testpersoon dan of hij wil doorgaan met zijn taak of een pauze wilt houden en waarom. Als de persoon weer aan het werk gaat maken we weer een pieptoon. We blijven deze pieptoon maken tot de persoon een pauze neemt. Als de persoon gestopt is vragen we de testpersoon waarom deze gestopt is, en als de persoon de pieptoon negeert vragen we ook waarom. Als de persoon weer aan het werk is vragen we hem of hij vijf minuten een pauze wil nemen. We vertellen dat hij als beloning een verwarmde muis en mousepad zal krijgen. Nadat de persoon gekozen heeft om door te werken of pauze te nemen vragen we hem opnieuw waarom hij deze keuze gemaakt heeft. 
+
+Dit zijn video’s die van onze tests zijn gemaakt:
+
+https://youtu.be/WpcMU8t2EPo
+https://youtu.be/oPn7RYnW1Lc
+https://youtu.be/YzPVoB3tG-k
+
+Deze tabel toont onze resultaten
+
+|                | **Herinnering**               | **Straf**                 | **Beloning** |
+|----------------|-------------------------------|---------------------------|--------------|
+| Proefpersoon A | Geen meting                   | Pauze houden              | Pauze houden |
+| Proefpersoon B | Pauze houden                  | Negeren en doorwerken     | Pauze houden |
+| Proefpersoon C | Doorwerken tot het werk af is | Snel afmaken, dan stoppen | Pauze houden |
+
+Tijdens de tests observeerden we dat proefpersoon A een pauze zou houden bij een straf en een beloning, maar het fijner vond om een beloning te krijgen dan een straf. 
+Proefpersoon zou een pauze houden bij een herinnering of beloning, maar negeerde de straf volkomen. Dit kwam volgens hem omdat hij door de luidruchtige omgeving niet meer beïnvloed werd door het geluid. 
+Proefpersoon C bouwde stress op na een herinnering en straf omdat hij steeds sneller het werk af probeerde te maken voor hij een pauze zou houden. Nadat hij de beloning kreeg werd hij juist weer rustiger. 
+
+Ik denk dat onze data niet volledig betrouwbaar is omdat we tijdens de test gestoord werden door achtergrondgeluiden. Hier werden wij gedwongen om de test met proefpersoon C op een andere locatie uit te voeren waardoor er verschillen kunnen zijn tussen de tests. 
+Onze data toont aan dat alle proefpersonen een voorkeur hadden voor een beloning.
+Het lijkt erop dat herinneringen en straffen niet helpen om RSI te voorkomen omdat ze ten eerste stress opbouwen, wat juist vermeden moet worden bij het voorkomen van RSI. Ten tweede lijkt het dat proefpersonen na verloop van tijd gewend raken aan straffen en herinneringen en deze gaan negeren. Daarnaast gaf onze docent, Raul Martinez, ook al van te voren aan dat een beloning beter werkt bij het aanzetten tot gedrag. 
+Ik denk dat dit experiment ons geholpen heeft bij het oplossen van ons probleem, omdat we nu weten dat een beloning beter werkt dan een straf of herinnering. 
+
+We voorspelden voor het uitvoeren van een experiment dat een straf de proefpersonen sneller zou aanzetten tot het nemen van een pauze. Ons experiment ondersteund deze voorspelling 
+
 # Week 5
 
 ## Prototypen
@@ -259,4 +318,3 @@ Mensen kunnen makkelijk zien waar iemand naartoe kijkt. Computers hebben daar on
 In abstractie kunnen mensen menselijke interactie herkennen. Onze Theory of Mind is zover ontwikkeld dat we dat overal willen zien. Zonder Theory of mind kun je een verhaal minder goed begrijpen omdat je je niet inleeft in de personages. 
 
 https://www.ted.com/talks/pamela_meyer_how_to_spot_a_liar?language=nl
-
