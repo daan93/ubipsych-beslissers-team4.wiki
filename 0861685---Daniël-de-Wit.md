@@ -287,7 +287,34 @@ Onze data toont aan dat alle proefpersonen een voorkeur hadden voor een beloning
 Het lijkt erop dat herinneringen en straffen niet helpen om RSI te voorkomen omdat ze ten eerste stress opbouwen, wat juist vermeden moet worden bij het voorkomen van RSI. Ten tweede lijkt het dat proefpersonen na verloop van tijd gewend raken aan straffen en herinneringen en deze gaan negeren. Daarnaast gaf onze docent, Raul Martinez, ook al van te voren aan dat een beloning beter werkt bij het aanzetten tot gedrag. 
 Ik denk dat dit experiment ons geholpen heeft bij het oplossen van ons probleem, omdat we nu weten dat een beloning beter werkt dan een straf of herinnering. 
 
-We voorspelden voor het uitvoeren van een experiment dat een straf de proefpersonen sneller zou aanzetten tot het nemen van een pauze. Ons experiment ondersteund deze voorspelling 
+We voorspelden voor het uitvoeren van een experiment dat een straf de proefpersonen sneller zou aanzetten tot het nemen van een pauze. Ons experiment ondersteund deze voorspelling slechts gedeeltelijk. Een meerderheid van de proefpersonen neemt een pauze na het ontvangen van een straf, maar doen dat wel met moeite. Bij het ontvangen van een beloning reageren ze allemaal positief. 
+
+Ik denk onze methode ons geholpen heeft bij het beantwoorden van onze onderzoeksvraag. We hebben nieuwe inzichten verkregen waardoor we een effectiever prototype kunnen maken. 
+Een sterk punt in onze methode was het stellen van vragen, waardoor achterliggende motivaties aan het licht kwamen. Een zwak punt in onze methode was de omgeving en de onrealistische tijdverdeling. 
+Bij het uitvoeren van onze methode vonden we het lastig om alles de eerste keer goed te doen. Bij onze eerste proefpersoon maakten we veel fouten, zoals het door elkaar halen van de straf en de herinnering en de slechte uitleg die we aan de proefpersoon gaven. Bij de tweede en derde proefpersoon ging dit beter. 
+Als ik hetzelfde probleem opnieuw zou willen testen zou ik dezelfde methode gebruiken, maar zou ik er wel voor zorgen dat ik de test in een neutrale omgeving zou kunnen uitvoeren. 
+
+Dit onderzoek heeft bij mij tot een nieuwe vraag geleid. Ik vraag me nu af hoe vaak dezelfde beloning gebruikt kan worden voordat proefpersonen er gewend aan raken en de beloning gaan negeren. Dit kan getest worden door het geven van eenzelfde beloning een x aantal keer te herhalen. 
+Ik zou nu graag meer willen ontdekken over welke beloningen het beste werken bij mensen omdat we met die kennis ons prototype nog verder kunnen verbeteren. 
+
+## Analyse 
+
+Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
+Als CMDer is het belangrijk om meer te weten over de functies van “menselijke communicatie” omdat je de interactie ontwerpt tussen mens en machine. Communicatie is hierbij van wezenlijk belang. Als een mens goed kan communiceren met een machine, dat wil zeggen dat de mens de informatie die de machine verschaft kan interpreteren en dat de mens de machine kan aansturen, dan heb je een goede interactie ontworpen. Andere vakgebieden waarbij communicatie belangrijk is zijn bijvoorbeeld marketing, advertising, psychologie en filosofie. 
+
+Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
+Als twee personen met elkaar communiceren moeten ze de informatie die ze uitwisselen coderen en decoderen. Coderen is het omzetten van informatie in een signaal, en decoderen het omzetten van een signaal in informatie. 
+
+Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
+Ruis is alles wat een signaal kan verstoren nadat het is gecodeerd en voordat het is gedecodeerd. Als CMDer is het belangrijk om te weten welke ruis het signaal kan verstoren zodat je weet hoe je die ruis kunt verkleinen en het signaal kunt versterken. Een voorbeeld is het gebruik van taal. Als je simpele taal gebruikt is dat voor een gebruiker makkelijker te ontvangen dan wanneer je moeilijke taal gebruikt. 
+
+Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+
+“Sensory. The sensory gap is the gap between the object in the world and the information in a (computational) description derived from a recording of that scene. 
+Semantic. The semantic gap is the lack of coincidence between the information that one can extract from the visual data and the interpretation that the same data has for a user in a given situation.”
+(bron: Joshi, Li en Wang. Image Retrieval: Ideas, Influences, and Trends of the New Age http://infolab.stanford.edu/~wangz/project/imsearch/review/JOUR/datta.pdf)
+
+Deze begrippen zijn belangrijk voor multimedia omdat multimedia gebruikt wordt om beelden en geluiden vast te leggen en deze te verspreiden tussen mensen. Niet alles kan echter vastgelegd worden niet alle informatie die verschaft wordt aan mensen kan door hen gebruikt wordt. Dit zijn de ‘gaten’ waarover gesproken wordt. 
 
 # Week 5
 
