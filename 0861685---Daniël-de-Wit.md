@@ -1,6 +1,6 @@
 # Week 1
 
-## ontwerpuitdagingen, vragen, testontwerp
+## 9 oktober - Ontwerpen
 
 ### Problematische overgangen
 
@@ -49,11 +49,11 @@
 20. Wat zou je bereid zijn om te doen voor het voorkomen van RSI?
 21. Hoeveel geld wil je uitgeven aan het voorkomen van RSI?
 
-## Reflectie 
+## 9 oktober - Reflectie 
 
 Voor mijn groep heb ik een github repository aangemaakt. Door het maken van de opdrachten zijn we er achter gekomen dat we willen ontwerpen voor het verlagen van het risico op RSI. Bij het prototypen hebben we een Q-Edison gekregen. Ik had voor de les al gekeken bij één van mijn medestudenten die er ‘s ochtends mee gewerkt had. Zo wist ik dat de Q-Edison geprogrammeerd kon worden met een streepjescode. In de les heb ik met mijn groep ook nog geprobeerd om de Q-Edison te programmeren met behulp van de software. Dat lukte echter niet goed en zo zijn we de hele middag geprobeerd om de Q-Edison iets anders te laten doen. Aan het einde van de les bleek dat mijn laptop niet overweg kon met de kabel van de Q-Edison, en dat de kabel bij iemand anders niet goed aangesloten was. Uiteindelijk waren we dus niet heel veel opgeschoten maar wisten we inmiddels wel hoe we de Q-Edison konden programmeren en wat we er mee konden. Door het maken van de opdrachten had ik ook al het idee gekregen dat een Q-Edison net als een mens kan waarnemen en daar op reageren.
 
-## verken testen met Q Edison
+## 9 oktober -  Prototypen
 
 ### welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?
 
@@ -63,7 +63,7 @@ Voor mijn groep heb ik een github repository aangemaakt. Door het maken van de o
 1. Nieuwsgierigheid
 1. Blijdschap
 
-## Toepasselijkheid van menselijke maat op drones
+## 10 oktober - analyse - Toepasselijkheid van menselijke maat op drones
 
 ### Aspecten waarin de menselijke maat _niet_ van toepassing is op drones
 
@@ -85,7 +85,7 @@ Voor mijn groep heb ik een github repository aangemaakt. Door het maken van de o
 
 Gewaarwording is het gebruiken van je zintuigen of als een machine input registreert en meet met sensoren. Perceptie is als je een betekenis geeft aan de input die je registreert, bijvoorbeeld als je mensen ziet en ze herkent als je ouders en daar vertrouwen bij voelt. Een machine kan dit niet. 
 
-## Reflectie 
+## 10 oktober - Reflectie 
 
 Bij het testen hebben we experimenten gedaan waaruit moest blijken hoe nauwkeurig de lijnsensor van de Q-Edison was. Daarvoor hadden we een video bekeken die liet zien wat een gecontroleerd experiment is. Doordat ik op mijn stage een a/b test heb gedaan en daar veel over heb gelezen waren experimenten voor mij niet helemaal nieuw. Ook wist ik al wat variabelen zijn en wat je daarmee kan doordat ik al veel geprogrammeerd heb. Het was wel interessant om te zien dat er eigenlijk drie verschillende variabelen zijn. Onafhankelijke variabelen stel je zelf in, en meestal heb je er maar één zodat je het verschil ziet als je die variabele veranderd in de test. Afhankelijke variabelen worden beïnvloed door de onafhankelijke variabelen en bepalen het resultaat van je test. Alle andere andere variabelen zijn gecontroleerde variabelen, die hou je constant zodat ze de resultaten van je test niet beïnvloeden. 
 
@@ -95,7 +95,7 @@ Thuis heb ik nog een keer gekeken naar de Q-Edison en geprobeerd om deze te prog
 
 # Week 2
 
-## Probleem opdelen
+## 16 oktober - Ontwerpen - Probleem opdelen
 
 ### Stroomdiagram begin-doel situatie
 
@@ -109,7 +109,7 @@ Mijn aanname is dat een testpersoon door het ontvangen van hoorbare of visuele f
 
 Een sensor op het beelscherm meet op welke hoogte die staat. Een andere sensor meet op welke hoogte de ogen van de testpersoon zich bevinden. Als er te veel hoogteverschil is wordt er hoorbare - of visuele feedback gegeven. Als het hoogteverschil ideaal is voor een juiste werkhouding is er geen feedback. 
 
-## Testontwerp
+## 16 oktober - Prototypen - Testontwerp
 
 ### Variabelen
 
@@ -169,11 +169,11 @@ https://github.com/daan93/ubipsych-beslissers-team4/issues/7
    * Wide dynamic range
    * kunnen we gebruiken om te meten hoeveel iemand beweegt tijdens het werken
 
-## Reflectie - Ontwerpen en prototypen
+## 16 oktober - Reflectie - Ontwerpen en prototypen
 
 In de ontwerples hebben we testen bedacht voor ons onderwerp met RSI. Zelf wilde ik meten of een persoon op de juiste hoogte voor beeldscherm zit, en daarvoor ben ik op zoek gegaan naar een sensor die hoogte kan meten. Ik heb daarvoor een sensor gevonden die luchtdruk en temperatuur kan meten, en voorbeelden waarbij op basis van deze gegevens de hoogte van de sensor berekend wordt. In de les heb ik meteen de sensor besteld met een elektronica doos erbij. In de prototyping les hebben we vervolgens met de groep nog meer sensors opgezocht die van pas zouden kunnen komen bij ons onderwerp. 
 
-## Reflectie - Testen en analyseren
+## 17 oktober - Reflectie - Testen en analyseren
 
 In de testles zijn we met de groep vooral bezig geweest met het uittekenen van een testruimte. Omdat een groot deel van de lestijd in beslag werd genomen door de introductie van een ander vak hadden we daar niet veel tijd voor. Ook hebben we een video bekeken over betrouwbaarheid, validiteit en onbevooroordeeeldheid van onderzoeken. 
 
@@ -207,7 +207,7 @@ Ik heb nog twee tutorials gevolgd om met de arduino een led en een pieper aan te
 
 # Week 3
 
-## Ontwerpen
+## 1 maart - Ontwerpen
 
 ### Vul het vacuum
 
@@ -221,7 +221,7 @@ Deze slimme bureaustoel kan verbonden worden met je smartphone. Daardoor kan je 
 
 **Welk nieuws moet je in de gaten gaan houden?**
 
-## Prototypen
+## 1 maart - Prototypen
 
 ### Sensor, open u!
 
@@ -243,12 +243,12 @@ De sensor heeft stroom aansluiting nodig (5V) en een ground aansluiting op de ar
 
 Het kan zijn dat de sensor kapot is, dan kun je een nieuwe kopen want ze zijn niet heel duur. Je kunt ook je experiment aanpassen en iets anders meten. 
 
-## Reflectie - Ontwerpen en prototypen
+## 1 maart - Reflectie - Ontwerpen en prototypen
 
 Vandaag hebben we de fases ontwerpen en prototypen gekregen. Bij het ontwerpen heb ik mijn prototype met de barometrische luchtdruksensor laten zien aan mijn groepsgenoten. Bij het prototypen hebben we samen geprobeerd om meer sensors aan het werk te krijgen. Zelf heb ik met een drukknop een led aan of uit gezet via de Arduino. Ook heb ik een lichtsensor aangesloten en de metingen daarvan uitgelezen. 
 Vandaag heb ik ook een nieuw idee gekregen voor een prototype. Door het uitlezen van sensors die luchtdruk, temperatuur en licht meten kan informatie over de omgeving verzameld worden. Deze informatie kan beoordeeld worden en zo kan het apparaat een emotie vertonen. Als de condities van de omgeving slecht zijn voor het menselijk lichaam kan het apparaat een verdrietige emotie tonen, en als de condities goed zijn kan het apparaat een blije emotie vertonen. Hierdoor kan een gebruiker gestimuleerd worden om de condities binnen de omgeving aan te passen of om zich te verplaatsen naar een omgeving met betere condities. 
 
-## Testen
+## 2 maart - Testen
 
 ### Lab rapport
 
@@ -297,7 +297,7 @@ Als ik hetzelfde probleem opnieuw zou willen testen zou ik dezelfde methode gebr
 Dit onderzoek heeft bij mij tot een nieuwe vraag geleid. Ik vraag me nu af hoe vaak dezelfde beloning gebruikt kan worden voordat proefpersonen er gewend aan raken en de beloning gaan negeren. Dit kan getest worden door het geven van eenzelfde beloning een x aantal keer te herhalen. 
 Ik zou nu graag meer willen ontdekken over welke beloningen het beste werken bij mensen omdat we met die kennis ons prototype nog verder kunnen verbeteren. 
 
-## Analyse 
+## 2 maart - Analyse 
 
 Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
 Als CMDer is het belangrijk om meer te weten over de functies van “menselijke communicatie” omdat je de interactie ontwerpt tussen mens en machine. Communicatie is hierbij van wezenlijk belang. Als een mens goed kan communiceren met een machine, dat wil zeggen dat de mens de informatie die de machine verschaft kan interpreteren en dat de mens de machine kan aansturen, dan heb je een goede interactie ontworpen. Andere vakgebieden waarbij communicatie belangrijk is zijn bijvoorbeeld marketing, advertising, psychologie en filosofie. 
@@ -318,7 +318,7 @@ Deze begrippen zijn belangrijk voor multimedia omdat multimedia gebruikt wordt o
 
 # Week 5
 
-## Prototypen
+## 15 maart - Prototypen
 
 ### Firmata
 
@@ -328,7 +328,7 @@ Ik heb de firmata library vanuit de Arduino software naar het Arduino board geü
 
 Om iets meer te kunnen doen wilde ik ook proberen om data naar processing te sturen vanaf de Arduino. Daarvoor heb ik een tutorial gevolgd: https://learn.sparkfun.com/tutorials/connecting-arduino-to-processing. Met de tutorial laat je de Arduino door een programma te uploaden om de zoveel tijd een zin naar de computer sturen. In processing kun je vervolgens de juiste poort uitlezen en de data die de Arduino opstuurt opvangen en weergeven. Daarna heb ik het proces omgedraaid door processing informatie te laten versturen naar de Arduino. Aan de hand van een voorbeeld uit de tutorial kon ik een lampje laten knipperen op de Arduino als ik op het scherm klikte. Deze manier van werken is nuttig voor ons concept omdat we de gebruiker zo de muis kunnen in laten stellen of aan de hand van data van de muis meldingen kunnen weergeven op het scherm. Ook kunnen we data van het scherm combineren met data van een toetsenbord of camera. 
 
-## Analyse
+## 16 maart - Analyse
 
 ### Aantekeningen
 
