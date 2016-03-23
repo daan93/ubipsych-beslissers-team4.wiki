@@ -183,7 +183,7 @@ https://www.youtube.com/watch?v=9GP6M2sf_hg
 
 **Samenvatting van het boek 100 Things every designer need to know about people**
 
-Mensen denken vaak dat als ze rond lopen en rond kijkt hun ogen informatie naar het brein sturen en dat ze zo een realistische kijk op alles krijgen.
+Mensen denken vaak dat als ze rond lopen en rond kijken hun ogen informatie naar het brein sturen en dat ze zo een realistische kijk op alles krijgen.
 Maar deze gedachten klopt niet. Je brein interpreteert continu wat je ogen zien, zo kan het zijn dat je door je brein een ander beeld krijgt dan dat je ogen in werkelijkheid zien.
 Een voorbeeld hiervan is Kanizsa triangle waarbij je denkt driehoeken te zien die er in werkelijkheid niet zijn.
 Door het gebruik van kleuren en vormen kun je beïnvloeden wat mensen zien.
@@ -192,12 +192,12 @@ In de design wereld is het belangrijk om rekening te houden met het feit dat men
 Wat iemand ziet en hoe hij dit interpreteert hangt af van de achtergrond en de kennis die iemand heeft.
 Larson and Loschky zijn erachter gekomen dat het middelste deel van een foto het belangrijkste is. 
 Als dit deel mist kunnen mensen de foto niet meer interpreteren.
-Je ogen en hersenen willen overal patronen in zien, zelfs zonder dat er werkelijk patronen zijn.
+Je ogen en hersenen willen overal patronen inzien, zelfs zonder dat er werkelijk patronen zijn.
 Er zijn door de jaren heen verschillende theorieën over hoe objecten door mensen herkend worden.
-Een theorie die vroeger bekend was. Was de theorie van de databank de hersenen vergeleken een object met de databank tot ze het object hadden gevonden.
-Maar nu denken we dat je basis vormen herkent in het gene naar wat je kijkt en dat je deze vormen gebruikt om objecten te identificeren.
+Een theorie die vroeger bekend was, was de theorie van de databank de hersenen vergeleken een object met de databank tot ze het object hadden gevonden.
+Maar nu denken we dat je basisvormen herkent in het gene naar wat je kijkt en dat je deze vormen gebruikt om objecten te identificeren.
 Als je wilt dat mensen een object zoals bijvoorbeeld een icoon makkelijk herkennen dan kan er het beste gebruik worden gemaakt van simpele vormen.
-Ook is het slim om patronen te gebruiken omdat mensen daar altijd naar opzoek zijn.
+Ook is het slim om patronen te gebruiken, omdat mensen daar altijd naar opzoek zijn.
 Verder is het mogelijk voor het brein om gezichten te herkennen ook al zijn er miljoenen mensen die op elkaar lijken.
 Bij het ontwerpen is het belangrijk om hierop te letten omdat mensen gezichten herkennen en hier meteen op reageren.
 De meeste mensen herkennen een object het snelst als het van de voorkant en een klein beetje van bovenaf genomen is. Ook wel het canonical perspective. Dit is handig om mee te nemen als ik logo's of pictogrammen wil maken.
@@ -208,20 +208,20 @@ Ik moet er voortaan opletten dat als ik een website ontwerp dat ik dus geen bela
 Een schaduw die je aan een button meegeeft kan aan de gebruiker vertellen dat deze button kan worden ingedrukt.
 Door foto's en headers bij elkaar te plaatsen geef ik de gebruiker het idee dat de items bij elkaar horen.
 Hoe meer ruimte er tussen items zit hoe minder de items bij elkaar horen.
-Verder moet ik er voortaan opletten dat ik geen rood en groen of blauw en geel bij elkaar gebruik, dit is voor de gebruiker te hard om te kunnen lezen. Naast dat dingen geschreven in deze kleuren moeilijk te lezen zijn, zijn boodschappen geschreven in hoofdletters erg moeilijk te lezen. Dit komt doordat er te veel ruimte tussen de letters zit. Hier moet ik in mijn designs rekening mee houden, omdat volgens het boek mensen denken dat als het font moeilijk te lezen is dat de tekst ook moeilijk te lezen is.
+Verder moet ik er voortaan opletten dat ik geen rood en groen of blauw en geel bij elkaar gebruik, dit is voor de gebruiker te hard om te kunnen lezen. Naast dat dingen geschreven in deze kleuren moeilijk te lezen zijn, zijn boodschappen geschreven in hoofdletters ook erg moeilijk te lezen. Dit komt doordat er te veel ruimte tussen de letters zit. Hier moet ik in mijn designs rekening mee houden, omdat volgens het boek mensen denken dat als het font moeilijk te lezen is, dat de tekst ook moeilijk te lezen is.
 Daarnaast moet ik er opletten dat 9% van de mannen en 1/2% van de vrouwen kleurenblind is en de kleuren in sommige designs niet kunnen zien.
 Er zijn veel verschillende soorten kleurenblindheid maar de meest voorkomend is toch wel:
 het onderscheid maken tussen rood, geel en groen. 
 De daarna meest voorkomende is de kleurenblindheid voor: blauw en geel.
 Vervolgens moet ik ook rekening gaan houden met hoeveel mensen kunnen onthouden.
 Volgens dit boek kunnen mensen niet meer dan 4 items tegelijk onthouden. 
-Is het belangrijk dat mensen meer dan 4 items tegelijk onthouden dan moeten deze item worden opgedeeld in stukken van 4. Dit is bijvoorbeeld het geval bij een telefoonnummer. Iemand kan het beste een telefoonnummer onthouden als deze als volgt is opgedeeld: 712-569-4532. Dit telefoonnummer bestaat uit 3 stukken die uit minder dan 5 cijfers bestaan. Natuurlijk kan iemand niet na een keer lezen dit telefoonnummer onthouden.
+Is het belangrijk dat mensen meer dan 4 items tegelijk onthouden dan moeten deze items worden opgedeeld in stukken van 4. Dit is bijvoorbeeld het geval bij een telefoonnummer. Iemand kan het beste een telefoonnummer onthouden als deze als volgt is opgedeeld: 712-569-4532. Dit telefoonnummer bestaat uit 3 stukken die uit minder dan 5 cijfers bestaan. Natuurlijk kan iemand niet na een keer lezen dit telefoonnummer onthouden.
 De beste manier om mensen dingen te laten onthouden is door ze te herhalen. Ondanks het herhalen kan het alsnog zijn dat mensen dingen vergeten. Vergeten is een heel natuurlijk proces als je niks zou vergeten dan zou je op den duur niet meer kunnen functioneren.
 Ook kunnen mensen zich vaak maar korte tijd op een ding focussen voordat ze beginnen af te dwalen.
-De maximale concentratie tijd van een mens bedraagt tussen de 7 a 10 minuten.
+De maximale concentratietijd van een mens bedraagt tussen de 7 a 10 minuten.
 Het is daarom van belang om tekst en video's zo kort mogelijk te houden. 
 Het plaatsen van meerdere links op een webpagina kan helpen om mensen te laten focussen doordat ze dan snel van topic kunnen wisselen en iedere keer andere content krijgen aangeboden.
-Ook hebben mensen altijd een mentaal model.
+Verder hebben mensen altijd een mentaal model.
 Een mentaal model is een gedachte over hoe iets werkt.
 Een mentaal model wordt gebaseerd op: feitjes, ervaringen uit het verleden en intuïtie.
 Omdat het mentaal model hierop wordt gebaseerd heeft niet iedereen hetzelfde mentaal model.
