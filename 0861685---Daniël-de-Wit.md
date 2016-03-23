@@ -49,10 +49,6 @@
 20. Wat zou je bereid zijn om te doen voor het voorkomen van RSI?
 21. Hoeveel geld wil je uitgeven aan het voorkomen van RSI?
 
-## 9 oktober - Reflectie 
-
-Voor mijn groep heb ik een github repository aangemaakt. Door het maken van de opdrachten zijn we er achter gekomen dat we willen ontwerpen voor het verlagen van het risico op RSI. Bij het prototypen hebben we een Q-Edison gekregen. Ik had voor de les al gekeken bij één van mijn medestudenten die er ‘s ochtends mee gewerkt had. Zo wist ik dat de Q-Edison geprogrammeerd kon worden met een streepjescode. In de les heb ik met mijn groep ook nog geprobeerd om de Q-Edison te programmeren met behulp van de software. Dat lukte echter niet goed en zo zijn we de hele middag geprobeerd om de Q-Edison iets anders te laten doen. Aan het einde van de les bleek dat mijn laptop niet overweg kon met de kabel van de Q-Edison, en dat de kabel bij iemand anders niet goed aangesloten was. Uiteindelijk waren we dus niet heel veel opgeschoten maar wisten we inmiddels wel hoe we de Q-Edison konden programmeren en wat we er mee konden. Door het maken van de opdrachten had ik ook al het idee gekregen dat een Q-Edison net als een mens kan waarnemen en daar op reageren.
-
 ## 9 oktober -  Prototypen
 
 ### welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?
@@ -62,6 +58,10 @@ Voor mijn groep heb ik een github repository aangemaakt. Door het maken van de o
 1. Woede
 1. Nieuwsgierigheid
 1. Blijdschap
+
+## 9 oktober - Reflectie 
+
+Voor mijn groep heb ik een github repository aangemaakt. Door het maken van de opdrachten zijn we er achter gekomen dat we willen ontwerpen voor het verlagen van het risico op RSI. Bij het prototypen hebben we een Q-Edison gekregen. Ik had voor de les al gekeken bij één van mijn medestudenten die er ‘s ochtends mee gewerkt had. Zo wist ik dat de Q-Edison geprogrammeerd kon worden met een streepjescode. In de les heb ik met mijn groep ook nog geprobeerd om de Q-Edison te programmeren met behulp van de software. Dat lukte echter niet goed en zo zijn we de hele middag geprobeerd om de Q-Edison iets anders te laten doen. Aan het einde van de les bleek dat mijn laptop niet overweg kon met de kabel van de Q-Edison, en dat de kabel bij iemand anders niet goed aangesloten was. Uiteindelijk waren we dus niet heel veel opgeschoten maar wisten we inmiddels wel hoe we de Q-Edison konden programmeren en wat we er mee konden. Door het maken van de opdrachten had ik ook al het idee gekregen dat een Q-Edison net als een mens kan waarnemen en daar op reageren.
 
 ## 10 oktober - analyse - Toepasselijkheid van menselijke maat op drones
 
@@ -327,6 +327,35 @@ Ik heb de firmata library vanuit de Arduino software naar het Arduino board geü
 ### Processing
 
 Om iets meer te kunnen doen wilde ik ook proberen om data naar processing te sturen vanaf de Arduino. Daarvoor heb ik een tutorial gevolgd: https://learn.sparkfun.com/tutorials/connecting-arduino-to-processing. Met de tutorial laat je de Arduino door een programma te uploaden om de zoveel tijd een zin naar de computer sturen. In processing kun je vervolgens de juiste poort uitlezen en de data die de Arduino opstuurt opvangen en weergeven. Daarna heb ik het proces omgedraaid door processing informatie te laten versturen naar de Arduino. Aan de hand van een voorbeeld uit de tutorial kon ik een lampje laten knipperen op de Arduino als ik op het scherm klikte. Deze manier van werken is nuttig voor ons concept omdat we de gebruiker zo de muis kunnen in laten stellen of aan de hand van data van de muis meldingen kunnen weergeven op het scherm. Ook kunnen we data van het scherm combineren met data van een toetsenbord of camera. 
+
+## 16 maart - Testen
+
+### Lab Rapport
+
+Ik wil onderzoeken hoeveel klikken mensen kunnen onthouden uit een code bestaande uit links- en rechts-klikken. Dit wil ik onderzoeken omdat door middel van een klikcode opdrachten aan een muis kunnen worden gegeven. Ik voorspel dat mensen gemiddeld vier achtereenvolgende klikken kunnen onthouden. Dit denk ik omdat in het boek '100 things every designer needs to know' beschreven staat dat mensen vier elementen in een categorie kunnen onthouden in hun werkgeheugen. Mijn voorspelling is te testen omdat ik mensen klikcodes kan laten onthouden. 
+
+Mijn onafhankelijke variabele is het aantal achtereenvolgende klikken dat een persoon krijgt in een klikcode. Ik verander deze variabele door bij elke herhaling van de test één klik toe te voegen. 
+Mijn afhankelijke variabele is het aantal achtereenvolgende klikken dat een persoon kan onthouden. Ik meet deze waarde door mensen de gegeven klikcode te laten uitvoeren op een muis en door te controleren of ze de gegeven code juist onthouden hebben. 
+De gecontroleerde variabelen zijn de plek waar het experiment wordt uitgevoerd, de muis waarop personen mogen klikken en de manier waarop personen een klikcode te zien krijgen. De personen krijgen allemaal eerst op een kaart een rij met de woorden links en rechts te zien op een willekeurige volgorde. De woorden links en rechts staan ook links of rechts op de kaart om het onderscheid duidelijker te maken. De personen krijgen deze woorden allemaal 15 seconden te zien. Daarna wordt de kaart verborgen en moeten ze de code uit hun hoofd herhalen door op de muis te klikken. 
+
+Er zijn geen risico's bij het uitvoeren van dit experiment, ik hoef mezelf en anderen dus niet veilig te houden. In mijn experiment heb ik enkel een muis nodig en kaarten met daarop klikcodes. Tijdens het experiment moet ik eerst uitleggen wat de proefpersoon moet doen, daarna moet ik een code laten zien en de persoon deze code laten klikken op de muis. De laatste twee stappen moet ik herhalen met een klikcode die steeds één klik langer is, tot de persoon de code niet meer kan onthouden.
+
+|                | Aantal onthouden kliks |
+|----------------|------------------------|
+| Proefpersoon A | 12                     |
+| Proefpersoon B | 11                     |
+| Proefpersoon C | 11                     |
+| Proefpersoon D | 8                      |
+
+Tijdens het experiment bleek dat personen gemiddeld 10,5 klikken kunnen onthouden in een code. Tijdens een discussie over hoe mensen de klikken onthouden bleek dat sommige mensen dat doen door een muzikaal ritme toe te voegen of door visuele patronen te vinden. Ook bleek dat mensen het leuk vonden om te zien hoeveel klikken ze zelf konden onthouden en hoeveel klikken andere mensen konden onthouden.
+
+Ik denk dat de data in de tabel betrouwbaar zijn omdat het experiment een aantal keer herhaald is. Een risico was wel dat er veel storende geluiden in de omgeving waren. Alle personen konden 11 of 12 klikken onthouden voor ze een fout maakten, met een enkele uitschieter naar 8 klikken. Mijn data laat zien dat mensen meer dan 4 klikken kunnen onthouden. Dit komt waarschijnlijk omdat een klikcode slechts uit twee mogelijke variaties bestaat, links en rechts. Dit experiment heeft geholpen bij het oplossen van ons probleem omdat we nu weten dat mensen gemakkelijk een klikcode van minder dan 8 klikken kunnen onthouden.
+
+Ik voorspelde dat mensen gemiddeld vier klikken kunnen onthouden uit een klikcode. Het experiment ondersteunt mijn voorspelling niet. Ik denk dat dit komt omdat de klikcodes gemakkelijker te onthouden zijn dan ik dacht. 
+
+Mijn methode heeft me geholpen bij het beantwoorden van mijn onderzoeksvraag. Dit komt denk ik omdat de methode een duidelijk antwoord geeft. Een voordeel van de methode is dat mensen het leuk vinden om mee te werken. Een nadeel van de methode is dat je relatief weinig informatie verzamelt, tenzij je het experiment bij heel veel personen herhaalt. Ik vond het moeilijk in mijn methode om mensen duidelijk te maken hoe ze de code moesten aflezen van het kaartje. Als ik hetzelfde probleem opnieuw zou willen testen zou ik kiezen voor een uitgebreider experiment, waarbij ook duidelijk wordt hoe lang mensen een code kunnen onthouden en op welke manier ze die het beste onthouden. 
+
+De methode kan makkelijk verbeterd worden door het blokkeren van omgevingsgeluid en door het duidelijker maken van de af te lezen codes. Het onderzoek heeft bij mij geleid tot de vraag hoe lang mensen een code onthouden. Dit kan ik testen door personen een aantal keer dezelfde klikcode op de muis te laten klikken, met daartussen verschillende tussenpozen. 
 
 ## 16 maart - Analyse
 
