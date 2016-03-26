@@ -328,6 +328,18 @@ Ik heb de firmata library vanuit de Arduino software naar het Arduino board geü
 
 Om iets meer te kunnen doen wilde ik ook proberen om data naar processing te sturen vanaf de Arduino. Daarvoor heb ik een tutorial gevolgd: https://learn.sparkfun.com/tutorials/connecting-arduino-to-processing. Met de tutorial laat je de Arduino door een programma te uploaden om de zoveel tijd een zin naar de computer sturen. In processing kun je vervolgens de juiste poort uitlezen en de data die de Arduino opstuurt opvangen en weergeven. Daarna heb ik het proces omgedraaid door processing informatie te laten versturen naar de Arduino. Aan de hand van een voorbeeld uit de tutorial kon ik een lampje laten knipperen op de Arduino als ik op het scherm klikte. Deze manier van werken is nuttig voor ons concept omdat we de gebruiker zo de muis kunnen in laten stellen of aan de hand van data van de muis meldingen kunnen weergeven op het scherm. Ook kunnen we data van het scherm combineren met data van een toetsenbord of camera. 
 
+## 16 maart - Reflectie - Ontwerpen en prototypen
+
+Tijdens de ontwerples heb ik voorgesteld aan het team om in Rotterdam een goedkope computermuis te gaan kopen. In de Prototypingles zouden we die muis uit elkaar kunnen halen en kijken hoe de elektronica werkt die daar in aanwezig is. Janine en Charlotte zijn daarom naar de winkel gegaan terwijl Renate en ik ons bezig hielden met het verbeteren van ons concept volgens de opdracht. Eerst hebben we volgens de ladder of enchantment elementen toegevoegd aan ons concept. 
+
+1. Augmentation – De muis verzamelt data over het gebruik.
+1. Personalization – De muis herkent de gebruiker.
+1. Socialization – De muis kan communiceren met muizen van andere gebruikers en zo gebruikers in contact brengen.
+1. Gamification – Gebruikers kunnen punten verzamelen met het op tijd houden van pauzes.
+1. Storyfication – De muis krijgt een hoesje in de vorm van een karakter met een eigen persoonlijkheid
+
+Daarna hebben we ook pivots bedacht voor de muis, zoals het toevoegen van een automatische puntenslijper of het beperken tot het maken en verkopen van hoesjes. Na de ontwerples kwamen Janine en Charlotte terug met twee muizen die allebei twee euro hadden gekost. Helaas hadden we geen schroevendraaier om de muis open de schroeven, maar daarvoor ben ik in de loods op zoek gegaan naar een werkplaats waar we er één konden lenen. Zo bleek de locatie toch nog van pas te voor ons concept. Nadat de muis open was zagen we dat er niet heel veel elektronica in zat. In totaal bestond de elektronica uit een printplaat met drie drukknoppen (links, rechts en midden), een draaiwiel (scrollen), een led en een optische sensor. Met de docent hebben we de elektronica besproken en nagedacht over de mogelijkheid om de muis aan te sluiten op de Arduino of om die na te bouwen. 
+
 ## 16 maart - Testen
 
 ### Lab Rapport
@@ -374,3 +386,9 @@ Mensen kunnen makkelijk zien waar iemand naartoe kijkt. Computers hebben daar on
 In abstractie kunnen mensen menselijke interactie herkennen. Onze Theory of Mind is zover ontwikkeld dat we dat overal willen zien. Zonder Theory of mind kun je een verhaal minder goed begrijpen omdat je je niet inleeft in de personages. 
 
 https://www.ted.com/talks/pamela_meyer_how_to_spot_a_liar?language=nl
+
+# Week 6 
+
+## 23 maart - Reflectie
+
+Thuis ben ik nog een keer zelfstandig op zoek gegaan naar mogelijkheden om de muis aan te sluiten op de Arduino. Zo kwam ik er achter dat er eigenlijk twee verschillende muizen zijn. Één type muis werkt met usb via het HID prototocol, en een tweede type werkt via een analoogachtige kabel via het ps/2 protocol. Om een muis op de Arduino aan te sluiten moet die echter van het tweede type zijn, omdat je dan de verschillende draden in de kabel op de juiste plek op de Arduino kunt aansluiten. Helaas zijn onze muizen van het eerste type en kunnen we die dus niet zomaar aansluiten op de Arduino. Daarom heb ik aan mijn team twee verschillende opties voorgesteld. Voor minder dan 10 euro kunnen we alsnog een ps/2 muis kopen die we wel kunnen aansluiten op de Arduino. Een tweede alternatief is dat we de elektronica uit de muis en de Arduino gescheiden houden, en deze allebei via een processing script laten samenwerken. In de laatste prototypingles heb ik namelijk zelf een processing script laten communiceren met de Arduino. Daarbij was het mogelijk om data van de arduino naar de computer te sturen en data van de computer naar de arduino. Uit eerdere ervaring weet ik dat het ook mogelijk is om het gebruik van een normale muis bij te houden in een processing script. Als we dus een script schrijven dat data van de muis kan verzamelen en met de arduino kan communiceren hoeven we die niet direct aan elkaar te koppelen. Die tweede optie lijkt mij persoonlijk de beste optie omdat we dan geen extra geld hoeven uit te geven en omdat die technisch het minst moeilijk lijkt. 
