@@ -256,12 +256,6 @@ https://www.bma-ergonomics.com/axiasmartactive/
 
 Deze slimme bureaustoel kan verbonden worden met je smartphone. Daardoor kan je via een app de data inzien die je bureaustoel verzamelt en op basis daarvan gezondheidsadviezen krijgen. Als je te lang op je bureaustoel zit zal die bovendien gaan trillen zodat je weer even actief kunt bewegen. Op deze manier kun je RSI en klachten die daarmee gepaard gaan goed voorkomen.
 
-### Voorbij het Vacuum
-
-**Elke student extrapoleert één product naar ten minste twee versies in de toekomst. Welke eigenschappen moet je nu aan je eigen concept veranderen? **
-
-**Welk nieuws moet je in de gaten gaan houden?**
-
 ## 1 maart - Prototypen
 
 ### Sensor, open u!
@@ -282,7 +276,7 @@ De sensor heeft stroom aansluiting nodig (5V) en een ground aansluiting op de ar
 
 **wat is een alternatief, als je het niet aan de praat krijgt?**
 
-Het kan zijn dat de sensor kapot is, dan kun je een nieuwe kopen want ze zijn niet heel duur. Je kunt ook je experiment aanpassen en iets anders meten. 
+Het kan zijn dat de sensor kapot is, dan kun je een nieuwe kopen want ze zijn niet heel duur. Je kunt ook je experiment aanpassen en iets anders meten met een andere sensor. 
 
 ## 1 maart - Reflectie - Ontwerpen en prototypen
 
@@ -340,16 +334,19 @@ Ik zou nu graag meer willen ontdekken over welke beloningen het beste werken bij
 
 ## 2 maart - Analyse 
 
-Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
+**Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?**
+
 Als CMDer is het belangrijk om meer te weten over de functies van “menselijke communicatie” omdat je de interactie ontwerpt tussen mens en machine. Communicatie is hierbij van wezenlijk belang. Als een mens goed kan communiceren met een machine, dat wil zeggen dat de mens de informatie die de machine verschaft kan interpreteren en dat de mens de machine kan aansturen, dan heb je een goede interactie ontworpen. Andere vakgebieden waarbij communicatie belangrijk is zijn bijvoorbeeld marketing, advertising, psychologie en filosofie. 
 
-Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
+**Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?**
+
 Als twee personen met elkaar communiceren moeten ze de informatie die ze uitwisselen coderen en decoderen. Coderen is het omzetten van informatie in een signaal, en decoderen het omzetten van een signaal in informatie. 
 
-Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
+**Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?**
+
 Ruis is alles wat een signaal kan verstoren nadat het is gecodeerd en voordat het is gedecodeerd. Als CMDer is het belangrijk om te weten welke ruis het signaal kan verstoren zodat je weet hoe je die ruis kunt verkleinen en het signaal kunt versterken. Een voorbeeld is het gebruik van taal. Als je simpele taal gebruikt is dat voor een gebruiker makkelijker te ontvangen dan wanneer je moeilijke taal gebruikt. 
 
-Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+**Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.**
 
 “Sensory. The sensory gap is the gap between the object in the world and the information in a (computational) description derived from a recording of that scene. 
 Semantic. The semantic gap is the lack of coincidence between the information that one can extract from the visual data and the interpretation that the same data has for a user in a given situation.”
@@ -411,6 +408,24 @@ Mijn methode heeft me geholpen bij het beantwoorden van mijn onderzoeksvraag. Di
 De methode kan makkelijk verbeterd worden door het blokkeren van omgevingsgeluid en door het duidelijker maken van de af te lezen codes. Het onderzoek heeft bij mij geleid tot de vraag hoe lang mensen een code onthouden. Dit kan ik testen door personen een aantal keer dezelfde klikcode op de muis te laten klikken, met daartussen verschillende tussenpozen. 
 
 ## 16 maart - Analyse
+
+**Waarom is het van belang om kennis te hebben over ToM?**
+
+Theory of mind is empathie, en empathie is een eindkwalificatie op onze CMD opleiding. Behalve dat je dus als CMD-er empathisch moet kunnen ontwerpen is empathie ook belangrijk om je in te leven in wat gebruikers denken en hoe je ze dan kunt helpen met jouw producten.
+
+**Welke methoden ken je waarmee je op ToM kunt testen bij kinderen en jongvolwassenen?**
+
+Met het Sally en Anne experiment kun je bij kinderen testen of ze zich kunnen inleven in anderen. Tijdens het experiment wordt een knikker verplaatst, maar een van de spelers heeft dat niet door. Als het kind kan aanwijzen waar de speler de knikker zal zoeken beschikt het kind over Theory of Mind
+
+**Wat wordt verstaan onder Gaze; reflecteer waarom juist kijkrichting van groot belang is bij mensen maar niet bij Chimps?**
+
+Gaze is het fixeren van je blik op een bepaalde plek. Kijkrichting is voor mensen belangrijk omdat het een grote rol speelt bij het overbrengen van emoties. Als ik naar beneden kijk voel ik me bedroefd, maar als ik met mijn ogen rol vind ik iets irritant. Als chimpansees je kijkrichting volgen controleren ze of je naar iets interessants kijkt, zoals eten. Emoties lezen ze daar niet aan af. 
+
+(Call J, Hare BA, Tomasello M. 2014 Jan 5. Chimpanzee gaze following in an object-choice task. [Onderzoek] http://www.ncbi.nlm.nih.gov/pubmed/24399273)
+
+**Als ToM een biologisch fenomeen is dat je kunt meten in hoeverre kun je dan spreken van zoiets als sociale intelligentie. Als ToM niet volledig ontwikkeld is in dieren kunnen ze dan bijvoorbeeld Sociaal intelligent zijn?**
+
+Honden en dolfijnen zijn voorbeelden van sociale wezens. Ze leven in groepen, communiceren met elkaar en helpen elkaar. Natuurlijk hebben deze dieren dus een bepaalde mate van sociale intelligentie. Mensen hebben meer sociale intelligentie, maar bij mensen verschilt het niveau van sociale intelligentie onderling ook, bijvoorbeeld door stoornissen.
 
 ### Aantekeningen
 
