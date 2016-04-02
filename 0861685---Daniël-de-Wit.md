@@ -1,6 +1,6 @@
 # Week 1
 
-## 9 oktober - Ontwerpen
+## 9 februari- Ontwerpen
 
 ### Problematische overgangen
 
@@ -49,7 +49,7 @@
 20. Wat zou je bereid zijn om te doen voor het voorkomen van RSI?
 21. Hoeveel geld wil je uitgeven aan het voorkomen van RSI?
 
-## 9 oktober -  Prototypen
+## 9 februari -  Prototypen
 
 ### welke waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?
 
@@ -59,11 +59,11 @@
 1. Nieuwsgierigheid
 1. Blijdschap
 
-## 9 oktober - Reflectie 
+## 9 februari - Reflectie 
 
 Voor mijn groep heb ik een github repository aangemaakt. Door het maken van de opdrachten zijn we er achter gekomen dat we willen ontwerpen voor het verlagen van het risico op RSI. Bij het prototypen hebben we een Q-Edison gekregen. Ik had voor de les al gekeken bij één van mijn medestudenten die er ‘s ochtends mee gewerkt had. Zo wist ik dat de Q-Edison geprogrammeerd kon worden met een streepjescode. In de les heb ik met mijn groep ook nog geprobeerd om de Q-Edison te programmeren met behulp van de software. Dat lukte echter niet goed en zo zijn we de hele middag geprobeerd om de Q-Edison iets anders te laten doen. Aan het einde van de les bleek dat mijn laptop niet overweg kon met de kabel van de Q-Edison, en dat de kabel bij iemand anders niet goed aangesloten was. Uiteindelijk waren we dus niet heel veel opgeschoten maar wisten we inmiddels wel hoe we de Q-Edison konden programmeren en wat we er mee konden. Door het maken van de opdrachten had ik ook al het idee gekregen dat een Q-Edison net als een mens kan waarnemen en daar op reageren.
 
-## 10 oktober - analyse - Toepasselijkheid van menselijke maat op drones
+## 10 februari - analyse - Toepasselijkheid van menselijke maat op drones
 
 ### Aspecten waarin de menselijke maat _niet_ van toepassing is op drones
 
@@ -85,7 +85,7 @@ Voor mijn groep heb ik een github repository aangemaakt. Door het maken van de o
 
 Gewaarwording is het gebruiken van je zintuigen of als een machine input registreert en meet met sensoren. Perceptie is als je een betekenis geeft aan de input die je registreert, bijvoorbeeld als je mensen ziet en ze herkent als je ouders en daar vertrouwen bij voelt. Een machine kan dit niet. 
 
-## 10 oktober - Reflectie 
+## 10 februari- Reflectie 
 
 Bij het testen hebben we experimenten gedaan waaruit moest blijken hoe nauwkeurig de lijnsensor van de Q-Edison was. Daarvoor hadden we een video bekeken die liet zien wat een gecontroleerd experiment is. Doordat ik op mijn stage een a/b test heb gedaan en daar veel over heb gelezen waren experimenten voor mij niet helemaal nieuw. Ook wist ik al wat variabelen zijn en wat je daarmee kan doordat ik al veel geprogrammeerd heb. Het was wel interessant om te zien dat er eigenlijk drie verschillende variabelen zijn. Onafhankelijke variabelen stel je zelf in, en meestal heb je er maar één zodat je het verschil ziet als je die variabele veranderd in de test. Afhankelijke variabelen worden beïnvloed door de onafhankelijke variabelen en bepalen het resultaat van je test. Alle andere andere variabelen zijn gecontroleerde variabelen, die hou je constant zodat ze de resultaten van je test niet beïnvloeden. 
 
@@ -95,35 +95,39 @@ Thuis heb ik nog een keer gekeken naar de Q-Edison en geprobeerd om deze te prog
 
 # Week 2
 
-## 16 oktober - Ontwerpen - Probleem opdelen
+## 16 februari - Ontwerpen
 
-### Stroomdiagram begin-doel situatie
+### Probleem opdelen
+
+**Stroomdiagram begin-doel situatie**
 
 Beginituatie: De bureaustoel staat te laag of te hoog voor een juiste houding achter het bureau en het beeldscherm. Daardoor is het risico op RSI hoog > Gevolg: Een alarm klinkt, een licht gaat branden, er verschijnt een melding op het beeldscherm of de bureaustoel gaat trillen. > Oplossing: De persoon op de bureaustoel versteld zelf de bureaustoel of de bureaustoel wordt automatisch aangepast. > Doelsituatie: De bureaustoel staat op precies de juiste hoogte voor een ideale werkhouding. Het risico op RSI is laag.
 
-### Beschrijving aanname 
+**Beschrijving aanname **
 
 Mijn aanname is dat een testpersoon door het ontvangen van hoorbare of visuele feedback de hoogte van een bureaustoel optimaal kan instellen. 
 
-### Beschrijving testopstelling
+**Beschrijving testopstelling**
 
 Een sensor op het beelscherm meet op welke hoogte die staat. Een andere sensor meet op welke hoogte de ogen van de testpersoon zich bevinden. Als er te veel hoogteverschil is wordt er hoorbare - of visuele feedback gegeven. Als het hoogteverschil ideaal is voor een juiste werkhouding is er geen feedback. 
 
-## 16 oktober - Prototypen - Testontwerp
+### Testontwerp
 
-### Variabelen
+**Variabelen**
 
 * Hoogte van het beeldscherm > Gecontroleerde variabele
 * Hoogte van de ogen van de testpersoon > Onafhankelijke variabele
 * Verschil tussen hoogte van het beeldscherm en de hoogte van de ogen van de testpersoon > Afhankelijke variabele
 
-### Manieren waarop dit uit de hand kan lopen
+**Manieren waarop dit uit de hand kan lopen**
 
 * Er is geen bureaustoel en beeldscherm aanwezig
 * De aanwezige bureaustoel past niet bij het aanwezige bureau
 * De testpersoon wil niet meewerken
 
-## Arduino vs. Q Edison 
+## 16 februari - Prototypen 
+
+### Arduino vs. Q Edison 
 
 <https://github.com/daan93/ubipsych-beslissers-team4/issues/6>
 
@@ -169,15 +173,52 @@ https://github.com/daan93/ubipsych-beslissers-team4/issues/7
    * Wide dynamic range
    * kunnen we gebruiken om te meten hoeveel iemand beweegt tijdens het werken
 
-## 16 oktober - Reflectie - Ontwerpen en prototypen
+## 16 februari - Reflectie - Ontwerpen en prototypen
 
 In de ontwerples hebben we testen bedacht voor ons onderwerp met RSI. Zelf wilde ik meten of een persoon op de juiste hoogte voor beeldscherm zit, en daarvoor ben ik op zoek gegaan naar een sensor die hoogte kan meten. Ik heb daarvoor een sensor gevonden die luchtdruk en temperatuur kan meten, en voorbeelden waarbij op basis van deze gegevens de hoogte van de sensor berekend wordt. In de les heb ik meteen de sensor besteld met een elektronica doos erbij. In de prototyping les hebben we vervolgens met de groep nog meer sensors opgezocht die van pas zouden kunnen komen bij ons onderwerp. 
 
-## 17 oktober - Reflectie - Testen en analyseren
+## 17 februari - Testen
+
+Ik heb gekozen voor de LoRa workshop. Dit lijkt mij de workshop waarbij je het meest gaat programmeren en daar wil ik graag meer mee doen in de toekomst. Bovendien wil ik kijken of we deze draadloze verbinding kunnen gebruiken voor ons muis concept. 
+
+## 17 februari - Analyse 
+
+**Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?**
+
+Als ontwerper is het belangrijk om dat te weten zodat je ontwerpen kunt maken die mensen begrijpen en waar ze ook iets mee kunnen. 
+
+**Is er een analogie met User Interface Design?**
+
+Mensen beschikken over cognitie en machines beschikken in bepaalde mate ook over cognitie. Om mens en machine samen te laten werken is er een user interface nodig die de cognitie van beide partijen samen laat komen. Als ontwerper moet je hier rekening mee houden.
+
+**Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in belangrijkheid m.b.t. CMD? B.v.Hoe verhoudt cognitie zich tot zoiets als Product Design.**
+
+1. Sociale vaardigheden
+1. Taalvaardigheden
+1. Herkennen
+1. Waarnemen
+1. Onthouden
+1. Zintuigelijke functies
+
+Bij product design is het belangrijk dat een product inspeelt op de zintuigen van mensen en dat mensen herkennen wat ze ermee kunnen doen. Dat is allemaal cognitief.
+
+**Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?**
+
+Een mentaal model is een schematische weergave van het denkproces van mensen, de verwachtingen die zij hebben van hoe een product zal werken in de echte wereld. Een conceptueel model is een schematische weergave van de werkelijkheid, hoe een product in de echte wereld zal werken. Als CMD-er is het belangrijk om het mentale model van de gebruiker en het conceptueel model van je product op elkaar af te stemmen. Alleen dan zullen mensen gemakkelijk met je producten kunnen werken.
+
+**Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien). Geldt een dergelijk probleem ook voor onze cognitieve functies?**
+
+Ja, denk aan selectieve waarneming. Mensen letten vaak maar op één ding, als er iets ontzettends opvallends voorbij komt maar mensen zijn op dat moment bezig met een andere taak dan zien ze dat opvallende vaak niet. 
+
+**Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?**
+
+Ja, de tekeningen van M.C. Escher zijn een goed voorbeeld. Wij mensen zien graag patronen en perspectief, en Escher speelt daar graag mee. Ook andere illusies waarbij een tekening tegelijk een eend of een konijn is zijn goede voorbeelden.
+
+## 17 februari - Reflectie - Testen en analyseren
 
 In de testles zijn we met de groep vooral bezig geweest met het uittekenen van een testruimte. Omdat een groot deel van de lestijd in beslag werd genomen door de introductie van een ander vak hadden we daar niet veel tijd voor. Ook hebben we een video bekeken over betrouwbaarheid, validiteit en onbevooroordeeeldheid van onderzoeken. 
 
-Bij de analyse hebben we weer les gehad over gewaarwording en perceptie, met daarbij het begrip cognitie. Ik heb deze begrippen later nog opgezocht en kwam erachter dat er veel overlap in deze begrippen zit. Zo is perceptie eigenlijk een ander woord voor waarnemen, maar is het iets breder dan gewaarwording omdat je bij perceptie ook informatie interpreteert, selecteert en organiseert. Gewaarwording en perceptie vallen vervolgens ook onder cognitie, maar daarbij wordt ook het geheugen betrokken omdat bepaalde dingen zijn aangeleerd. Deze relatie tussen de begrippen vond ik in de les niet heel duidelijk. Ook probeerde de docent aan te tonen dat lateraal denken niet bestaat met behulp van een breintest.Helaas was de breintest niet heel betrouwbaar en vond ik zijn redenatie daardoor niet heel erg overtuigend. Wel had ik eerder al onderzoek gedaan naar lateraal denken waardoor ik al wist dat het idee dat de linker hersenhelft logisch is en de rechter hersenhelft creatief is door marketingspecialisten bedacht is en nooit echt bewezen is. Maar ook wist ik al dat als er één rechter hersenhelft uitvalt functionaliteit kan overgenomen door de andere hersenhelft. Ik had namelijk al gelezen over iemand met een herseninfarct waarbij een hersenhelft uitschakelde en daardoor het begrip van haar eigen ik kwijt was, maar na veel tijd kreeg ze dat begrip weer terug. Wel vond ik het interessant dat de docent vertelde dat met behulp van een magnetisch veld een hersenhelft tijdelijk uitgeschakeld kan worden, en dat je daardoor kunt ervaren hoe het is om met één hersenhelft te denken. Tijdens de les heb ik aantekeningen gemaakt.
+Bij de analyse hebben we weer les gehad over gewaarwording en perceptie, met daarbij het begrip cognitie. Ik heb deze begrippen later nog opgezocht en kwam erachter dat er veel overlap in deze begrippen zit. Zo is perceptie eigenlijk een ander woord voor waarnemen, maar is het iets breder dan gewaarwording omdat je bij perceptie ook informatie interpreteert, selecteert en organiseert. Gewaarwording en perceptie vallen vervolgens ook onder cognitie, maar daarbij wordt ook het geheugen betrokken omdat bepaalde dingen zijn aangeleerd. Deze relatie tussen de begrippen vond ik in de les niet heel duidelijk. Ook probeerde de docent aan te tonen dat lateraal denken niet bestaat met behulp van een breintest. Helaas was de breintest niet heel betrouwbaar en vond ik zijn redenatie daardoor niet heel erg overtuigend. Wel had ik eerder al onderzoek gedaan naar lateraal denken waardoor ik al wist dat het idee dat de linker hersenhelft logisch is en de rechter hersenhelft creatief is door marketingspecialisten bedacht is en nooit echt bewezen is. Maar ook wist ik al dat als er één rechter hersenhelft uitvalt functionaliteit kan overgenomen door de andere hersenhelft. Ik had namelijk al gelezen over iemand met een herseninfarct waarbij een hersenhelft uitschakelde en daardoor het begrip van haar eigen ik kwijt was, maar na veel tijd kreeg ze dat begrip weer terug. Wel vond ik het interessant dat de docent vertelde dat met behulp van een magnetisch veld een hersenhelft tijdelijk uitgeschakeld kan worden, en dat je daardoor kunt ervaren hoe het is om met één hersenhelft te denken. Tijdens de les heb ik aantekeningen gemaakt.
 
 waarnemen = registreren met zintuigen 
 perceptie = onderscheiden van waargenomen informatie tijdens lopen kun je ongelijkheid in ondergrond waarnemen 
@@ -189,7 +230,7 @@ rechts of linkshandig is een keuze beïnvloed door cultuur je hersenenhelften re
 
 # Vakantie
 
-## 20 oktober
+## 20 februari 
 
 De doos met elektronica en de sensor die ik besteld had waren snel bezorgd en vandaag ben ik er mee aan de slag gegaan. Ik heb heb met een knop een lamp laten branden, en een replica van een inbraaksysteem gemaakt waarbij er een alarm afgaat als het circuit onderbroken worden. De volgende stap voor mij is om de Arduino aan te sluiten op het circuit. Ik heb wel al met de arduino geëxperimenteerd maar kon alleen nog maar het ledlampje dat er standaard op gemonteerd was laten branden. Nu wil ik graag ook mijn sensor en de andere elektronica kunnen besturen met de arduino. 
 
@@ -197,11 +238,11 @@ De doos met elektronica en de sensor die ik besteld had waren snel bezorgd en va
 
 Ik heb een tutorial gevolgd over de BMP 180 sensor die ik besteld had. Na het downloaden van de libraries en het aansluiten van de sensor op de arduino kon ik in de monitor op mijn laptop de waarden van de sensor uitlezen. Zo kon ik zien wat de luchtdruk was, de temperatuur en de hoogte. Helaas varieerde de hoogte nog wel veel zonder dat ik de sensor verplaatste. Daarom wil ik een script schrijven wat met een gemiddelde de grootste variaties compenseert. 
 
-## 27 oktober
+## 27 februari 
 
 Ik heb nog twee tutorials gevolgd om met de arduino een led en een pieper aan te sturen. Daarna heb ik mijn BMP 180 sensor en een pieper samen aangesloten op de arduino. Ik heb een script geschreven waarbij de arduino de gemiddelde hoogtewaardes uitrekent binnen een bepaalde tijd, en een pieptoon laat horen als de gemiddelde hoogte veranderd. Ik heb gevarieerd met het aantal metingen, de hoogte van het verschil en de hoogte van de sensor. Helaas was de sensor niet nauwkeurig genoeg om echte verschillen te meten. Vaak ging de pieptoon af als de sensor niet verplaatst was, of hij ging niet af als de sensor wel verplaatst werden. Ik kan de sensor dus niet gebruiken om kleine hoogteverschillen te meten, maar misschien kan ik er een andere toepassing bedenken voor de luchtdruk, temperatuur, of iets minder nauwkeurige hoogteverschillen. 
 
-## 29 oktober
+## 29 februari
 
 10 punten uit 100 things every designer needs to know about people gelezen. 
 
