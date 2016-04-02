@@ -530,6 +530,73 @@ TOM stories
 ... Meer in powerpoint.
 
 
+int signal=A0;
+int value=0;
+int redPin=10;
+int greenPin=11;
+int bluePin=12;
+int rood = 0;
+unsigned long interval=10000; // the time we need to wait
+unsigned long previousMillis=0; // millis() returns an unsigned long.
+ 
+bool ledState = false; // state variable for the LED
+
+void setup()
+{
+  Serial.begin(9600);          // opens serial port, sets data rate to 9600 bps
+  pinMode(signal,INPUT);
+  pinMode(redPin, OUTPUT);
+  pinMode(greenPin, OUTPUT);
+  pinMode(bluePin, OUTPUT);  
+  digitalWrite(redPin, ledState);
+  digitalWrite(greenPin, ledState);
+  digitalWrite(bluePin, ledState);
+}
+void loop()
+{
+  delay(500);
+  value=analogRead(signal);
+  Serial.println(value);
+  delay(500);
+
+//Conditions for different colors
+
+  if (value>1020)
+  {
+    Serial.println("Green");
+      setColor(0, 255, 0);  // green
+  }
+   else if (value<= 1020 && value >1010)
+  {
+    setColor(255,0,0);  // blue
+    Serial.println("Blue");
+  }
+
+  //if (value<= 1020 && value >1010) voor 1 minuut
+  // Serial.println("Red");
+  // SetColor(255,0,0);
+}
+
+//if (value<= 1020 && value >1010) voor bijvoorbeeld 1 minuut
+  Serial.println("Red");
+  
+
+void setColor(int red, int green, int blue)
+{
+  #ifdef COMMON_ANODE
+    red = 255 - red;
+    green = 255 - green;
+    blue = 255 - blue;
+  #endif
+  analogWrite(redPin, red);
+  analogWrite(greenPin, green);
+  analogWrite(bluePin, blue);  
+}
+
+
+
+
+
 
 
 
