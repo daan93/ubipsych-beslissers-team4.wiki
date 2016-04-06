@@ -93,7 +93,7 @@ Welcome op de ubipsych beslissers team 4 wiki! Op deze pagina vind je de resulta
 
 # Prototype
 
-## verken testen met Q Edison
+## Werken testen met Q Edison
 
 **Q-EDISON**
 
