@@ -324,9 +324,11 @@ https://github.com/daan93/ubipsych-beslissers-team4/issues/10
 
 ![](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/IMG_20160217_123846.jpg?raw=true)
 
-Wij hebben in onze experimenten dojo iets persoonlijks van onszelf wat ons rustig maakt. Die spullen staan in de kast. Aan de muur hangen inspirationele posters. In de hoek staat een whiteboard waarop gebrainstormd kan worden met post-its. Er staat muziek op en er is een tafel met spelletjes. Er staat zelfs een sofa om de testpersonen op hun gemak te laten voelen. 
+Wij hebben in onze experimenten iets persoonlijks van onszelf wat ons rustig maakt. Die spullen staan in de kast. Aan de muur hangen inspirationele posters. In de hoek staat een whiteboard waarop gebrainstormd kan worden met post-its. Er staat muziek op en er is een tafel met spelletjes. Er staat zelfs een sofa om de testpersonen op hun gemak te laten voelen. 
 
 ![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12742633_10205818566599632_3976800967710978573_n.jpg?raw=true)
+
+![](https://ubipsych-beslissers-team4/12734155_10205818566639633_1326824351096227341_n.jpg?raw=true)
 
 
 ## Analyse
