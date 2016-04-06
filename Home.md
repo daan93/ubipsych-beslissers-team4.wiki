@@ -327,8 +327,7 @@ Wij hebben in onze experimenten iets persoonlijks van onszelf wat ons rustig maa
 
 ![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12742633_10205818566599632_3976800967710978573_n.jpg?raw=true)
 
-![](https://github.com/daan93/ubipsych-beslissers-team4/12734155_10205818566639633_1326824351096227341_n.jpg?raw=true)
-
+![](ubipsych-beslissers-team4/12734155_10205818566639633_1326824351096227341_n.jpg)
 
 ## Analyse
 
