@@ -1,3 +1,7 @@
+## Week 1
+
+## Ontwerp
+
 # 20 Problematische overgangen
 
 1. op tijd zijn - te laat komen 
@@ -20,8 +24,6 @@
 18. gratis reizen - betalen om te kunnen reizen
 19. dronken  - nuchter
 20. digitaal werken - niet digitaal werken
-
-
 
 
 # 20 Vragen aan de doelgroep
@@ -47,13 +49,18 @@
 19. hoe ben je er achter gekomen dat je RSI had?
 20. Wat kan je allemaal niet meer doen door RSI?
 
+## Prototype 
+
 # Verken testen met Q Edison
 
 Welke 5 waarneembare gedragingen kan ik bij mijn doelgroep opwekken met de Q Edison?
 - Blijdschap 
 - Irritatie
 - Nieuwsgierigheid
+- Verbazing
+- Teleurstelling
 
+## Test
 
 # Gecontroleerd Experiment
 
@@ -83,7 +90,7 @@ Experiment:
 4. Verzamelen en analyseren van date
 5. Conclusie 
 
-# Testen
+Onze test: 
 
 Onze hypothese Zodra de lijn waarop de Q-edison rijdt, minder dan 5mm dik is stopt de Q-edison met het volgen van de lijn.
 
@@ -91,6 +98,8 @@ De test Het onderzoek kunt u vinden via deze link: https://youtu.be/5b6s1294ZMM
 
 De verzamelde data Uit de test is gebleken dat de Q-edison stopt bij een lijn van zo'n 5mm dik.
 
+
+## Analyse
 
 # Toepasselijkheid van menselijke maat op drones
 
@@ -108,6 +117,7 @@ beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones:
 - Sensorische input kan nagemaakt worden 
 - Gedrag
 - Motoriek
+
 
 # Week 2
 
