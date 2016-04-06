@@ -173,9 +173,31 @@ Deze microfoon heeft een stem herkenning. Deze kunnen wij gebruiken om onze eind
 
 5 webcam : Webcam - USB SEN-11957 15,95 dollar. Deze kunnen wij gebruiken om vast te stellen of de testpersoon in goeie houding zit 
 
-! een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom !
 
-! Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt !
+Wat zijn de verschillen tussen de Q Edison en de Arduino?
+
+- Bij de arduino kan je meer sensoren gebruiken dan bij de edison.
+- De mate van programmeren is anders. Arduino maakt gebruik van INO code en de edison maakt gebruik van een speciaal     programma.
+- De edison is gelijk mobiel en bij de Arduino moet je de elementen nog in het paneel zetten.
+- De arduino is zeer goed uit te breiden naar je eigen wensen, terwijl dit niet geldt voor de edison.
+- De edison werkt standaard met een batterij, terwijl dit voor de arduino niet geldt, maar wel mogelijk is.
+
+Wat zijn de overeenkomsten tussen de Q Edison en de Arduino?
+
+- Beiden zijn met de computer aan te sturen.
+- Beiden zijn geschikt voor testen en experimenteren.
+- Beiden maken gebruik van een micro-controller.
+- Keuze Arduino of Q Edison
+
+In welke situatie kies je voor een Q Edison, in welke voor een Arduino-gebaseerde oplossing?
+
+De edison willen we gebruiken (voor zover dat mogelijk is) voor snelle testen waar je snel resultaat van wilt zien. De arduino zou meer gebruikt voor meer uitgebreide testen, waar je factoren makkelijker kan combineren.
+
+Wij denken dat wij de volgende sensoren zullen kopen:
+
+- hartslag meter
+- temperatuur meter
+- flex en vibratie sensor
 
 # Analyse
 
