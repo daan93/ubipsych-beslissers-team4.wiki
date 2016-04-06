@@ -91,6 +91,8 @@ Welcome op de ubipsych beslissers team 4 wiki! Op deze pagina vind je de resulta
 1. Ken je anderen met RSI en hoe gaan die ermee om?
 1. Hoeveel geld wil je uitgeven aan het voorkomen van RSI?
 
+# Prototype
+
 ## verken testen met Q Edison
 
 **Q-EDISON**
