@@ -329,6 +329,12 @@ Wij hebben in onze experimenten iets persoonlijks van onszelf wat ons rustig maa
 
 ![](ubipsych-beslissers-team4/12734155_10205818566639633_1326824351096227341_n.jpg)
 
+![](ubipsych-beslissers-team4/12717833_10205818566799637_8978253769725880661_n.jpg)
+
+![](ubipsych-beslissers-team4/12688376_10205818566719635_8839305808842121625_n.jpg)
+
+
+
 ## Analyse
 
 ### PERCEPTIE versus COGNITIE
@@ -336,6 +342,12 @@ Wij hebben in onze experimenten iets persoonlijks van onszelf wat ons rustig maa
 Human centered design en semiotiek is allebei makkelijk te begrijpen door mensen, omdat het gericht is op mensen of omdat het aangeleerd is. Human centered design is gericht op de mens en wat die makkelijk begrijpt. Semiotiek gaat over symbolen waar mensen gezamenlijk een betekenis van hebben afgesproken. Cognitief handelen in relatie tot human centered design is vaak reflectief-semiotisch van aard, omdat betekenissen van tekens zijn aangeleerd en daardoor zijn de symbolen door mensen te begrijpen.
 
 Het AFORDANCE principe houdt in dat het ontwerp van een object visuele aanwijzingen bevat waardoor het meteen duidelijk is hoe het object gebruikt kan worden. Human Centered design maakt hier gebruik van en semiotiek kan gebruikt worden bij deze visuele aanwijzingen. 
+
+![](ubipsych-beslissers-team4/12715554_10205818566839638_1368260070119254674_n.jpg)
+
+![](ubipsych-beslissers-team4/12713925_10207447390878389_14686538_n.jpg)
+
+![](ubipsych-beslissers-team4/12596349_10207447404958741_2112885615_n.jpg)
 
 # Week 3
 
@@ -412,6 +424,10 @@ Hypothese C
 [Hypothese C video #2](https://youtu.be/oPn7RYnW1Lc)
 
 [Hypothese C video #3](https://youtu.be/YzPVoB3tG-k)
+
+# Analyse 
+
+!!!???
 
 # Week 5
 
