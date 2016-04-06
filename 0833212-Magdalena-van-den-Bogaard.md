@@ -118,6 +118,13 @@ beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones:
 - Gedrag
 - Motoriek
 
+Het verschil tussen perceptie en gewaarwording
+
+gewaarwording : meten
+perceptie: waarnemen/verwerken
+
+Gewaarwording gebeurd als er informatie wordt geregistreerd. Bij een mens gebeurd dat door middel van zintuigen en bij een machine door sensoren. Bij Perceptie wordt er betekenis gegeven aan de geregistreerde informatie. Dat kan een drone niet. Die kan wel een object registreren maar het niet verder plaatsen, drone kan niet zien dat een object heel zacht is of prikt als je het aanraakt.
+
 
 # Week 2
 
@@ -128,8 +135,6 @@ beschrijf aspecten waarin de menselijke maat wel van toepassing is op drones:
 Studenten zitten tijdens/voor school vaak achter een computer. Ook voor eigen gebruik wordt er vaak gebruik gemaakt van een computer of een laptop. De sociale media speelt ook een grote rol. De meeste studenten gebruiken deze via hun telefoon, laptop of computer. Tijdens deze situaties denkt de student vaak niet na over hoe deze achter een laptop/computer zit en staat deze niet stil bij het feit dat het niet goed is te lang achter elkaar achter een laptop/computer te zitten. Deze studenten lopen een vergroot risico op RSI.
 
 Doelsituatie Wij willen dat het risico op RSI verlaagd wordt.
-
-
 
 1. onderzoek of een persoon in een verkeerde houding zit/werkt
 2. aan de hand van iemand zijn houding kan je aflezen of die correct werkt
@@ -147,6 +152,9 @@ Een licht signaal is beter dan en geluid signaal om aan te geven dat de persoon 
 
 Ik heb een testpersoon nodig die een waarschuwing krijgt als die in een verkeerde houding zit. Ik moet testen wat de proefpersoon fijner vindt als een waarschuwing ; een licht signaal of een geluid signaal. Aan de hand van de ervaring van de testpersoon weet ik of ik gelijk heb of niet.
 
+! per student: een diagram om van A naar B te komen !
+
+# Prototype
 
 **5 sensoren**
 
@@ -158,7 +166,6 @@ Deze kunnen wij gebruiken om de temperatuur in de ruimte te meten omdat die invl
 Deze microfoon heeft een stem herkenning. Deze kunnen wij gebruiken om onze eind product persoonlijk te maken aan de hand van een stem. 
 
 
-
 3 hartslag ; Pulse Sensor 24,95 dollar SEN-11574. Biometrics , Deze kunnen wij gebruiken om de hartslag te meten van de testpersoon. Aan de hand van de hartslag kan onze product zich aanpassen.
 
 
@@ -166,7 +173,38 @@ Deze microfoon heeft een stem herkenning. Deze kunnen wij gebruiken om onze eind
 
 5 webcam : Webcam - USB SEN-11957 15,95 dollar. Deze kunnen wij gebruiken om vast te stellen of de testpersoon in goeie houding zit 
 
-# Ontwerp week 3 - Voorbij het vacuum 
+! een korte beschouwing van wanneer jij voor een Arduino zou kiezen en waarom !
+
+! Wat zijn de overeenkomsten en verschillen tussen de Q Edison en de Arduino? Elke student beschrijft één verschil of overeenkomt !
+
+# Analyse
+
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+
+Waarom is het van belang om te weten over welke cognitieve functies mensen beschikken?
+Is er een analogie met User Interface Design?
+Welke cognitieve functies kun je benoemen? Kun je een rangorde aanbrengen in
+belangrijkheid m.b.t. CMD? B.v.
+Hoe verhoudt cognitie zicht tot zoiets als Product Design.
+Kun je het verschil uitleggen tussen een Mentaal model en Conceptueel Model in relatie tot CMD?
+Perceptie legt een FILTER over onze waarneming (niet alles wat waar te nemen valt kunnen we ook daadwerkelijk voelen/horen/zien).
+Geldt een dergelijk probleem ook voor onze cognitieve functies?
+Ken je multimedia uitingen die zijn gebaseerd op inzichten die direct voortvloeien uit kennis van COGNITIEVE functies van de MENS?
+
+# Test
+
+Schijf je zelf in voor een RDM MakerSpace Workshop, gebruik daarvoor de in de testruimte aanwezige inschrijflijst; reflecteer in je persoonlijk lab-journaal op het waarom van deze keuze en welke verwachting je daarbij hebt.
+
+
+## Week 3
+
+# test
+
+!labjournaal experiment!
+
+# Ontwerp
+
+Voorbij het vacuum 
 
 onze concept zou goed samen kunnen werken met Mother. Het is een soort “moeder” die alles in de gaten houdt onder andere:
 ⁃	hoe je slaapt
@@ -179,3 +217,16 @@ onze concept zou goed samen kunnen werken met Mother. Het is een soort “moeder
 ⁃	of je je tanden goed poetst 
 
 Bij ons concept draait het natuurlijk ook om in de gaten houden van de houding en corrigeren ervan. Dat zou prima samen werken met Mother. 
+
+# Analyse 
+
+Reflecteer op de volgende vragen in je persoonlijke Labjournaal:
+
+Waarom is het van belang om kennis te hebben over de functies van “menselijke” communicatie? Welke vakgebieden houden zich bezig met communicatie?
+Wat wordt verstaan onder het zender-ontvanger model & het signaal-ruis verhouding?
+Waarom is het concept RUIS van groot praktisch nut voor CMDers? Kun je voorbeelden noemen?
+Ben je instaat om de begrippen “Sensory Gap” en “Semantic Gap” te koppelen aan de “communicatieve aspecten” van moderne MULTIMEDIA.
+
+# Prototype
+
+! Sensor laten werken + verslag !
