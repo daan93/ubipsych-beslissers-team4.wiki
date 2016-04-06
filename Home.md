@@ -349,6 +349,8 @@ Het AFORDANCE principe houdt in dat het ontwerp van een object visuele aanwijzin
 
 ![](ubipsych-beslissers-team4/12596349_10207447404958741_2112885615_n.jpg)
 
+![](ubipsych-beslissers-team4/12596349_10207447404958741_2112885615_n.jpg)
+
 # Week 3
 
 ## Ontwerpen
