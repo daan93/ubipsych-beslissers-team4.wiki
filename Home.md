@@ -171,18 +171,28 @@ Experiment:
 5. Conclusie 
 
 ## Testen
-Onze hypothese
+Onze hypothese: 
 Zodra de lijn waarop de Q-edison rijdt, minder dan 5mm dik stopt de Q-edison dan met het volgen van de lijn? 
 
-De test
+De test #1
 Het onderzoek kunt u vinden via deze link: https://youtu.be/5b6s1294ZMM
     
 De verzamelde data
 Uit de test is gebleken dat de Q-edison stopt bij een lijn van zo'n 5mm dik. 
 
+De test #2
 
-_______________
-Video 2: https://youtu.be/IcPEIPawB40
+Onze vraag:
+
+Kan Q Edison robot ook lichtkleurige lijnen volgen? Wij dachten dat het wel kon behalve de aller lichtste lijn (gele lijn)
+
+link video : https://youtu.be/IcPEIPawB40
+
+De verzamelde data
+Uit de test ik gebleken dat de Q Edison geen lichtkleurige lijnen kan volgen.
+
+
+# Analyse 
 
 ## Toepasselijkheid van menselijke maat op drones
 
