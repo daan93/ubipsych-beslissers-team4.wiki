@@ -453,7 +453,7 @@ Thuis ben ik nog een keer zelfstandig op zoek gegaan naar mogelijkheden om de mu
 
 ## 29 maart - Reflectie
 
-Vandaag heb ik met het team overlegd wat er nog moet gaan gebeuren voor ons concept. Ik heb aan het team voorgesteld om de muis en de arduino via processing aan elkaar te koppelen. Dit vonden mijn teamgenoten een goed idee omdat ik dit zou kunnen uitvoeren. Ook kreeg ik de taak om een gebruiker met behulp van een klikcode zich aan te laten melden bij de muis. Dit heb ik gecombineerd met processing, door een script te schrijven waarbij na het juist uitvoeren van een klikcode er een lampje gaat branden op de Arduino. Dit script kan gebruikt worden om de muis op slot te zetten of daarvan af te halen. Ook kan het script gebruikt worden om de muis en de Arduino op nog meer manieren samen te laten werken.
+Vandaag heb ik met het team overlegd wat er nog moet gaan gebeuren voor ons concept. Ik heb aan het team voorgesteld om de muis en de arduino via processing aan elkaar te koppelen. Dit vonden mijn teamgenoten een goed idee omdat ik dit zelf zou kunnen uitvoeren. Ook kreeg ik de taak om een gebruiker met behulp van een klikcode zich aan te laten melden bij de muis. Dit heb ik gecombineerd met processing, door een script te schrijven waarbij na het juist uitvoeren van een klikcode er een lampje gaat branden op de Arduino. Dit script kan gebruikt worden om de muis op slot te zetten of daarvan af te halen. Ook kan het script gebruikt worden om de muis en de Arduino op nog meer manieren samen te laten werken.
 
 * https://github.com/daan93/ubipsych-beslissers-team4/blob/master/clickcode.ino
 * https://github.com/daan93/ubipsych-beslissers-team4/blob/master/clickcode.pde
@@ -462,3 +462,42 @@ Vandaag heb ik met het team overlegd wat er nog moet gaan gebeuren voor ons conc
 ## 30 maart - Workshop LoRa
 
 Toen ik voor de workshop LoRa koos ging ik er vanuit dat deze techniek gebruikt kon worden voor een draadloze muis. Vandaag kwam ik er tijdens de presentatie in de workshop achter dat dit niet kan. LoRa is een techniek waarbij slechts om de zoveel tijd data verzonden en ontvangen kan worden. Bij een muis is het belangrijk dat er constant data verzonden wordt. Ik kon de workshop dus niet gebruiken voor het verbeteren van onze muis. Tijdens de workshop heb ik er wel voor gekozen om de aanwezige elektronica zelf uit te proberen, terwijl anderen op dat moment de workshop al verlieten. Zelf wilde ik weten hoe de techniek werkte om die misschien toe te kunnen passen in andere concepten. Tijdens de workshop heb ik samen met twee anderen een apparaat in elkaar gezet met een Arduino board, een sensor, en de LoRa zender/ontvanger. Ook heb ik de benodigde software geïnstalleerd om Arduino programma's te schrijven voor LoRa. Helaas was de workshop toen al voorbij en heb ik zelf geen data kunnen versturen, maar alleen gezien hoe anderen dat deden. Uiteindelijk denk ik niet dat ik LoRa snel zal gaan gebruiken in mijn toekomstige projecten. De hardware die aangeschaft moet worden is redelijk duur en de dekking is nog niet overal gegarandeerd. Het enige voordeel van de techniek is dat apparaten weinig energie nodig hebben voor het versturen van data, maar dat brengt als nadeel met zich mee dat er maar weinig data verstuurd kan worden.
+
+# week 8
+
+## 4 april - Voorbereiding expositie
+
+Gisteren in het weekend heb ik een prototype gemaakt waarmee ingelogd kan worden via een klikcode op de muis, en waarbij vervolgens met een rgb-led wordt aangegeven wanneer er een pauze moet worden genomen. Janine had het deel van de code geschreven voor de rgb-led, en ik het deel van de klikcode. Helaas werkte het prototype bij mij wel maar bij Janine nog niet. Vandaag hebben we dit op school samen opgelost. Het bleek dat het nummer van de poort waarmee de arduino met processing communiceerde aangepast moest worden bij Janine. De uiteindelijke code staat op onze github. 
+
+![https://github.com/daan93/ubipsych-beslissers-team4/blob/master/clickcode.pde](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/clickcode.pde)
+![https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_rgb_feedback.ino](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_rgb_feedback.ino)
+
+Nadat dit werkte heb ik voorgesteld om een tweede prototype te maken met verschillende leds. Hierbij zouden er in eerste instantie 3 leds branden, maar als de muis gebruikt werd zou er steeds eentje meer uitgaan tot alle drie de leds uit waren. Wanneer de muis daarna niet gebruikt wordt zouden de leds één voor één weer gaan branden. Ik heb het idee met Janine en Charlotte besproken, en daarna gelijk een prototype gemaakt en een programma gescheven. De code van dit prototype staat ook op onze github.
+
+![https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_feedback_ledstrip.ino](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_feedback_ledstrip.ino)
+
+## 5 april - Expositie
+
+Ik wil onderzoeken of mensen de voorkeur geven aan een kleur of hoeveelheid leds als indicatie wanneer ze te lang doorwerken. Dit wil ik omdat ik gezien heb dat er verschillende mogelijkheden zijn om feedback te geven met leds. Mijn verwachting is dat mensen een voorkeur hebben voor meerdere leds. Dit verwacht ik omdat mensen graag een dat ze krijgen graag willen behalen (Weinschenk, S. 2011. 100 things every designer needs to know about people. p. 116). Het laten branden van meerdere leds kan een doel zijn voor mensen. 
+
+Mijn onafhankelijke waarde is de feedback die een gebruiker krijgt als die te lang doorwerkt. Dit is in de vorm van leds. 
+Ik verander deze onafhankelijke waarde door kleur of hoeveelheid te gebruiken. 
+Mijn afhankelijke waarde is de voorkeur van mensen. Ik meet deze voorkeur door vragen te stellen. Ik herhaal mijn test 6 keer om duidelijkheid te verkrijgen. 
+Mijn gecontroleerde waarde is de tijd dat een testpersoon de muis mag gebruiken voordat aangegeven wordt dat die te lang heeft gewerkt. 
+
+Er zijn geen veiligheidsrisico's in deze test. Voor de test heb ik twee arduino's nodig, twee lichtsensors, een rgb-led, drie rode leds en de bijbehorende elektronica. Ook heb ik twee doosjes nodig van muisformaat om de elektronica in te stopen zodat de gebruiker daar geen last van heeft. 
+
+Tijdens de test moet uitgelegd worden wat de betekenis is van de kleur van de led van de eerste muis en het aantal brandende leds op de tweede leds. 
+
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6756.JPG)
+
+Tijdens de test kregen ik en mijn team de volgende opmerkingen. Een aantal van de gebruikers vertelden dat ze tijdens het werken met de muis niet op lichtjes op de muis letten, of de lichtjes associëren met andere instellingen. Zij wilden graag andere vormen van feedback zoals een melding op het scherm of een tril- of geluidsfunctie in de muis. Ook merkte een gebruiker op dat het concept ook gebruikt kan worden in een gamecontroller of andere invoerapparaten. Daarnaast vroegen twee gebruikers zich af hoe de muis zou werken voor linkshandigen. Alle gebruikers gaven aan dat ze een voorkeur hadden voor een meerdere leds omdat de overgang van genoeg pauze naar niet genoeg pauze geleidelijker gaat. Het verschil tussen kleur of geen kleur vonden ze echter niet groot. 
+
+Ik denk dat mijn resultaten deels betrouwbaar zijn omdat de tijd dat een testpersoon de muis mocht gebruiken verkort is naar 10 seconden. In een betrouwbaardere test zou deze tijd langer zijn, en zou de gebruiker ook een taak moeten uitvoeren tijdens het gebruik van de muis. Mijn data laten zien dat gebruikers een voorkeur hebben voor meerdere leds, maar eigenlijk liever een andere vorm van feedback willen dan licht. Het licht zal namelijk niet altijd opvallen volgens hen. De test heeft mij geholpen bij het oplossen van mijn probleem, maar zorgt eigenlijk ook voor een nieuw probleem. 
+
+Ik voorspelde dat mensen een voorkeur hebben voor meerdere leds. De resultaten ondersteunen dit deels, omdat gebruikers wel een voorkeur hebben voor meerdere leds maar om een andere reden dan ik dacht. De gebruikers wilden graag een geleidelijke overgang in plaats van een doel om naar toe te werken. 
+
+De test heeft mijn probleem opgelost maar heeft ook voor een nieuw probleem gezorgd. Dit komt omdat licht niet de juiste vorm van feedback is, en er een nieuwe vorm van feedback gezocht moet worden. Ook moet gekeken worden of de techniek kan toegepast worden in andere apparaten dan een muis. 
+Een sterk punt in mijn onderzoek was het stellen van vragen. Een zwak punt in het onderzoek was dat het door de ingekorte tijd niet volledig realistisch was. Ik vond het lastig om de juiste vragen te stellen zodat mensen een goed onderscheid konden maken tussen de twee verschillende muizen. Als ik hetzelfde probleem opnieuw zou willen testen zou ik kiezen voor een meer realistische onderzoeksmethode. 
+
+Om te testen welke andere vormen van feedback goed werken zou ik een testopstelling moeten maken met geluids- en trilfuncties. De overgang tussen de indicatie om pauze te nemen moet dan geleidelijk gaan. Ik kan gebruikers daarna opnieuw vragen stellen, maar gebruikers moeten zich wel in een meer realistische situatie bevinden. 
