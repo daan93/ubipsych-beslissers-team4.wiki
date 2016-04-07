@@ -529,11 +529,17 @@ Bij prototype 2 zijn er ook lampjes maar dan 3 ipv 1. Deze lampjes zitten aan de
 In totaal hebben wij 6 personen onze prototypes laten testen. Wij hebben ook daarbij om een feedback gevraagd. 
 Iedereen vond het een interessant en leuk idee en was vooral onder de indruk van de technische kant omdat de arduino's het heel goed deden en elke test kon zonder problemen uitgevoerd worden. De 3 studenten die onze prototypes hebben getest werden gelijk geconfronteerd met kans op RSI en ze vroegen ook om meer informatie over voorkomen van RSI. De meeste voorkeur ging naar prototype 2 omdat die dus geleidelijk aangeeft wanneer er pauze genomen moet worden ipv in een keer te zien krijgen dat er een pauze genomen moet worden. Dat heeft wat meer een rustgevoel. Wat wij als feedback hebben gekregen is dat er eigenlijk bijna niemand echt op de lampjes op de muis let omdat je meer bezig bent met het scherm. Daarbij hebben de studenten aangegeven dat ze het prettiger zouden vinden als er een pop up op de scherm zou verschijnen, een geluid signaal zou zijn of een lichte trilling. Wat wij nog meer als feedback hebben gekregen is dat er ook een oplossing zou moeten zijn voor mensen die geen muis gebruiken maar een muispad. Ook hebben wij helemaal niet nagedacht over linkshandigen. Daar kwamen wij achter bij een docent die linkshandig was, hij kon de lampjes niet zien die bij prototype 2 waren omdat die aan de linker zijkant van de muis waren geplaatst. Een van de docenten gaf aan dat hij heel vaak een pauze vergeet te nemen als die aan het nakijken is en dat die het wel fijn zou vinden als dat hem wel herinnerd zou worden door middel van muziek. Hij luistert altijd spotify tijden na kijken en zou het fijn vinden als de muziek bijv langzaam zachter werd zo dat hij op die manier herinnerd kon worden aan pauze. Dat vonden wij een heel leuk idee. Andere leraar gaf ook aan dat het handig concept zou zijn voor mensen die aan het gamen zijn want dat is pas een bezigheid waarbij de tijd vergeten wordt. Voor in de toekomst zou er dus naast een muis, een gamecontroller ontwikkeld kunnen worden die de gebruiker laat zien hoelang die al bezig is en dat die of moet stoppen of pauze moet nemen. Voor kinderen die gamen zou het ook erg handig zijn.
 
-![](ubipsych-beslissers-team4/IMG_6767.JPG)
-![](ubipsych-beslissers-team4/IMG_6768.JPG)
-![](ubipsych-beslissers-team4/IMG_6769.JPG)
-![](ubipsych-beslissers-team4/IMG_6801.JPG)
-![](ubipsych-beslissers-team4/IMG_6802.JPG)
-![](ubipsych-beslissers-team4/IMG_6803.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6756.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6758.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6759.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6760.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6761.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6763.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6767.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6768.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6769.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6801.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6802.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6803.JPG)
 
 Wij als groep zijn erg tevreden over hoe de expo is verlopen. Wij hebben onze prototypes kunnen testen waardoor wij bepaalde min puntjes hebben ontdekt en wij hebben goed feedback gehad met veel verbeter punten. 
