@@ -512,7 +512,10 @@ Week 8= Week van de expo. Laatste puntjes op de i zetten. Posters printen, proto
 
 # Week 9 - EXPO
 
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12688376_10205818566719635_8839305808842121625_n.jpg?raw=true)
+
 * foto concept*
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/IMG_6761.JPG?raw=true)
 
 Op dinsdag 5 april was het zo ver, de expo. We hebben er allemaal heel hard aan gewerkt om het beste resultaat mogelijk te krijgen. We hebben 2 prototypes gebouwd met behulp van 2 arduino's. Beide apart aangesloten op 2 aparte laptops en beide in een doosje waarbij de lampjes en de sensor er uit staken. Het is idee was om 2 "RSI muizen" te laten testen bij de gebruikers om te kijken welke de voorkeur zal hebben. Prototype 1 was een RSI muis met 1 lampje die elke keer van kleur veranderd. Groen lampje als er niet met de muis wordt gewerkt, blauw lampje als er wel met de muis wordt gewerkt en rood lampje als er te lang met de muis wordt gewerkt en er een pauze genomen moet worden. Ook is deze muis voorzien van een beveiliging. Wij willen graag een persoonlijke muis maken en hebben wij dus verzonnen dat er ingelogd moet worden door middel van een klikcode. Daarbij kan in de toekomst tijd worden ingesteld voor pauze. 
 
