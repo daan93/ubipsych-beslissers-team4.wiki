@@ -512,29 +512,23 @@ Week 8= Week van de expo. Laatste puntjes op de i zetten. Posters printen, proto
 
 # Week 9 - EXPO
 
-
-![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/IMG_6761.JPG?raw=true)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6761.JPG)
 
 Op dinsdag 5 april was het zo ver, de expo. We hebben er allemaal heel hard aan gewerkt om het beste resultaat mogelijk te krijgen. We hebben 2 prototypes gebouwd met behulp van 2 arduino's. Beide apart aangesloten op 2 aparte laptops en beide in een doosje waarbij de lampjes en de sensor er uit staken. Het is idee was om 2 "RSI muizen" te laten testen bij de gebruikers om te kijken welke de voorkeur zal hebben. Prototype 1 was een RSI muis met 1 lampje die elke keer van kleur veranderd. Groen lampje als er niet met de muis wordt gewerkt, blauw lampje als er wel met de muis wordt gewerkt en rood lampje als er te lang met de muis wordt gewerkt en er een pauze genomen moet worden. Ook is deze muis voorzien van een beveiliging. Wij willen graag een persoonlijke muis maken en hebben wij dus verzonnen dat er ingelogd moet worden door middel van een klikcode. Daarbij kan in de toekomst tijd worden ingesteld voor pauze. 
 
-![](ubipsych-beslissers-team4/IMG_6763.JPG)
-![](ubipsych-beslissers-team4/IMG_6758.JPG)
-![](ubipsych-beslissers-team4/IMG_6760.JPG)
-![](ubipsych-beslissers-team4/IMG_6759.JPG)
+
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6763.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6758.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6760.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6759.JPG)
 
 Bij prototype 2 zijn er ook lampjes maar dan 3 ipv 1. Deze lampjes zitten aan de zijkant van de muis ipv in het midden. Led lampjes geven bij deze muis aan dat je pauze moet nemen. Dat gaat geleidelijk, er gaat eerst 1 lampje uit, daarna 2e lampje en als 3e lampje uitgaat betekend dat er een pauze genomen moet worden. De lampjes gaan weer een voor een aan zodra je lang genoeg pauze hebt genomen. 
 
-![](ubipsych-beslissers-team4/IMG_6756.JPG)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6756.JPG)
 
 In totaal hebben wij 6 personen onze prototypes laten testen. Wij hebben ook daarbij om een feedback gevraagd. 
 Iedereen vond het een interessant en leuk idee en was vooral onder de indruk van de technische kant omdat de arduino's het heel goed deden en elke test kon zonder problemen uitgevoerd worden. De 3 studenten die onze prototypes hebben getest werden gelijk geconfronteerd met kans op RSI en ze vroegen ook om meer informatie over voorkomen van RSI. De meeste voorkeur ging naar prototype 2 omdat die dus geleidelijk aangeeft wanneer er pauze genomen moet worden ipv in een keer te zien krijgen dat er een pauze genomen moet worden. Dat heeft wat meer een rustgevoel. Wat wij als feedback hebben gekregen is dat er eigenlijk bijna niemand echt op de lampjes op de muis let omdat je meer bezig bent met het scherm. Daarbij hebben de studenten aangegeven dat ze het prettiger zouden vinden als er een pop up op de scherm zou verschijnen, een geluid signaal zou zijn of een lichte trilling. Wat wij nog meer als feedback hebben gekregen is dat er ook een oplossing zou moeten zijn voor mensen die geen muis gebruiken maar een muispad. Ook hebben wij helemaal niet nagedacht over linkshandigen. Daar kwamen wij achter bij een docent die linkshandig was, hij kon de lampjes niet zien die bij prototype 2 waren omdat die aan de linker zijkant van de muis waren geplaatst. Een van de docenten gaf aan dat hij heel vaak een pauze vergeet te nemen als die aan het nakijken is en dat die het wel fijn zou vinden als dat hem wel herinnerd zou worden door middel van muziek. Hij luistert altijd spotify tijden na kijken en zou het fijn vinden als de muziek bijv langzaam zachter werd zo dat hij op die manier herinnerd kon worden aan pauze. Dat vonden wij een heel leuk idee. Andere leraar gaf ook aan dat het handig concept zou zijn voor mensen die aan het gamen zijn want dat is pas een bezigheid waarbij de tijd vergeten wordt. Voor in de toekomst zou er dus naast een muis, een gamecontroller ontwikkeld kunnen worden die de gebruiker laat zien hoelang die al bezig is en dat die of moet stoppen of pauze moet nemen. Voor kinderen die gamen zou het ook erg handig zijn.
 
-![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6756.JPG)
-![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6758.JPG)
-![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6759.JPG)
-![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6760.JPG)
-![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6761.JPG)
-![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6763.JPG)
 ![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6767.JPG)
 ![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6768.JPG)
 ![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/IMG_6769.JPG)
