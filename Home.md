@@ -327,11 +327,11 @@ Wij hebben in onze experimenten iets persoonlijks van onszelf wat ons rustig maa
 
 ![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12742633_10205818566599632_3976800967710978573_n.jpg?raw=true)
 
-![](ubipsych-beslissers-team4/12734155_10205818566639633_1326824351096227341_n.jpg)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12734155_10205818566639633_1326824351096227341_n.jpg?raw=true)
 
-![](ubipsych-beslissers-team4/12717833_10205818566799637_8978253769725880661_n.jpg)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12717833_10205818566799637_8978253769725880661_n.jpg?raw=true)
 
-![](ubipsych-beslissers-team4/12688376_10205818566719635_8839305808842121625_n.jpg)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12688376_10205818566719635_8839305808842121625_n.jpg?raw=true)
 
 
 
@@ -343,13 +343,13 @@ Human centered design en semiotiek is allebei makkelijk te begrijpen door mensen
 
 Het AFORDANCE principe houdt in dat het ontwerp van een object visuele aanwijzingen bevat waardoor het meteen duidelijk is hoe het object gebruikt kan worden. Human Centered design maakt hier gebruik van en semiotiek kan gebruikt worden bij deze visuele aanwijzingen. 
 
-![](ubipsych-beslissers-team4/12715554_10205818566839638_1368260070119254674_n.jpg)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12715554_10205818566839638_1368260070119254674_n.jpg?raw=true)
 
-![](ubipsych-beslissers-team4/12713925_10207447390878389_14686538_n.jpg)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12713925_10207447390878389_14686538_n.jpg?raw=true)
 
-![](ubipsych-beslissers-team4/12596349_10207447404958741_2112885615_n.jpg)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12596349_10207447404958741_2112885615_n.jpg?raw=true)
 
-![](ubipsych-beslissers-team4/12596349_10207447404958741_2112885615_n.jpg)
+![](https://raw.githubusercontent.com/daan93/ubipsych-beslissers-team4/master/12596349_10207447404958741_2112885615_n.jpg?raw=true)
 
 # Week 3
 
