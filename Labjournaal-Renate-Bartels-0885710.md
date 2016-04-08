@@ -175,7 +175,18 @@ Firmata is te downloaden via de Arduino website.
 **Les 8- 16 maart 2016 Testen en analyseren**
 Baby's zijn gevoelig voor emoties.
 Ze verwachten blije stemmen bij een blij gezicht en verdrietige stemmen bij een verdrietig gezicht.
-Baby;s scannen 7 weken na de geboorte gezichten op overgangen en ogen.
+Baby's scannen 7 weken na de geboorte gezichten op overgangen en ogen.
+
+**Expo**
+
+_Dinsdag 5 april_
+Vandaag op dinsdag 5 april is de expo.
+Voor deze expo hebben wij twee prototypes gemaakt en twee posters.
+Een poster over de toekomst van ons concept en een poster over hoe ons concept nu is.
+De poster over de toekomst van ons concept heb ik gemaakt.
+Tijdens het maken van deze poster heb ik veel contact gehad met Charlotte, omdat zei de poster zou maken over hoe ons concept nu is. We hebben zoveel contact gehad, omdat we er zeker van wilde zijn dat onze posters een samenhangend verhaal zouden vormen. Ik had de poster als eerst af en heb deze gelijk naar Charlotte gemaild.
+Omdat ik nog niet tevreden was over mijn poster heb ik in de les van Design this Charlotte en Janine om feedback gevraagd. Janine en Charlotte gaven als feedback: dat er veel tekst op de poster stond en dat deze nog een beetje kaal was. Ik heb dit opgelost door tekst weg te halen en een achtergrond van een bureaublad toe te voegen.
+
 
 **Gekeken filmpjes:**
 https://www.youtube.com/watch?v=9GP6M2sf_hg
