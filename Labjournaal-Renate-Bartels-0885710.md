@@ -221,6 +221,7 @@ De laatste docent gaf ons de feedback dat ons concept bijvoorbeeld ook handig zo
 **Reflectie:** Als we nog een keer een prototype zouden maken dan zouden we voortaan beter moeten nakijken over punten zoals. Dat mensen misschien wel een linkshandig zouden kunnen zijn. Als we hier beter over hadden nagedacht dan zouden we erachter zijn gekomen dat voor linkshandigen de lampjes van de muis niet zichtbaar zijn.
 
 Foto's van de expo
+
 <img src="https://designbyrenate.files.wordpress.com/2016/04/img_2888.jpg" height="300px" width="300px" alt="Test met Glenn.">
 
 <img src="https://designbyrenate.files.wordpress.com/2016/04/img_2899.jpg" height="300px" width="300px" alt="Test ruimte.">
