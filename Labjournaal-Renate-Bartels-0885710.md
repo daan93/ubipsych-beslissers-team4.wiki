@@ -181,12 +181,30 @@ Baby's scannen 7 weken na de geboorte gezichten op overgangen en ogen.
 
 _Dinsdag 5 april_
 Vandaag op dinsdag 5 april is de expo.
+
+**Voorafgaand**
 Voor deze expo hebben wij twee prototypes gemaakt en twee posters.
 Een poster over de toekomst van ons concept en een poster over hoe ons concept nu is.
 De poster over de toekomst van ons concept heb ik gemaakt.
 Tijdens het maken van deze poster heb ik veel contact gehad met Charlotte, omdat zei de poster zou maken over hoe ons concept nu is. We hebben zoveel contact gehad, omdat we er zeker van wilde zijn dat onze posters een samenhangend verhaal zouden vormen. Ik had de poster als eerst af en heb deze gelijk naar Charlotte gemaild.
 Omdat ik nog niet tevreden was over mijn poster heb ik in de les van Design this Charlotte en Janine om feedback gevraagd. Janine en Charlotte gaven als feedback: dat er veel tekst op de poster stond en dat deze nog een beetje kaal was. Ik heb dit opgelost door tekst weg te halen en een achtergrond van een bureaublad toe te voegen.
 
+**Tijdens de expo**
+Tijdens de expo hebben wij onze 2 prototypes getest. 
+Beide prototypes waren gemaakt met een arduino en zaten in een wit doosje bij het prototype staken de lampjes en de sensor er uit het prototype.
+
+**Prototype 1** 
+Is een RSI muis met 1 lampje die in drie kleuren veranderd. 
+-Een blauw lampje als er met de muis wordt gewerkt.
+-Een groen lampje als er niet met de muis wordt gewerkt.
+-Een rood lampje als er te lang met de muis wordt gewerkt en er een pauze genomen moet worden. 
+Verder is de muis voorzien van een beveiliging doormiddel van het inloggen met een klikcode. 
+Deze klik code is een persoonlijke code die bestaat uit verschillende linkse en rechtse klikken op de muis.
+In de toekomst kan 
+
+**Prototype 2**
+Tijdens het testen wilde wij kijken welk prototype de voorkeur zou hebben bij onze testpersonen.
+2 omdat die dus geleidelijk aangeeft wanneer er pauze genomen moet worden ipv in een keer te zien 
 
 **Gekeken filmpjes:**
 https://www.youtube.com/watch?v=9GP6M2sf_hg
