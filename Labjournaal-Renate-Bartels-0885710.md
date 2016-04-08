@@ -180,7 +180,7 @@ Baby's scannen 7 weken na de geboorte gezichten op overgangen en ogen.
 **Expo**
 
 _Dinsdag 5 april_
-Vandaag op dinsdag 5 april is de expo.
+
 
 **Voorafgaand**
 Voor deze expo hebben wij twee prototypes gemaakt en twee posters.
@@ -200,11 +200,25 @@ Is een RSI muis met 1 lampje die in drie kleuren veranderd.
 -Een rood lampje als er te lang met de muis wordt gewerkt en er een pauze genomen moet worden. 
 Verder is de muis voorzien van een beveiliging doormiddel van het inloggen met een klikcode. 
 Deze klik code is een persoonlijke code die bestaat uit verschillende linkse en rechtse klikken op de muis.
-In de toekomst kan 
+In de toekomst kan er een tijd in gesteld worden voor een pauze.
 
 **Prototype 2**
-Tijdens het testen wilde wij kijken welk prototype de voorkeur zou hebben bij onze testpersonen.
-2 omdat die dus geleidelijk aangeeft wanneer er pauze genomen moet worden ipv in een keer te zien 
+Prototype 2 geeft geleidelijk aan wanneer er pauze genomen moet worden.
+Dit prototype geeft dit aan door drie lampjes die geleidelijk aan uit gaan. 
+Als de lampjes uit zijn dan werkt de muis ook niet meer.
+
+**Feedback:**
+Nadat we het prototype met 6 mensen hadden getest was de feedback die wij kregen: dat de meeste gebruikers prototype 2 het fijnst vonden.
+Ze vonden dit omdat hierbij de lampjes geleidelijk uit gaan ipv in een keer.
+Verder hebben wij als feedback gekregen dat veel studenten niet op de lampjes letten en liever een pop up op het scherm zouden krijgen.
+Verder kregen we als feedback van een docent dat hij linkshandig was en daardoor de lampjes niet kon zien.
+Dit was iets waar wij niet over hadden nagedacht. 
+Verder vertelde een docent dat hij vaak vergat pauze te nemen bij het nakijken.
+Hij gaf ons de input dat hij vaak Spotify luistert tijdens het nakijken en hij het bijvoorbeeld fijn zou vinden als de muis aan Spotify te koppelen zou zijn.
+Hij zou het dan bijvoorbeeld fijn vinden als bij Spotify de muziek die hij afspeelt steeds zachter werd.
+De laatste docent gaf ons de feedback dat ons concept bijvoorbeeld ook handig zou kunnen zijn voor mensen die graag gamen. Hij vertelde ons dat het voor die mensen handig zou kunnen zijn om te weten hoe lang ze al bezig zijn.
+
+**Reflectie:** Als we nog een keer een prototype zouden maken dan zouden we voortaan beter moeten nakijken over punten zoals. Dat mensen misschien wel een linkshandig zouden kunnen zijn. Als we hier beter over hadden nagedacht dan zouden we erachter zijn gekomen dat voor linkshandigen de lampjes van de muis niet zichtbaar zijn.
 
 **Gekeken filmpjes:**
 https://www.youtube.com/watch?v=9GP6M2sf_hg
