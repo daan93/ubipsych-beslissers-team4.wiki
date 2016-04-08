@@ -469,12 +469,13 @@ Toen ik voor de workshop LoRa koos ging ik er vanuit dat deze techniek gebruikt 
 
 Gisteren in het weekend heb ik een prototype gemaakt waarmee ingelogd kan worden via een klikcode op de muis, en waarbij vervolgens met een rgb-led wordt aangegeven wanneer er een pauze moet worden genomen. Janine had het deel van de code geschreven voor de rgb-led, en ik het deel van de klikcode. Helaas werkte het prototype bij mij wel maar bij Janine nog niet. Vandaag hebben we dit op school samen opgelost. Het bleek dat het nummer van de poort waarmee de arduino met processing communiceerde aangepast moest worden bij Janine. De uiteindelijke code staat op onze github. 
 
-![https://github.com/daan93/ubipsych-beslissers-team4/blob/master/clickcode.pde](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/clickcode.pde)
-![https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_rgb_feedback.ino](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_rgb_feedback.ino)
+[https://github.com/daan93/ubipsych-beslissers-team4/blob/master/clickcode.pde](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/clickcode.pde)
+[https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_rgb_feedback.ino](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_rgb_feedback.ino)
 
 Nadat dit werkte heb ik voorgesteld om een tweede prototype te maken met verschillende leds. Hierbij zouden er in eerste instantie 3 leds branden, maar als de muis gebruikt werd zou er steeds eentje meer uitgaan tot alle drie de leds uit waren. Wanneer de muis daarna niet gebruikt wordt zouden de leds één voor één weer gaan branden. Ik heb het idee met Janine en Charlotte besproken, en daarna gelijk een prototype gemaakt en een programma gescheven. De code van dit prototype staat ook op onze github.
 
-![https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_feedback_ledstrip.ino](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_feedback_ledstrip.ino)
+[https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_feedback_ledstrip.ino](https://github.com/daan93/ubipsych-beslissers-team4/blob/master/muis_feedback_ledstrip.ino)
+
 
 ## 5 april - Expositie
 
