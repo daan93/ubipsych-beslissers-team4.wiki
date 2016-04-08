@@ -222,7 +222,7 @@ De laatste docent gaf ons de feedback dat ons concept bijvoorbeeld ook handig zo
 
 <img src="https://designbyrenate.files.wordpress.com/2016/04/img_2888.jpg" height="300px" width="300px" alt="Test met Glenn.">
 
-<img src="https://designbyrenate.files.wordpress.com/2016/04/img_2888.jpg" height="300px" width="300px" alt="Test ruimte.">
+<img src="https://designbyrenate.files.wordpress.com/2016/04/img_2899.jpg" height="300px" width="300px" alt="Test ruimte.">
 
 
 **Gekeken filmpjes:**
