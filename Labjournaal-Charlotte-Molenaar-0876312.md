@@ -91,13 +91,13 @@ We zijn de hele tijd bezig geweest om te kijken wat we met de muizen en ons prot
 Deze dag was ik door ziekte helaas afwezig. Het leek me echter wel zeer interessant om aan de gang te gaan voor het prototype voor de expo, maar helaas, dat was niet het geval. Ik had graag aanwezig geweest om dit vak af te sluiten, maar dat ging niet.
 
 # Workshop 3D-printen
-Deze workshop wilde ik al aan het begin van de module gaan volgen nadat er was aangegeven dat we een workshop moesten gaan volgen. Ik had helemaal in mijn hoofd dat de workshop twee uur zou gaan duren en dat we in die tijd ook nog mogelijkheden zouden krijgen om zelf iets te gaan printen. Helaas was dit niet het geval. De workshop stond vooral in het teken van het instellen van de printers en niet hoe je er zelf mee aan de slag zou kunnen gaan. We kregen we de mogelijkheid om zelf iets te ontwerpen en daarna te gaan kijken of dit 3D-print vriendelijk was. 
+Deze workshop wilde ik al aan het begin van de module gaan volgen nadat er was aangegeven dat we een workshop moesten gaan volgen. Ik had helemaal in mijn hoofd dat de workshop twee uur zou gaan duren en dat we in die tijd ook nog mogelijkheden zouden krijgen om zelf iets te gaan printen. Helaas was dit niet het geval. De workshop stond vooral in het teken van het instellen van de printers en niet hoe je er zelf mee aan de slag zou kunnen gaan. We kregen we de mogelijkheid om zelf iets in TinkerCad te ontwerpen en daarna te gaan kijken of dit 3D-print vriendelijk was. 
 
 Ik had bij de workshop echt het idee dat alles even snel-snel moest en dat er niet echt veel aandacht was voor waarom we eigenlijk allemaal (verwacht ik) voor die workshop hadden gekozen: het 3D-printen zelf.
 
 Er werd me wel duidelijk hoe lang het kost om iets simpels te prototypen door middel van een 3D-printer en welke soorten printers er allemaal zijn. Als ik aan een 3D-printer denk dan denk ik aan een printer die een voorwerp maakt van plastic en die er dan vervolgens uren over doet om het daadwerkelijk te printen. De tijd viel me dan wel mee, je kan iets simpels printen in ongeveer een half uur, als we de vrouw van de workshop konden geloven.
 
-Ik had me eigenlijk echt heel erg verheugd op het feit dat ik mogelijk iets zou kunnen 3D-printen, maar helaas. Dat was niet het geval. Dat was in mijn ogen wel een domper, maar ik weet nu wel ietsje meer over 3D-printen, dat is dan wel weer positief.
+Ik had me eigenlijk echt heel erg verheugd op het feit dat ik mogelijk iets zou kunnen 3D-printen, maar helaas. Dat was niet het geval. Dat was in mijn ogen wel een domper, maar ik weet nu wel ietsje meer over 3D-printen, dat is dan wel weer positief. Verder heb ik wel echt het idee dat deze workshop mosterd na de maaltijd was. De workshop vond pas helemaal aan het eind van de module plaats en toen hadden wij als team al lang een idee over hoe wij ons prototype eruit wilden laten zien. De 3D-workshop voelde dus compleet overbodig en ook omdat we zelf amper bezig waren met het 3D-printen zelf, en vooral alleen maar moesten luisteren ben ik niet gemotiveerd geraakt om snel te gaan prototypen met de 3D-printer. Ik heb wel interesse in 3D-printen, maar doordat ik nu alle beperkingen van het 3D-printen gehoord heb ben ik juist minder geïnteresseerd geraakt in het 3D-printen. Jammer!
 
 # EXPO
 ## Voorbereiding op de expositie
@@ -128,6 +128,8 @@ Algemene feedback op de prototypes:
 -	We hebben niet getest of alles zou werken voor linkshandigen, dit hadden we wel moeten doen. We zijn vooral uitgegaan van rechtshandigen en hebben de linkshandigen eigenlijk niet behandeld. Dit zou voortaan anders moeten.
 -	Je kunt dit principe ook gebruiken op andere computerbesturingen dan alleen een muis. Je kunt bijvoorbeeld ook met jullie ideeën gaan spelen op bijvoorbeeld gamecontrollers. Er ligt een wereld voor je klaar.
 -	Handig dat jullie twee prototypes hadden dan kon je ze echt met elkaar vergelijken en daar waardevolle data uit halen.
+
+![](http://i64.tinypic.com/2eav340.jpg)
 
 ## Reflectie en de toekomst:
 Ik denk dat we goed bezig zijn geweest door twee prototypes te maken. We kregen direct meer sturing als het gaat om hoe we het concept aan zouden kunnen passen. Er zaten verschillende raakvlakken tussen de commentaren van onze testpersonen wat ervoor zorgde dat we een duidelijker beeld kregen wat mensen wel en niet vinden werken. Wij moesten nog wel enkele functionaliteiten voor de toekomstige muis vertellen bij het testen omdat we die nog niet werkend konden krijgen voor de expo. Denk hierbij aan het laten opwarmen en afkoelen van de muis als beloning of het laten blokkeren van de muis. Wij kregen hier eigenlijk meer positieve feedback op aangezien dat een andere manier van feedback verstrekken was dan slechts wat lampjes. 
