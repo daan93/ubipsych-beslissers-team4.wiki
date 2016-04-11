@@ -6,7 +6,7 @@ Met mijn groepje zijn wij de dag begonnen met ontwerpen en prototypen.
 We zijn begonnen met het bedenken van problematische overgangen, hiervan heb ik er 20 bedacht.
 Tijdens het bedenken van de problematische overgangen merkte we dat iedereen een ander werktempo heeft. Zo was ik al heel snel klaar met de opdracht terwijl anderen hier een hele tijd mee bezig waren. Dit heeft als resultaat dat ons team soms erg lang op elkaar moest wachten en we hierdoor opdrachten niet goed konden bespreken. We hebben toen besloten om de opdracht op te delen en een tijdslimiet in te stellen voor de onderdelen. We hebben toen gezamenlijk afgesproken dat de personen die nog niet klaar zijn met het onderdeel dit thuis afmaken. Het resultaat hiervan is dat we meer tijd hebben om de opdrachten te bespreken en we productiever zijn in de lessen.
 Na het ontwerpen begonnen we aan het onderdeel prototypen.
-Voor het onderdeel pro typen kreeg ik ik voor het eerst te maken met de Q Edison.
+Voor het onderdeel prototypen kreeg ik ik voor het eerst te maken met de Q Edison.
 Ik vond het werken met de Q Edison erg lastig, omdat ik er nooit van had gehoord.
 Door de vragen te beantwoorden kreeg ik een beeld van wat een Q Edison is en wat hij kan.
 Het meest lastige aan de Q Edison vond ik het programmeren ervan.
@@ -17,7 +17,14 @@ Ik vond dit erg lastig, omdat ik niet wist welke knopjes ik moest indrukken voor
 Omdat dit te lang duurde ben ik op You tube naar een tutorial gaan zoeken. De tutorial die ik vond staat op You tube https://www.youtube.com/watch?v=9GP6M2sf_hg. 
 Deze tutorial heeft mij erg geholpen bij het programmeren en hierdoor kan ik de Q Edison vanaf nu zelf programmeren. 
 
-
+**Reflectie:**
+Omdat ik niet snapte hoe een Q-edison werkte ben ik gaan zoeken naar geschikte tutorials.
+Ik heb hiervoor een geschikte tutorial gevonden:https://www.youtube.com/watch?v=9GP6M2sf_hg
+Deze tutorial was erg duidelijk en leerde mij om zelfstandig om te gaan met de Q-edison.
+Wat ik verder heb geleerd in deze les is dat niet iedereen hetzelfde werktempo heeft.
+Hierdoor kan het handig zijn om een tijdslimiet voor een onderdeel in te stellen. 
+Het tijdslimiet zorgt ervoor dat teamgenoten gemakkelijker knopen doorhakken maar ook dat we elkaar niet ophouden. Dit is iets wat ik in de toekomst voor mijzelf ook wil doen als ik huiswerk maak.
+Ik wil een tijdslimiet voor vakken instellen zodat ik mezelf dwing om niet te lang te blijven hangen op bepaalde punten en sneller beslissingen leer nemen. 
 
 **Les 2- 10 februari 2016 Testen en analyseren**
 
@@ -25,12 +32,20 @@ Bij deze les moesten we een gecontroleerd experiment met de Q Edison uitvoeren.
 Ik vond dit erg lastig, omdat ik nog maar net kennis had gemaakt met de Q Edison en omdat ik nog niet goed wist wat een gecontroleerd experiment was.
 Met ons groepje zijn we toen gaan brainstormen om ideeën op te doen voor een gecontroleerd experiment.
 We besloten om te kijken of de Q Edison ook licht kleurige lijnen kan volgen.
-Dit experiment is een gecontroleerd experiment, omdat de lichtval, de ondergrond en de stiften altijd hetzelfde zijn. De uitslag van het onderzoek was dat de Q Edison geen licht kleurige lijnen kan volgen.
+Dit experiment is een gecontroleerd experiment, omdat de lichtval, de ondergrond en de stiften altijd hetzelfde zijn. De uitslag van het onderzoek was dat de Q Edison geen lichtkleurige lijnen kan volgen.
 Na het experiment gingen we in de middag verder met analyseren.
 Tijdens deze les hebben we het over de menselijke maat gehad en hebben we geleerd wat perceptie en gewaarwording is. 
 We hebben geleerd dat perceptie zintuigelijke waarnemingen zijn en dat gewaarwording het registeren van deze informatie is.
 Ook heb ik geleerd dat perceptie wordt ingevuld door geheugen en emotie. 
 Iemand die bijvoorbeeld een brand heeft meegemaakt kan anders reageren dan een persoon die dit niet heeft meegemaakt.
+
+**Reflectie:**
+Wat ik erg lastig vond bij het doen van het gecontroleerd experiment was het bedenken van het experiment.
+In eerste instantie was ieder voor zich een experiment aan het bedenken en waren we niet samen aan het brainstormen. Hierdoor had iedereen andere gedachte van het experiment en konden we in eerste instantie geen besluit nemen over het experiment. Achteraf gezien had ik eigenlijk iedereen moeten betrekken bij het proces en hadden we samen moeten gaan brainstormen zodat we als team tot een concept zouden komen en niet uit individuele concepten/ experimenten moesten gaan kiezen. 
+Nadat we gebrainstormd hadden en een experiment hadden uitgekozen zijn we gaan bekijken hoe een gecontroleerd experiment precies in elkaar zit. Ik vond het moeilijk om op te schrijven wat er gecontroleerd was aan ons experiment, omdat ik er goed over na moest denken wat er allemaal hetzelfde was en wat niet bij ons experiment.
+Omdat dit in eerste instantie niet goed wilde lukken heb ik mijn teamgenoten om hulp gevraagd.
+Achteraf bleek dat er op You tube filmpjes stonden over experimenten alleen had ik deze niet gezien, omdat ik de opdracht niet goed gelezen had.
+
 
 **Les 3- 16 februari 2016 Ontwerpen en prototypen**
 
