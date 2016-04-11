@@ -142,18 +142,6 @@ https://youtu.be/WpcMU8t2EPo
 https://youtu.be/oPn7RYnW1Lc
 https://youtu.be/YzPVoB3tG-k
 
-**Reflectie:** 
-Als ik terug kijk op het testen dan hadden we dat heel anders aan moeten pakken.
-Onze eerste test was erg chaotisch en zowel de testpersoon als wij wisten niet goed wat we moesten doen.
-De oorzaak hiervan was dat we de taken wel hadden verdeeld maar de inhoud hiervan niet goed besproken hadden.
-Ook hadden we niet besproken hoe we onze test aan de testpersoon zouden introduceren.
-We hebben de testpersoon meteen aan het werk gezet zonder uit te leggen waarom hij iets deed en wat er ging gebeuren.
-Zoals je in het filmpje ziet krijgt de testpersoon op een gegeven moment een straf alleen ervaart deze persoon dit niet als een straf maar als een irritant geluid, omdat we niet aan de testpersoon hadden uitgelegd dat het geluid zou stoppen als hij zijn hand van de muis zou halen.
-Daarnaast werd de herrinering in eerste instantie niet gegeven, omdat het niet duidelijk was dat de herrinering voor de straf gegeven zou worden.
-Als ik erop terug krijg zou het waarschijnlijk beter zijn gegaan als we hadden besproken wat de taken precies inhielden en hadden we de test uit moeten proberen.
-Als we de test hadden uitgeprobeerd dan waren we er voor de officiële test al achtergekomen dat we de taken niet goed genoeg hadden besproken.
-Als ik de volgende keer een test moet uitvoeren dan ga ik de test eerst uitproberen.
-
 **Analyseren**
 
 zender kan een ontvanger worden en andersom.
@@ -180,11 +168,23 @@ sociale interactie
 Emotionele uitdrukkingen
 Identiteit
 
+**Reflectie:** 
+Als ik terug kijk op het testen dan hadden we dat heel anders aan moeten pakken.
+Onze eerste test was erg chaotisch en zowel de testpersoon als wij wisten niet goed wat we moesten doen.
+De oorzaak hiervan was dat we de taken wel hadden verdeeld maar de inhoud hiervan niet goed besproken hadden.
+Ook hadden we niet besproken hoe we onze test aan de testpersoon zouden introduceren.
+We hebben de testpersoon meteen aan het werk gezet zonder uit te leggen waarom hij iets deed en wat er ging gebeuren.
+Zoals je in het filmpje ziet krijgt de testpersoon op een gegeven moment een straf alleen ervaart deze persoon dit niet als een straf maar als een irritant geluid, omdat we niet aan de testpersoon hadden uitgelegd dat het geluid zou stoppen als hij zijn hand van de muis zou halen.
+Daarnaast werd de herrinering in eerste instantie niet gegeven, omdat het niet duidelijk was dat de herrinering voor de straf gegeven zou worden.
+Als ik erop terug krijg zou het waarschijnlijk beter zijn gegaan als we hadden besproken wat de taken precies inhielden en hadden we de test uit moeten proberen.
+Als we de test hadden uitgeprobeerd dan waren we er voor de officiële test al achtergekomen dat we de taken niet goed genoeg hadden besproken.
+Als ik de volgende keer een test moet uitvoeren dan ga ik de test eerst uitproberen.
+
 **Les 7 - 15 maart ontwerpen en prototypen**
 In de les ontwerpen hebben we eerst de opdrachten gemaakt en daarna hebben we gezamenlijk besloten om 2 muizen te kopen. Van deze muizen willen we ons eindproduct maken voor onze doelgroep mensen met RSI klachten.
 In de les prototypen hebben we een muis uit elkaar gehaald en deze hebben we samen met Mio en Eric bekeken.
 In de muis hebben we: een printplaat, twee drukknopjes een laser en een lampje herkent.
-Mio vertelde dat een printplaat bestaat uit lijnen (bij Arduino zijn dit de wires) en soldeerpunten die de lijnen verbinden bestaat.
+Mio vertelde dat een printplaat bestaat uit lijnen (bij Arduino zijn dit de wires) en soldeer punten die de lijnen verbinden bestaat.
 Omdat het mij gaaf lijkt om zelf een printplaat te maken en omdat ik beter wil snappen hoe een printplaat werkt  heb ik opgezocht hoe een printplaat wordt gemaakt.
  
 Maken van een printplaat:
@@ -210,10 +210,38 @@ Ik kwam dit filmpje tegen: https://www.youtube.com/watch?v=l4jFQIoY9ZY
 Firmata is software voor de Arduino, deze software is opgebouwd uit verschillende bibliotheken.
 Firmata is te downloaden via de Arduino website.
 
+**Reflectie:**
+Als ik terug kijk op het programma Firmata dan weet ik daar op dit moment nog erg weinig van.
+Ik had aan docenten meer vragen kunnen stellen over Firmate en er misschien een boek over kunnen kopen.
+Maar liever dan dat had ik een extra les over Firmata gehad of er meer informatie over willen hebben.
+
 **Les 8- 16 maart 2016 Testen en analyseren**
 Baby's zijn gevoelig voor emoties.
 Ze verwachten blije stemmen bij een blij gezicht en verdrietige stemmen bij een verdrietig gezicht.
 Baby's scannen 7 weken na de geboorte gezichten op overgangen en ogen.
+Autisten vinden het moeilijk om op emoties te reageren.
+Theory of mind is een behoefte om de gedachten van andere mensen en dieren te lezen.
+Als je de Theory of mind niet snapt vind je het moeilijk om jezelf in te leven.
+Het is dus nodig bij empatisch denken.
+
+**Reflectie:**
+De Theory of mind is een interessante theorie om mee te nemen in de toekomst.
+Als mensen zich niet kunnen inleven hoeft het zo te zijn dat ze het niet willen maar gewoon niet kunnen.
+Dit kan van pas komen bij testen die ik later nog wil uitvoeren. Soms heb ik het idee dat mensen zich niet kunnen inleven in mijn project of situatie waardoor ik mij soms vervelend voel.
+Het voelt anders nu ik weet dat mensen zich soms niet kunnen inleven.
+
+**Workshop laserprinten**
+Toen ik aan de workshop begon hadden wij al twee prototype Rsi muizen.
+Hierdoor kwam de workshop voor ons groepje eigenlijk te laat.
+Wel heb ik uiteraard van de workshop het een en het ander geleerd:
+-Ik heb geleerd dat je een goede kwaliteit van PLA moet gebruiken.
+Verder heb ik geleerd dat Pla van goede kwaliteit en niet te oud mag zijn.
+Als Pla van slechte kwaliteit is dan kan deze de printer verstoppen.
+Ontwerpen kan gedaan worden in het programma Tinkercad.
+In het programma Tinkercad kan gemakkelijk met basisvormen worden ontworpen verder zijn er een aantal basis tutorials om dit programma onder de knie te krijgen.
+Wat in Tinkercad gemaakt is moet over worden gezet in het programma Cura.
+In Cura kunnen de instellingen voor het printen worden gedaan.
+
 
 **Expo**
 
