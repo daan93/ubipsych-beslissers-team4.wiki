@@ -20,6 +20,9 @@ Het experiment viel onder een gecontroleerd experiment omdat de omstandigheden g
 
 Ik vond het interessant om te horen wat de menselijke maat inhoudt en wat de verschillen zijn tussen perceptie en gewaarwording. Er kwamen allemaal termen voorbij waar ik ooit wel van gehoord had, maar nooit bij stil stond bij de betekenis van de woorden. Ik vond het belangrijk dat wij als ontwerpers ook meer meekrijgen over waar je je ontwerpbeslissen op moet gaan baseren in plaats van dat je dingen ontwerpt die alleen maar mooi zijn. Om succesvolle ontwerpen te maken moet je weten hoe het menselijk brein werkt en hoe mensen reageren en handelen. Bij deze analyse les stonden wij dus stil bij verschillende termen en de betekenis hierachter. 
 
+## Reflectie week 1
+Ik heb het idee gehad dat we allemaal niet wisten wat we aan het doen waren. We waren vooral aan het focussen op de github vragen en niet op de concepten die we moesten gaan uitwerken. Aangezien dit pas de eerste week is moest ik vooral wennen aan hoe het vak in elkaar zat. Ik heb dus niet het maximale uit mijzelf kunnen halen. Erg jammer. Ik zag wel direct de waarde in van het analyse vak, maar van de rest van de lessen kon ik niet echt hoogte krijgen van wat we allemaal moesten doen. Ik zou dus op dit moment niet bepaald weten waar we heen moeten en hadden we ook geen echte duidelijke richtlijn. Ik wil niet zomaar wat aanmodderen, maar ik wil wat meer doen voor een concreet einddoel en ik hoop dat nog voor het eind van de module te kunnen bereiken.
+
 # Logboek/labjournaal Week 2:
 ## Ontwerpen en prototypen
 Het begin van de tweede week stond in het teken van het opstellen van testen voor ons conceptidee. Voor het onderwerp RSI wilde ik met een groep testpersonen twee dagen gaan testen wat het resultaat is van het werken met een muis en met een touchpad. Ik wilde hierbij gaan kijken wat mensen fijner vinden werken en wanneer ze moeten stoppen met werken. Ik wilde zien of er een significante afwijking te zien is tussen de verschillende testpersonen en de tijd data de testpersonen met een object kunnen werken. Door met meerdere mensen te testen kun je een betrouwbaarder resultaat krijgen dan wanneer ik deze test op een dag door een persoon uit zou laten voeren. Bovendien kun je dan ook sneller zien of er data is die significant afwijkt, daar wilde ik eigenlijk achter komen. 
@@ -41,6 +44,10 @@ Ik kwam erachter dat deze les vooral een voortborduursel was op alle theorie van
 
 Je moet eerst dingen interpreteren voor je ze kunt begrijpen. Dit is vooral van belang bij de semiotiek. Als je niet weet wat er op een symbool te zien is, kun je er ook niets mee. Verder zijn we nog aan de slag gegaan met een test die je liet achterhalen of je linker of rechterhersenhelft dominant was. Je linker hersenhelft gaat vooral over theoretische dingen (spraak etc.) en je rechter hersenhelft is vooral een creatieve kant. De kant die dominant was kon je dus via een online test achterhalen. Wat mij opviel, dat ondanks dat ik 4x EXACT dezelfde antwoorden gaf er 1x uitkwam dat ik zwaar rechtshalvig was, 2x matig linkshalvig en 1x 50/50 was. Deze test gaf mij dus compleet geen duidelijkheid over wat het juiste resultaat bij mij zou kunnen zijn. We hebben bij de testles dus al eerder gekeken naar hoe betrouwbaar een test zou kunnen zijn en omdat ik zeker weet dat ik de test 4x identiek heb gemaakt is het resultaat dus compleet onbetrouwbaar, er kwam immers continu een ander antwoord uit, ondanks dat de omstandigheden identiek waren aan elkaar.
 
+## Reflectie week 2:
+Ik merkte dat we nog steeds niet echt bezig zijn als een team, maar meer als een groepje individuen. Ik snapte het doel van het vak nog niet helemaal en mogelijk is dat ook bij de rest van het team het geval. We focusten ons teveel op de opdrachtjes en minder op het team-wezen. We hadden wel een richting met de dingen die we wilden doen, maar de communicatie liep nog wat stroef. Bij de testfase had ik nog wel het idee dat we goed communiceerden. Dat had grotendeels te maken met het feit omdat ik enkel bij deze fase het idee heb dat we iets aan het doen waren voor een groter doel dan vraagjes maken. We gingen nu echt nadenken over mogelijke oplossingen die we uit konden werken voor ons concept. Ik heb het idee dat we er wel komen maar er moet vooral meer communicatie plaats gaan vinden tussen ons als team en wat we willen bereiken als team en niet al individu. We kunnen dit, alleen het zal nog wel even duren voor we met zijn allen het grote doel en eigenlijk het eindpunt is van dit vak want zoals eerder gezegd, daar hebben we nu nog niet echt een beeld van.
+
+
 # Logboek/labjournaal Week 3:
 ## Ontwerpen en prototypen 
 Tijdens de ontwerples zijn we eigenlijk vooral aan de slag gegaan met ons concept en hoe we dat konden aanscherpen aan de hand van al bestaande SMART concepten. Het was interessant om te zien wat voor soorten SAMRT producten er al bestaan. Er waren ook zat producten waar ik me echt bij afvroeg of het zo nodig is om daar een SMART product van te maken. Soms denk ik dat mensen doorslaan in het SMART gehalte. Omdat iets SMART kan, betekent het niet altijd dat het ook SMART moet. Verder is er gekeken naar de Ladder of Enchantment en hoe wij daar met ons concept invulling aan kunnen geven. We zijn niet heel diep in detail hier nog mee getreden, maar we hadden allemaal wel wat ideeën over wat er mogelijk zou zijn.
@@ -56,8 +63,7 @@ We zijn eigenlijk gewoon op stel en sprong gaan testen zonder dat de taakverdeli
 
 Als het aan mij lag hadden we echter niet gestopt bij deze drie testen maar hadden we nog meer testen uitgevoerd op het niveau van test 3 aangezien dat op het niveau zat waar we moesten zijn voor het goed uitvoeren van onze test en we dan veel duidelijkere resultaten zouden krijgen.
  
-## Analyseren
-Deze analyseles stond vooral in het teken van diverse soorten van communicatie en welke factoren hier allemaal mee samenhangen. Net zoals eerdere lessen werden er een hoop dingen aangekaart waar ik normaal bij een opdracht niet bij stil sta. Vooral op de momenten dat je zomaar wat doet komt de boodschap niet altijd over bij de persoon die de boodschap ontvangt. Als ontwerper ben je dus een zender van informatie naar de zender toe. 
+De analyseles stond vooral in het teken van diverse soorten van communicatie en welke factoren hier allemaal mee samenhangen. Net zoals eerdere lessen werden er een hoop dingen aangekaart waar ik normaal bij een opdracht niet bij stil sta. Vooral op de momenten dat je zomaar wat doet komt de boodschap niet altijd over bij de persoon die de boodschap ontvangt. Als ontwerper ben je dus een zender van informatie naar de zender toe. 
 
 Als je informatie verstuurt moet alles natuurlijk duidelijk overkomen op de persoon die de informatie ontvangt. 
 
@@ -72,6 +78,9 @@ Er zijn diverse soorten ruis en elke soort ruis ontstaat door andere factoren. V
 -	Semantische ruis (je spreekt de taal niet, je weet niet wat een bepaald symbool betekent)
 
 Ruis ontstaat na het coderen en voor het decoderen.
+
+## Reflectie week 3:
+Deze week is er wel meer samengewerkt dan voorheen, maar we zitten nog steeds niet op het ideale niveau. We communiceren te weinig als team en iedereen doet nogsteeds zoveel mogelijk zijn eigen ding. We bespreken niet wat we aan het doen waren met de individuele opdrachten, terwijl dit uiteraard wel zou moeten. Overigens zijn we nu wel meer met elkaar bezig geweest dan de vorige weken. We leren meer van elkaar en we helpen elkaar steeds meer bij teamopdrachten (denk bijvoorbeeld aan het helpen met de Arduino), maar de individuele opdrachten blijven een aandachtspunt. Het is belangrijk dat we ook daarbij meer samen gaan werken en elkaar gaan ondersteunen omdat ik dan echt het idee heb dat we een zeer goed eindproduct neer kunnen zetten, dat merkten we al met bijvoorbeeld de testfase. We hebben een sterke visie voor ons product en we waren met het testen al aardig op de juiste weg met wat we willen doen, maar we zijn er nog niet helemaal. Mogelijk dat we met de ondersteuning van de analyse lessen een sterkere onderbouwing kunnen vinden voor het concept dat we nu aan het uitwerken zijn. 
 
 # Logboek/labjournaal Week 5:
 ## Ontwerpen en prototypen 
@@ -89,6 +98,22 @@ We zijn de hele tijd bezig geweest om te kijken wat we met de muizen en ons prot
 
 ## Testen en analyseren 
 Deze dag was ik door ziekte helaas afwezig. Het leek me echter wel zeer interessant om aan de gang te gaan voor het prototype voor de expo, maar helaas, dat was niet het geval. Ik had graag aanwezig geweest om dit vak af te sluiten, maar dat ging niet.
+
+## Reflectie week 5
+Ik vond het nogal onhandig dat de interventie nu pas plaatsvond, zo laat in het vak. Echter hebben we er wel wat aan gehad. We zijn door de interventie meer gaan focussen op het concept en steeds minder op de bijvragen. Deze week hebben wij in mijn ogen het hardste gewerkt en is er het meeste uit onze handen gekomen. We kregen een zeer sterk doel voor ogen met wat we allemaal wilden doen nog voor het vak over was. Eigenlijk had ik het idee dat we deze interventie echt keihard nodig hadden omdat we nu echt wisten wat we moesten en wilden doen. Het team is hechter geworden in deze week en we hebben keihard geknokt om het concept alsnog af te maken.
+
+# Algehele Reflectie
+Ik heb in dit labjournaal dan wel al gereflecteerd op de handelingen die we gedaan hebben (+ uitleg over de handelingen zelf), maar een echte algehele eindreflectie heb ik nog niet gegeven, dus bij deze.
+
+Ik vond het op zich een zeer interessant vak en ik kwam er naderhand pas achter dat ik er blijkbaar zoveel aan gehad had als dat ik uiteindelijk had. Tijdens de lessen zag ik het nut van alles niet direct in, maar ik heb wel het idee dat ik mijn mening bij heb gestuurd nadat ik de lessen op mijn gemak nog eens terugkeek. Pas naderhand zag ik dus de waarde in van wat we allemaal gedaan hadden. Ik ben nu al zeg ik het zelf scherper gaan kijken naar alles wat te maken heeft met het maken van keuzes en hoe deze keuzes gemotiveerd moeten worden. Vooral de analyse lessen hebben hieraan bijgedragen en ik zal alle lessen die ik gevolgd heb ook meenemen in de toekomst voor mijn eigen ontwerpen, echt ideaal! 
+
+De testlessen vond ik ook zeer nuttig omdat ik nu een veel beter beeld heb van hoe een valide test eruit ziet en welke factoren er een rol bij speelden. Ik wil hier later wel meer mee gaan doen en ik heb door dit vak nu dus de basisbegrippen van een test onder de knie. Ideaal!
+
+Als ik echter terugkijk naar hoe het vak in elkaar zat heb ik echt het idee dat er grote steken zijn laten vallen bij zowel student als docent. Er was veel onduidelijkheid en we hadden echt compleet geen idee wat we aan het doen waren op diverse punten. Bovendien wisten wij als docent niet echt een idee waar we terecht konden (voor de interventie) voor hulp en een duidelijke uitleg. 
+
+Ik zou aanraden om een volgende keer dat dit vak gegeven wordt dat er meer focus ligt op het ontwikkelen van het concept en minder op de losse opdrachten ernaast. Wij hadden tot de interventie namelijk echt het idee dat we de opdrachten moesten doen en dan daarna oja, er moest nog een concept ontwikkeld worden. Wij liepen ons dus eigenlijk het grootste deel van de tijd te focussen op de verkeerde zaken. 
+
+Dus ik zou eigenlijk de twee vakken waaruit Ubipsych bestaat weer scheiden en de studenten echt meer te laten focussen op een concept voor het ene vak, en voor Design Psychology meer diepgang te zoeken door meer te focussen op het Analyse gedeelte. Omdat alles in 4 weken tijd moest gebeuren had ik echt het idee dat het hele vak afgeraffeld en in elkaar gepropt werd en dat is zonde.
 
 # Workshop 3D-printen
 Deze workshop wilde ik al aan het begin van de module gaan volgen nadat er was aangegeven dat we een workshop moesten gaan volgen. Ik had helemaal in mijn hoofd dat de workshop twee uur zou gaan duren en dat we in die tijd ook nog mogelijkheden zouden krijgen om zelf iets te gaan printen. Helaas was dit niet het geval. De workshop stond vooral in het teken van het instellen van de printers en niet hoe je er zelf mee aan de slag zou kunnen gaan. We kregen we de mogelijkheid om zelf iets in TinkerCad te ontwerpen en daarna te gaan kijken of dit 3D-print vriendelijk was. 
