@@ -56,11 +56,15 @@ In de prototyping les hebben we met groep onderzoek gedaan naar sensoren.
 We hebben bekeken welke sensoren we denken nodig te hebben.
 We verwachten dat we de volgende sensoren nodig zullen hebben:
 -hartslag meter om te kijken wanneer de hartslag van de testen persoon veranderd en er pijn wordt waargenomen.
--temperatuur meter om te meten in welke tempratuur de persoon zich bevindt en of deze temperatuur invloed heeft op de klachten.
+-temperatuur meter om te meten in welke temperatuur de persoon zich bevindt en of deze temperatuur invloed heeft op de klachten.
 -flex en vibratie sensor om te meten wat voor spanningen er worden gecreëerd.
-Het onderzoek naar sensoren vondt ik erg nuttig. Door onderzoek te doen naar de sensoren heb ik een beter beeld gekregen van de Arduino.
+Het onderzoek naar sensoren vond ik erg nuttig. Door onderzoek te doen naar de sensoren heb ik een beter beeld gekregen van de Arduino.
 Door dit onderzoek weet ik wat de mogelijkheden zijn met Arduino en wat ik allemaal kan meten met een Arduino.
 
+**Reflectie:** 
+Door te onderzoeken welke sensoren er zijn heb ik een beeld gekregen wat er allemaal mogelijk is met sensoren.
+Wat ik alleen was vergeten is om de prijs te checken van de sensoren. Doordat ik de prijs niet had gecheckt was ik voor mezelf aan het bedenken wat we allemaal met een muis en sensoren konden doen.
+Helaas kwam ik er later achter dat de sensoren erg duur waren waardoor dit beeld niet realistisch was.
 
 **Les 4- 17 februari 2016 Testen en analyseren**
 
@@ -72,7 +76,7 @@ Bijvoorbeeld met een weegschaal die hoe vaak je er ook op gaat staan steeds hetz
 -Validiteit Meet je wat je wil meten.
 Als je bijvoorbeeld je temperatuur wilt meten en de thermometer geeft 23 graden aan dan meet je de temperatuur van je huis in plaats van de temperatuur van je lichaam.
 -Vooroordelen wanneer verschillende groepen mensen voortdurend verschillende uitkomsten op dezelfde test.
- 
+
 Na het testen kwamen we bij het onderdeel analyseren
 Tijdens dit onderdeel gaf Rob een hoorcollege waar ik de volgende dingen van geleerd heb:
 
@@ -91,6 +95,13 @@ Spraak zit links in de hersenen
 Creatieve deel zit rechts in de hersenen
 
 Lateralisatie: is dat een functie in een hersenhelft wordt uitgevoerd.
+
+**Reflectie:** 
+Het belangrijkste wat ik uit deze lessen heb geleerd is dat ik nu weet wat validiteit is.
+Ik wilde een test uitvoeren waarbij ik ging testen hoe mijn spieren reageren op bepaalde warmte.
+Hierbij wilde ik de buiten temperatuur meten. Maar als ik er achteraf op terug kijk meet ik dan de buiten temperatuur en niet de temperatuur van mijn spieren. Dus test ik eigenlijk wat mijn spieren doen bij een omgevingstemperatuur en niet hoe mijn spieren zelf reageren op een bepaalde temperatuur.
+Om deze test valide te maken kan ik beter de temperatuur van mijn handpalm meten dan de temperatuur van de omgeving. Na dit te hebben geleerd ga ik er voortaan extra opletten en navragen bij medestudenten of de test ook echt meet wat ik wil meten.
+
 
 **les 5 - 4 maart Ontwerpen en prototypen**
 Van de prototype les heb ik enorm veel geleerd.
@@ -130,6 +141,18 @@ Ik zou er wel voor zorgen dat we van te voren meer proeftesten hadden uitgevoerd
 https://youtu.be/WpcMU8t2EPo
 https://youtu.be/oPn7RYnW1Lc
 https://youtu.be/YzPVoB3tG-k
+
+**Reflectie:** 
+Als ik terug kijk op het testen dan hadden we dat heel anders aan moeten pakken.
+Onze eerste test was erg chaotisch en zowel de testpersoon als wij wisten niet goed wat we moesten doen.
+De oorzaak hiervan was dat we de taken wel hadden verdeeld maar de inhoud hiervan niet goed besproken hadden.
+Ook hadden we niet besproken hoe we onze test aan de testpersoon zouden introduceren.
+We hebben de testpersoon meteen aan het werk gezet zonder uit te leggen waarom hij iets deed en wat er ging gebeuren.
+Zoals je in het filmpje ziet krijgt de testpersoon op een gegeven moment een straf alleen ervaart deze persoon dit niet als een straf maar als een irritant geluid, omdat we niet aan de testpersoon hadden uitgelegd dat het geluid zou stoppen als hij zijn hand van de muis zou halen.
+Daarnaast werd de herrinering in eerste instantie niet gegeven, omdat het niet duidelijk was dat de herrinering voor de straf gegeven zou worden.
+Als ik erop terug krijg zou het waarschijnlijk beter zijn gegaan als we hadden besproken wat de taken precies inhielden en hadden we de test uit moeten proberen.
+Als we de test hadden uitgeprobeerd dan waren we er voor de officiële test al achtergekomen dat we de taken niet goed genoeg hadden besproken.
+Als ik de volgende keer een test moet uitvoeren dan ga ik de test eerst uitproberen.
 
 **Analyseren**
 
