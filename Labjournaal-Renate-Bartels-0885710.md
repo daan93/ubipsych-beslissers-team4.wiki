@@ -218,7 +218,7 @@ Hij gaf ons de input dat hij vaak Spotify luistert tijdens het nakijken en hij h
 Hij zou het dan bijvoorbeeld fijn vinden als bij Spotify de muziek die hij afspeelt steeds zachter werd.
 De laatste docent gaf ons de feedback dat ons concept bijvoorbeeld ook handig zou kunnen zijn voor mensen die graag gamen. Hij vertelde ons dat het voor die mensen handig zou kunnen zijn om te weten hoe lang ze al bezig zijn.
 
-**Reflectie:** Als we nog een keer een prototype zouden maken dan zouden we voortaan beter moeten nakijken over punten zoals. Dat mensen misschien wel een linkshandig zouden kunnen zijn. Als we hier beter over hadden nagedacht dan zouden we erachter zijn gekomen dat voor linkshandigen de lampjes van de muis niet zichtbaar zijn.
+**Reflectie:** Als we nog een keer een prototype zouden maken dan zouden we voortaan beter moeten nadenken over punten zoals. Dat mensen misschien wel een linkshandig zouden kunnen zijn. Als we hier beter over hadden nagedacht dan zouden we erachter zijn gekomen dat voor linkshandigen de lampjes van de muis niet zichtbaar zijn.
 
 Foto's van de expo
 
