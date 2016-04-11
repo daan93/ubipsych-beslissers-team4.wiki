@@ -1,4 +1,4 @@
-**Logboek **
+### **Labjournaal**
 
 **Les 1 – 9 februari 2016 Ontwerpen en prototypen**
 
