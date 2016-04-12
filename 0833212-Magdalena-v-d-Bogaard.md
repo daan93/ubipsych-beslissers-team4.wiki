@@ -1,3 +1,6 @@
+[Link Labjournaal](Li)
+
+
 ## Week 1
 
 ## Ontwerp
